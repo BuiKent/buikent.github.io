@@ -1,0 +1,115 @@
+{
+  "rules": [
+    {
+      "id": "independentSensitive",
+      "label": "Độc lập nhưng rất nhạy cảm",
+      "contexts": ["global", "love"],
+      "requiredTraits": ["independence", "sensitivity"],
+      "minScore": 2,
+      "focus": "any",
+      "text": {
+        "global": "Bạn mang kiểu năng lượng khá đặc biệt: bên ngoài có xu hướng mạnh mẽ, tự chủ, bên trong lại rất nhạy và dễ bị chạm. Điều này khiến bạn vừa muốn tự lo cho mình, vừa rất dễ cảm xúc với môi trường xung quanh. Khi hiểu và tôn trọng cả hai mặt này, bạn sẽ biết lúc nào nên bật \"chế độ chiến binh\", lúc nào nên cho phép mình nghỉ và được yếu đuối một chút.",
+        "love": "Trong tình cảm, sự kết hợp giữa độc lập và nhạy cảm khiến bạn vừa không thích bị kiểm soát, vừa dễ bị tổn thương bởi những thay đổi nhỏ. Bạn hợp với người tôn trọng không gian riêng, nhưng cũng biết trấn an cảm xúc của bạn bằng sự nhất quán và rõ ràng."
+      }
+    },
+    {
+      "id": "freedomVsStability",
+      "label": "Tự do x ổn định",
+      "contexts": ["global", "career", "love"],
+      "requiredTraits": ["freedom", "stability", "responsibility"],
+      "minScore": 2,
+      "focus": "any",
+      "text": {
+        "global": "Bản đồ số cho thấy bạn luôn đứng giữa hai làn sóng: một bên là nhu cầu tự do, trải nghiệm; một bên là nhu cầu an toàn, ổn định và trách nhiệm. Nếu cực bên nào, bạn cũng sẽ thấy không vui. Khi biết thiết kế cuộc sống có cả \"biên độ tự do\" bên trong một khung ổn định, bạn sẽ đỡ xé mình hơn rất nhiều.",
+        "career": "Trong công việc, bạn hợp với các lựa chọn vừa có nền tảng ổn (thu nhập, hệ thống, đội nhóm), vừa cho bạn không gian thử cái mới hoặc xoay sở linh hoạt. Những môi trường quá cứng hoặc quá hỗn loạn đều sẽ làm bạn nhanh kiệt sức.",
+        "love": "Trong tình yêu, bạn cần một mối quan hệ có cam kết đủ để bạn yên tâm, nhưng không giam bạn trong những quy tắc vô lý. Bạn sẽ phát triển tốt khi hai người vừa có kế hoạch chung, vừa tôn trọng đời sống cá nhân của nhau."
+      }
+    },
+    {
+      "id": "headVsHeart",
+      "label": "Đầu óc phân tích x Trái tim nhiều cảm xúc",
+      "contexts": ["global", "love"],
+      "requiredTraits": ["analyticalMind", "emotionalIntensity", "sensitivity"],
+      "minScore": 1.5,
+      "focus": "any",
+      "text": {
+        "global": "Bạn thuộc nhóm người vừa suy nghĩ sâu, vừa cảm xúc nhiều: đầu óc thì phân tích logic, trái tim thì phản ứng rất mạnh. Khi hai bên này không ăn ý, bạn dễ rơi vào trạng thái biết là nên thế này nhưng cảm xúc lại kéo sang hướng khác. Bài học là học cách để hai bên đối thoại, không phủ nhận bên nào.",
+        "love": "Trong tình cảm, bạn có thể vừa nhìn rất rõ vấn đề, vừa khó thoát khỏi cảm xúc của chính mình. Việc viết nhật ký, chia sẻ với một người trung lập, hoặc tham vấn là những kênh tốt để cân bằng giữa điều bạn nghĩ và điều bạn đang cảm."
+      }
+    },
+    {
+      "id": "leaderHealer",
+      "label": "Lãnh đạo nhưng cũng là người chữa lành",
+      "contexts": ["global", "career"],
+      "requiredTraits": ["leadership", "compassion", "care"],
+      "minScore": 2,
+      "focus": "any",
+      "text": {
+        "global": "Bạn không chỉ có tố chất dẫn dắt mà còn có trái tim biết cảm và biết lo cho người khác. Đây là kiểu năng lượng của người vừa có thể đứng mũi chịu sào, vừa có thể trở thành điểm tựa tinh thần cho những người xung quanh.",
+        "career": "Trong công việc, bạn phù hợp với các vị trí lãnh đạo, quản lý, dẫn dắt team, mentor… nơi mà bạn vừa được dùng khả năng tổ chức, vừa được nâng người khác lên thay vì chỉ chạy theo con số khô."
+      }
+    },
+    {
+      "id": "spiritualCreative",
+      "label": "Sáng tạo gắn với chiều sâu tinh thần",
+      "contexts": ["global", "career"],
+      "requiredTraits": ["intuition", "creativity", "spiritualFocus"],
+      "minScore": 1.5,
+      "focus": "any",
+      "text": {
+        "global": "Năng lượng của bạn rất hợp với các kênh sáng tạo gắn với chiều sâu: viết, vẽ, nhạc, nội dung, chia sẻ… nhưng phía sau luôn là một lớp tinh thần, chữa lành hoặc truyền cảm hứng. Bạn không hợp làm những thứ chỉ đơn thuần là kỹ thuật khô.",
+        "career": "Trong sự nghiệp, bạn có thể tỏa sáng khi được làm nội dung, nghệ thuật, coaching, dạy học, chữa lành, hoặc bất cứ lĩnh vực nào cho phép bạn vừa sáng tạo, vừa chạm vào phần sâu hơn của con người."
+      }
+    },
+    {
+      "id": "ambitionVsBurnout",
+      "label": "Tham vọng nhưng dễ tự đẩy mình tới kiệt sức",
+      "contexts": ["global", "career"],
+      "requiredTraits": ["ambition", "responsibility", "selfCriticism"],
+      "minScore": 2,
+      "focus": "challenge",
+      "text": {
+        "global": "Bạn có tiêu chuẩn cao với bản thân, muốn làm cho ra kết quả, nhưng cũng rất dễ tự trách, tự thấy mình chưa đủ. Nếu không để ý, bạn sẽ luôn sống trong cảm giác 'làm chưa tới' dù thực tế đã làm hơn rất nhiều so với người khác.",
+        "career": "Trong công việc, hãy coi chăm sóc cơ thể và hệ thần kinh là một phần của thành công, không phải phần thưởng sau cùng. Nếu luôn bật chế độ cố gắng 200%, cơ thể sẽ buộc bạn phải dừng lại theo cách không dễ chịu chút nào."
+      }
+    },
+    {
+      "id": "socialCreative",
+      "label": "Sáng tạo, giỏi tương tác",
+      "contexts": ["global", "career", "love"],
+      "requiredTraits": ["creativity", "communication", "socialEase"],
+      "minScore": 2,
+      "focus": "any",
+      "text": {
+        "global": "Bạn có khả năng tự nhiên trong việc kết nối, kể chuyện, chia sẻ và mang năng lượng sáng tạo vào môi trường xung quanh. Người khác thường nhớ tới bạn qua cách nói chuyện hoặc gu riêng chứ không phải kiểu người quá im lặng.",
+        "career": "Bạn hợp với các công việc cần giao tiếp, nội dung, truyền thông, dạy học, thuyết trình, tổ chức sự kiện… nơi bạn được dùng cả óc sáng tạo và khả năng tương tác.",
+        "love": "Trong tình yêu, bạn cần người có thể trò chuyện, chia sẻ, cùng bạn khám phá cuộc sống. Sự im lặng kéo dài hoặc tương tác quá nông sẽ khiến bạn nhanh chán."
+      }
+    },
+    {
+      "id": "avoidantWhenOverwhelmed",
+      "label": "Quá tải cảm xúc là có xu hướng né tránh",
+      "contexts": ["global", "love"],
+      "requiredTraits": ["avoidance", "emotionalIntensity"],
+      "minScore": 1.5,
+      "focus": "challenge",
+      "text": {
+        "global": "Khi cảm xúc lên quá cao hoặc câu chuyện trở nên quá phức tạp, phản xạ của bạn có thể là rút lui, im lặng, né tránh. Đó là cơ chế tự bảo vệ, nhưng nếu lặp lại quá lâu, bạn sẽ bỏ lỡ cơ hội giải quyết gốc rễ.",
+        "love": "Trong tình cảm, khi có vấn đề, bạn có thể im đi hoặc rút vào thế giới riêng. Nếu luyện được thói quen nói ra cảm xúc khi chúng còn nhỏ, các mối quan hệ của bạn sẽ lành hơn rất nhiều."
+      }
+    },
+    {
+      "id": "changeSeeker",
+      "label": "Hay tìm kiếm thay đổi và trải nghiệm mới",
+      "contexts": ["global", "career"],
+      "requiredTraits": ["changeLoving", "adaptability"],
+      "minScore": 1.5,
+      "focus": "any",
+      "text": {
+        "global": "Bạn là người khó chịu được sự lặp lại đơn điệu. Việc có những giai đoạn đổi môi trường, đổi hoạt động, hoặc học cái mới là rất cần thiết để bạn giữ được năng lượng sống.",
+        "career": "Trong công việc, hãy cho phép mình có các \"dự án con\" hoặc học thêm kỹ năng mới trong cùng lĩnh vực thay vì liên tục nhảy việc theo cảm xúc. Như vậy, bạn vừa được đổi mới, vừa xây được nền dài hạn."
+      }
+    }
+  ]
+}
+

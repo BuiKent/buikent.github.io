@@ -1,0 +1,252 @@
+{
+  "version": "1.0",
+  "description": "Danh sách họ Việt Nam đầy đủ cho nhận diện giọng nói",
+  "last_updated": "2025-11-28",
+  
+  "kinh": {
+    "description": "Họ người Kinh (dân tộc đa số)",
+    "common": [
+      "nguyễn", "trần", "lê", "phạm", "hoàng", "huỳnh", "phan", "vũ", "võ",
+      "đặng", "bùi", "đỗ", "hồ", "ngô", "dương", "lý", "đinh", "đào",
+      "đoàn", "vương", "trịnh", "lưu", "châu", "mai", "cao", "tạ", "lâm",
+      "tô", "tôn", "thái", "hà", "hứa", "la", "tăng", "bạch", "giang",
+      "kiều", "kim", "lương", "mạc", "nghiêm", "quách", "trương", "vi", "yên",
+      "phùng", "tống", "hồng", "lục", "quang", "cung", "phó", "ngọc", "trình",
+      "thân", "nhữ", "cầm", "tràn", "chu", "đồng", "nhan", "lại", "diệp",
+      "âu", "ân", "cù", "củ", "doãn", "giáp", "hàn", "hách", "kha",
+      "khổng", "khúc", "khuất", "khương", "loan", "lang", "lữ", "mã", "mạnh",
+      "mâu", "nghệ", "nông", "ông", "phí", "phù", "quản", "quan", "sơn",
+      "sử", "tào", "thạch", "thanh", "tiêu", "trang", "triều", "triệu", "từ",
+      "tư", "uy", "vệ", "vĩnh", "xã", "hươu", "dư", "cổ"
+    ],
+    "rare": [
+      "ái", "ấu", "bá", "bàng", "bành", "bình", "biện", "bồ", "bốc",
+      "cái", "cam", "cảnh", "chiêm", "chương", "công", "cốc", "cường", "đàm",
+      "đan", "đậu", "điền", "đông", "đường", "đới", "giã", "giang", "hạ",
+      "hậu", "hiệp", "hoắc", "hùng", "hường", "kê", "kỳ", "kinh", "lã",
+      "lạc", "lăng", "liễu", "linh", "lô", "lộc", "long", "lỗ", "mạch",
+      "mẫn", "mễ", "minh", "mộ", "mục", "năng", "ngân", "ngãi", "nhiêu",
+      "nhiếp", "ninh", "ngu", "phạn", "phiên", "phong", "phượng", "quế", "quyền",
+      "sầm", "si", "sinh", "tả", "tân", "tát", "tề", "thành", "thang",
+      "thiều", "thiệu", "thịnh", "thôi", "thượng", "tiền", "tôn", "trác", "trác",
+      "trâu", "tri", "trì", "triển", "trúc", "ứng", "uông", "văn", "vạn",
+      "vân", "vụ", "xa", "xuân", "y", "yến"
+    ]
+  },
+
+  "chinese_origin": {
+    "description": "Họ gốc Trung Quốc phổ biến tại Việt Nam",
+    "surnames": [
+      "lý", "trần", "hồ", "lâm", "tăng", "tống", "lưu", "châu", "chu",
+      "dương", "hàn", "hứa", "khổng", "mã", "tào", "triệu", "từ", "vương",
+      "la", "tôn", "quách", "trương", "hà", "hoàng", "kim", "lương", "ngô",
+      "phạm", "thái", "tiêu", "tô", "trịnh", "vũ", "bành", "cam", "cảnh",
+      "cố", "công", "đàm", "đào", "điền", "đổng", "đường", "giang", "giả",
+      "hạ", "hầu", "hồng", "hướng", "khâu", "khương", "lăng", "liêu", "liễu",
+      "lỗ", "long", "lục", "mạnh", "mao", "nghiêm", "ngụy", "nhâm", "nhạc",
+      "phan", "phí", "phó", "phùng", "quan", "quý", "sầm", "tạ", "tằng",
+      "thạch", "thành", "thẩm", "thiệu", "ti", "tiền", "tiết", "trác", "trâu",
+      "trình", "trịnh", "trương", "tư", "tưởng", "văn", "vệ", "vi", "viên",
+      "vưu", "xa", "yến", "ân", "bạch", "bì", "biện", "dịch", "diêm",
+      "diệp", "doãn", "đỗ", "giáp", "hồ", "kê", "khấu", "kỳ", "lạc",
+      "lại", "lang", "lôi", "mạc", "mai", "mễ", "mục", "năng", "nghê",
+      "ngưu", "nhiếp", "nông", "ông", "phàn", "phương", "quản", "quế", "sử",
+      "tân", "thang", "thiền", "thôi", "thuận", "trâu", "tuân", "vu", "vũ"
+    ]
+  },
+
+  "ethnic_minorities": {
+    "description": "Họ các dân tộc thiểu số Việt Nam",
+    
+    "tay_nung": {
+      "description": "Họ người Tày và Nùng",
+      "surnames": [
+        "ma", "nông", "vi", "lý", "triệu", "hoàng", "lê", "lương", "bế",
+        "đàm", "dương", "hà", "hứa", "la", "lâm", "lăng", "linh", "long",
+        "lô", "lục", "mông", "nguyễn", "nịnh", "phan", "phủ", "quàng", "sầm",
+        "tằng", "thân", "trần", "vàng", "vũ"
+      ]
+    },
+    
+    "thai": {
+      "description": "Họ người Thái",
+      "surnames": [
+        "lò", "lường", "quàng", "cà", "tòng", "lù", "hà", "vì", "bạc",
+        "bua", "cầm", "điêu", "hặc", "khoàng", "lả", "lếch", "leo", "lự",
+        "mào", "mùn", "nạ", "ngân", "panh", "phanh", "phia", "sa", "sùng",
+        "tao", "tạo", "tòng", "vang", "xa"
+      ]
+    },
+    
+    "muong": {
+      "description": "Họ người Mường",
+      "surnames": [
+        "bùi", "đinh", "quách", "hà", "cao", "hoàng", "nguyễn", "phạm", "trần",
+        "đào", "lê", "ngọ", "phùng", "xa"
+      ]
+    },
+    
+    "hmong": {
+      "description": "Họ người Hmông (Mèo)",
+      "surnames": [
+        "vàng", "giàng", "lầu", "thào", "sùng", "mùa", "hờ", "lý", "vừ",
+        "má", "cư", "tráng", "sình", "châu", "chang", "chá", "cu", "dùa",
+        "fùa", "giạ", "hạng", "hầu", "khang", "lù", "ly", "pả", "phàng",
+        "pua", "sếnh", "tẩn", "thèn", "vang", "vư", "yang", "yàng"
+      ]
+    },
+    
+    "dao": {
+      "description": "Họ người Dao",
+      "surnames": [
+        "bàn", "lý", "triệu", "đặng", "phùng", "tằng", "đèo", "chảo", "chíu",
+        "đào", "lâm", "lương", "nguyễn", "phàn", "tẩn", "trần", "vương"
+      ]
+    },
+    
+    "khmer": {
+      "description": "Họ người Khmer Nam Bộ",
+      "surnames": [
+        "thạch", "kim", "lâm", "sơn", "danh", "trần", "châu", "chau", "hùng",
+        "kiên", "lý", "nguyễn", "son", "thach", "trầm", "trương"
+      ]
+    },
+    
+    "cham": {
+      "description": "Họ người Chăm",
+      "surnames": [
+        "chế", "trà", "ông", "inrasara", "bá", "châu", "chế", "đạo", "đổng",
+        "hán", "hàng", "hù", "lưu", "ma", "ông", "phú", "quảng", "thành",
+        "từ", "văn"
+      ]
+    },
+    
+    "ede": {
+      "description": "Họ người Ê-đê",
+      "surnames": [
+        "y", "h'", "niê", "êban", "ayun", "buôn", "kbuôr", "kpă", "mlô",
+        "niê kdăm", "niê", "ê", "h", "h'", "ksor"
+      ]
+    },
+    
+    "gia_rai": {
+      "description": "Họ người Gia Rai",
+      "surnames": [
+        "ksor", "rơ", "kpă", "rơ châm", "rơ lan", "rơ mah", "nay", "puih",
+        "rcom", "siu", "rah lan"
+      ]
+    },
+    
+    "ba_na": {
+      "description": "Họ người Ba Na",
+      "surnames": [
+        "đinh", "a", "y", "bá", "bùi", "đao", "kpă", "ksor", "ngô", "ơi"
+      ]
+    },
+    
+    "san_diu": {
+      "description": "Họ người Sán Dìu",
+      "surnames": [
+        "diệp", "lý", "nguyễn", "tạ", "trần", "trương", "vưu"
+      ]
+    },
+    
+    "san_chay": {
+      "description": "Họ người Sán Chay (Cao Lan)",
+      "surnames": [
+        "dương", "hoàng", "lâm", "lý", "nguyễn", "nịnh", "sầm", "trần", "vi"
+      ]
+    },
+    
+    "hoa": {
+      "description": "Họ người Hoa",
+      "surnames": [
+        "trần", "lý", "hoàng", "trương", "lâm", "ngô", "châu", "dương", "hứa",
+        "la", "lưu", "mã", "phạm", "quách", "tăng", "tống", "triệu", "từ",
+        "vương", "tô", "hà", "hồ", "kim", "lương", "thái", "tiêu", "trịnh",
+        "vũ", "bành", "cam", "cảnh", "cố", "công", "đàm", "đào", "điền",
+        "đổng", "đường", "giang", "giả", "hạ", "hầu", "hồng", "hướng", "khâu"
+      ]
+    },
+    
+    "nung": {
+      "description": "Họ người Nùng",
+      "surnames": [
+        "hoàng", "lương", "nông", "triệu", "chu", "đàm", "dương", "hà", "la",
+        "lâm", "lăng", "lê", "lộc", "lục", "mông", "nguyễn", "phủ", "sầm",
+        "thân", "trần", "vi"
+      ]
+    },
+    
+    "co_tu": {
+      "description": "Họ người Cơ Tu",
+      "surnames": [
+        "a", "b", "bh", "bl", "br", "c", "d", "g", "h", "k", "l", "m",
+        "n", "p", "r", "t", "z", "zơ", "bling", "briu", "bnướch", "bước",
+        "cơ lâu", "pơ loong", "ploong", "tơ ngôl", "zơ râm"
+      ]
+    },
+    
+    "gia_lai": {
+      "description": "Họ người các dân tộc Gia Lai",
+      "surnames": [
+        "kpă", "ksor", "ralan", "rơ châm", "siu", "rcom", "rmah", "rah", "nay"
+      ]
+    }
+  },
+
+  "middle_names": {
+    "description": "Tên đệm phổ biến (không phải họ, dùng để phân biệt)",
+    "common": [
+      "văn", "thị", "hữu", "minh", "đức", "ngọc", "quốc", "anh", "tuấn",
+      "hoàng", "thanh", "thu", "hồng", "thành", "xuân", "hải", "phương", "lan",
+      "bá", "công", "đình", "gia", "huy", "khắc", "mạnh", "như", "phú",
+      "quang", "sĩ", "tấn", "tiến", "trọng", "trung", "tùng", "viết", "việt",
+      "bích", "cẩm", "diệu", "hạnh", "huệ", "kim", "mai", "mỹ", "ngân",
+      "nhật", "phúc", "quỳnh", "thúy", "tuyết", "uyên", "vân", "yến"
+    ]
+  },
+
+  "aliases": {
+    "description": "Các biến thể phát âm/viết của cùng một họ",
+    "mappings": {
+      "huỳnh": ["hoàng", "huynh"],
+      "vũ": ["võ", "vu"],
+      "võ": ["vũ", "vo"],
+      "đỗ": ["do"],
+      "hồ": ["ho"],
+      "ngô": ["ngo"],
+      "lý": ["ly", "lí"],
+      "phạm": ["pham"],
+      "nguyễn": ["nguyen"],
+      "trần": ["tran"],
+      "lê": ["le"],
+      "đặng": ["dang"],
+      "bùi": ["bui"],
+      "đinh": ["dinh"],
+      "đào": ["dao"],
+      "đoàn": ["doan"],
+      "trịnh": ["trinh"],
+      "châu": ["chau", "chu"],
+      "lại": ["lai"],
+      "thạch": ["thach"]
+    }
+  },
+
+  "statistics": {
+    "description": "Thống kê tỷ lệ họ Việt Nam (ước tính)",
+    "top_surnames": {
+      "nguyễn": "38-40%",
+      "trần": "11%", 
+      "lê": "9.5%",
+      "phạm": "7%",
+      "hoàng_huỳnh": "5%",
+      "phan": "4.5%",
+      "vũ_võ": "3.9%",
+      "đặng": "2.1%",
+      "bùi": "2%",
+      "đỗ": "1.4%"
+    }
+  }
+}
+

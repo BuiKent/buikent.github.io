@@ -1,0 +1,169 @@
+{
+  "independence": {
+    "label": "Độc lập và tự chủ",
+    "positive": "Bạn có nhu cầu mạnh được tự quyết, chủ động chọn hướng đi cho mình.",
+    "negative": "Khi cực đoan, sự độc lập dễ thành cố chấp, ngại nhờ hỗ trợ dù đang kiệt sức."
+  },
+  "leadership": {
+    "label": "Lãnh đạo và dẫn dắt",
+    "positive": "Bạn có xu hướng đứng ra dẫn dắt, định hướng cho tập thể.",
+    "negative": "Nếu không để ý, bạn có thể vô thức áp đặt ý mình lên người khác."
+  },
+  "creativity": {
+    "label": "Sáng tạo và ý tưởng",
+    "positive": "Bạn nhìn thấy nhiều ý tưởng, hướng làm mới lạ trong mọi tình huống.",
+    "negative": "Khi thiếu kỷ luật, ý tưởng dễ ở mãi trong đầu mà khó thành kết quả thật."
+  },
+  "communication": {
+    "label": "Giao tiếp và biểu đạt",
+    "positive": "Bạn có khả năng dùng lời nói hoặc chữ viết để truyền tải thông điệp rõ ràng.",
+    "negative": "Nếu mất cân bằng, lời nói có thể trở nên vội vàng, gây hiểu lầm hoặc làm tổn thương."
+  },
+  "sensitivity": {
+    "label": "Nhạy cảm và tinh tế",
+    "positive": "Bạn rất nhạy với không khí, cảm xúc và tín hiệu tinh tế của người khác.",
+    "negative": "Sự nhạy cảm quá mức dễ khiến bạn mệt mỏi, dễ bị ảnh hưởng bởi drama xung quanh."
+  },
+  "cooperation": {
+    "label": "Hợp tác và làm việc nhóm",
+    "positive": "Bạn hợp tác tốt, biết cách làm việc cùng người khác thay vì một mình.",
+    "negative": "Đôi khi bạn nhường người khác quá nhiều, đánh mất tiếng nói của mình."
+  },
+  "practicality": {
+    "label": "Thực tế và ứng dụng",
+    "positive": "Bạn có khả năng nhìn sự việc một cách thực tế, tập trung vào điều làm được.",
+    "negative": "Nếu thiên về thực tế quá, bạn có thể khó chấp nhận mơ ước hoặc cảm xúc mềm mại."
+  },
+  "discipline": {
+    "label": "Kỷ luật và cấu trúc",
+    "positive": "Bạn có tiềm năng xây được thói quen và cấu trúc ổn định cho cuộc sống.",
+    "negative": "Khi cực đoan, kỷ luật trở thành cứng nhắc, khó linh hoạt trước thay đổi."
+  },
+  "freedom": {
+    "label": "Tự do và không gian",
+    "positive": "Bạn cần cảm giác tự do, không bị bó buộc quá chặt trong khuôn khổ.",
+    "negative": "Nếu không có điểm neo, bạn dễ chạy theo hứng thú nhất thời mà thiếu ổn định."
+  },
+  "adaptability": {
+    "label": "Linh hoạt và thích nghi",
+    "positive": "Bạn thích nghi nhanh với môi trường mới, thay đổi không làm bạn sợ hãi.",
+    "negative": "Sự linh hoạt quá mức đôi khi khiến bạn khó giữ vững lập trường riêng."
+  },
+  "responsibility": {
+    "label": "Trách nhiệm và cam kết",
+    "positive": "Bạn có xu hướng tự nhận trách nhiệm, muốn hoàn thành việc tới nơi tới chốn.",
+    "negative": "Khi gánh quá nhiều, bạn dễ kiệt sức và cảm thấy mình lúc nào cũng 'chưa đủ tốt'."
+  },
+  "care": {
+    "label": "Chăm sóc và quan tâm",
+    "positive": "Bạn quan tâm tự nhiên tới cảm xúc và nhu cầu của người xung quanh.",
+    "negative": "Nếu quên bản thân, bạn dễ trở thành người gánh quá nhiều việc cho người khác."
+  },
+  "depth": {
+    "label": "Chiều sâu nội tâm",
+    "positive": "Bạn thích đi vào chiều sâu, hiểu bản chất câu chuyện hơn là chỉ nhìn bề mặt.",
+    "negative": "Khi lún quá sâu, bạn có thể tự tách mình khỏi niềm vui đơn giản hàng ngày."
+  },
+  "intuition": {
+    "label": "Trực giác",
+    "positive": "Trực giác của bạn khá nhạy, nhiều khi 'cảm được' điều gì đó trước khi có lý do logic.",
+    "negative": "Nếu chỉ tin vào cảm giác mà thiếu kiểm chứng, bạn dễ lo âu hoặc hiểu sai tình huống."
+  },
+  "ambition": {
+    "label": "Tham vọng và khát khao thành tựu",
+    "positive": "Bạn có động lực vươn lên, muốn đạt thành tựu rõ ràng trong đời.",
+    "negative": "Khi tham vọng lấn át, bạn có thể quên chăm sóc cơ thể và cảm xúc của mình."
+  },
+  "materialFocus": {
+    "label": "Tập trung vật chất và tài chính",
+    "positive": "Bạn quan tâm tới tài chính, tài sản và chất lượng sống thực tế.",
+    "negative": "Nếu mất cân bằng, tiền bạc dễ trở thành thước đo duy nhất cho giá trị bản thân."
+  },
+  "compassion": {
+    "label": "Lòng trắc ẩn",
+    "positive": "Bạn dễ đồng cảm với nỗi đau và khó khăn của người khác.",
+    "negative": "Nếu không có ranh giới, bạn dễ ôm hết cảm xúc của người khác vào mình."
+  },
+  "idealism": {
+    "label": "Lý tưởng và giá trị cao",
+    "positive": "Bạn tin vào những giá trị đẹp, muốn sống có ý nghĩa hơn là chỉ 'tồn tại'.",
+    "negative": "Khi lý tưởng quá cao, bạn dễ thất vọng khi thực tế không theo kịp mong đợi."
+  },
+  "stability": {
+    "label": "Ổn định và an toàn",
+    "positive": "Bạn trân trọng sự an toàn, đều đặn, ít drama trong cuộc sống.",
+    "negative": "Bám vào ổn định quá mức có thể khiến bạn ngại thay đổi dù đã đến lúc cần bước tiếp."
+  },
+  "changeLoving": {
+    "label": "Yêu thích thay đổi",
+    "positive": "Bạn có xu hướng bị thu hút bởi sự mới mẻ, khám phá và trải nghiệm.",
+    "negative": "Nếu không có hướng dài hạn, bạn dễ nhảy liên tục mà thiếu nền tảng vững."
+  },
+  "emotionalIntensity": {
+    "label": "Cảm xúc mãnh liệt",
+    "positive": "Bạn cảm xúc sâu, dễ rung động mạnh mẽ trước con người và trải nghiệm.",
+    "negative": "Cảm xúc quá mãnh liệt đôi khi khiến bạn kiệt sức hoặc phản ứng cực đoan."
+  },
+  "spiritualFocus": {
+    "label": "Hướng về tinh thần và ý nghĩa",
+    "positive": "Bạn có nhu cầu tự nhiên tìm hiểu về ý nghĩa, tâm linh, thế giới bên trong.",
+    "negative": "Nếu thiếu điểm neo thực tế, bạn dễ lạc vào suy nghĩ hoặc niềm tin cực đoan."
+  },
+  "analyticalMind": {
+    "label": "Tư duy phân tích",
+    "positive": "Bạn giỏi quan sát, phân tích, tách vấn đề thành từng phần rõ ràng.",
+    "negative": "Khi không khéo, phân tích quá nhiều dẫn tới tê liệt hành động."
+  },
+  "socialEase": {
+    "label": "Dễ kết nối xã hội",
+    "positive": "Bạn dễ trò chuyện, kết nối và tạo không khí thoải mái cho mọi người.",
+    "negative": "Nếu không giữ ranh giới, bạn dễ bị cuốn vào các tương tác nông hoặc drama xã hội."
+  },
+  "controlTendency": {
+    "label": "Xu hướng kiểm soát",
+    "positive": "Bạn thích mọi thứ rõ ràng, có trật tự và trong tầm kiểm soát.",
+    "negative": "Khi kiểm soát quá mức, bạn khiến bản thân và người khác cảm thấy ngột ngạt."
+  },
+  "overthinking": {
+    "label": "Suy nghĩ nhiều",
+    "positive": "Bạn có khả năng xem xét nhiều khía cạnh trước khi quyết định.",
+    "negative": "Nếu không biết dừng, bạn dễ kẹt trong vòng suy nghĩ và tự làm mình lo âu."
+  },
+  "selfCriticism": {
+    "label": "Tự phê bình bản thân",
+    "positive": "Bạn có tiêu chuẩn cao với bản thân, luôn muốn làm tốt hơn.",
+    "negative": "Tiếng nói tự chỉ trích quá mạnh có thể bào mòn sự tự tin và niềm vui của bạn."
+  },
+  "impatience": {
+    "label": "Nóng vội",
+    "positive": "Bạn phản ứng nhanh, ghét sự trì trệ và lãng phí thời gian.",
+    "negative": "Thiếu kiên nhẫn khiến bạn dễ nóng, khó chấp nhận tiến trình tự nhiên của mọi việc."
+  },
+  "avoidance": {
+    "label": "Xu hướng né tránh",
+    "positive": "Bạn có xu hướng rút lui khỏi môi trường không phù hợp để bảo vệ bản thân.",
+    "negative": "Nếu dùng né tránh quá lâu, bạn bỏ lỡ cơ hội chữa lành và trưởng thành qua va chạm."
+  },
+  "scatteredFocus": {
+    "label": "Tập trung phân tán",
+    "positive": "Bạn có thể quan tâm tới nhiều lĩnh vực khác nhau, giàu tò mò.",
+    "negative": "Thiếu ưu tiên rõ ràng khiến bạn làm nhiều thứ dở dang, khó thấy thành quả rõ."
+  },
+  "peoplePleasing": {
+    "label": "Chiều lòng người khác",
+    "positive": "Bạn nhạy với mong đợi của người khác và biết cách chiều lòng họ.",
+    "negative": "Nếu quên mất mình, bạn dễ sống theo tiêu chuẩn của người khác hơn là của chính bạn."
+  },
+  "perfectionism": {
+    "label": "Cầu toàn",
+    "positive": "Bạn chú ý chi tiết và muốn sản phẩm đạt chất lượng cao.",
+    "negative": "Cầu toàn quá mức khiến bạn khó hài lòng, khó cho phép mình sai và học."
+  },
+  "riskTaking": {
+    "label": "Ưa mạo hiểm",
+    "positive": "Bạn dám thử, dám bước ra khỏi vùng an toàn khi có cơ hội.",
+    "negative": "Nếu không cân nhắc, bạn dễ đưa ra quyết định bốc đồng, khó xử lý hậu quả."
+  }
+}
+
+

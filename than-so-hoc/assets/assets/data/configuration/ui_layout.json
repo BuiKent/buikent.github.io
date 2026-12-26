@@ -1,0 +1,36 @@
+{
+  "positions": {
+    "lifePath": {
+      "weight": 3,
+      "label": "Con số Chủ đạo",
+      "shortKey": "LP"
+    },
+    "expression": {
+      "weight": 2,
+      "label": "Sứ mệnh / Biểu đạt",
+      "shortKey": "EX"
+    },
+    "soulUrge": {
+      "weight": 2,
+      "label": "Nhu cầu linh hồn",
+      "shortKey": "SU"
+    },
+    "personality": {
+      "weight": 1.5,
+      "label": "Tính cách bề ngoài",
+      "shortKey": "PE"
+    },
+    "birthDay": {
+      "weight": 1.5,
+      "label": "Ngày sinh",
+      "shortKey": "BD"
+    },
+    "personalYear": {
+      "weight": 1,
+      "label": "Năm cá nhân",
+      "shortKey": "PY"
+    }
+  }
+}
+
+

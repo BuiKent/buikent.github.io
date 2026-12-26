@@ -1,0 +1,70 @@
+{
+  "questions": [
+    {
+      "id": "love_status",
+      "context": "love",
+      "text": "Hiện tại bạn đang ở trạng thái tình cảm nào?",
+      "type": "singleChoice",
+      "options": [
+        "Độc thân",
+        "Đang trong mối quan hệ",
+        "Đã kết hôn",
+        "Mối quan hệ không rõ ràng / phức tạp"
+      ]
+    },
+    {
+      "id": "love_pattern",
+      "context": "love",
+      "text": "Bạn thường gặp khó khăn lớn nhất trong tình cảm ở điểm nào?",
+      "type": "singleChoice",
+      "options": [
+        "Khó tin tưởng / mở lòng",
+        "Sợ bị ràng buộc",
+        "Hay chọn sai người / người không ổn định",
+        "Quá hi sinh, quên bản thân",
+        "Khó giữ ranh giới, dễ bị cuốn vào drama"
+      ]
+    },
+    {
+      "id": "work_status",
+      "context": "career",
+      "text": "Hiện tại bạn đang ở trạng thái công việc nào?",
+      "type": "singleChoice",
+      "options": [
+        "Đi làm thuê ổn định",
+        "Tự kinh doanh / freelance",
+        "Đang chuyển việc / tìm việc",
+        "Đang tạm nghỉ / ở nhà",
+        "Đang học tập là chính"
+      ]
+    },
+    {
+      "id": "work_feeling",
+      "context": "career",
+      "text": "Cảm xúc của bạn về công việc hiện tại?",
+      "type": "singleChoice",
+      "options": [
+        "Hài lòng, đúng hướng",
+        "Ổn nhưng thấy còn thiếu lửa",
+        "Mệt mỏi, nhiều áp lực",
+        "Muốn đổi hướng nhưng chưa biết sang đâu",
+        "Không thấy ý nghĩa trong việc đang làm"
+      ]
+    },
+    {
+      "id": "growth_focus",
+      "context": "personalGrowth",
+      "text": "Trong 6–12 tháng tới, bạn ưu tiên tập trung phát triển điều gì?",
+      "type": "singleChoice",
+      "options": [
+        "Tài chính và sự nghiệp",
+        "Tình cảm và gia đình",
+        "Sức khỏe và cân bằng thân – tâm",
+        "Khám phá bản thân, chữa lành",
+        "Mở rộng mối quan hệ, network"
+      ]
+    }
+  ]
+}
+
+

@@ -1,0 +1,961 @@
+﻿{
+  "meta": {
+    "version": "1.0-phase1",
+    "language": "vi",
+    "description": "Bộ dữ liệu thần số học cho app – Phase 1: tối ưu 'máy đọc số', giữ nguyên nội dung gốc, bổ sung title và oneLiner cho từng mục."
+  },
+  "lp": {
+    "1": {
+      "title": "Con số Chủ đạo 1 – Người tiên phong độc lập",
+      "oneLiner": "Độc lập, tiên phong, thích tự quyết và rất khó chịu khi bị kiểm soát.",
+      "fullText": "Bạn mang Con số Chủ đạo 1.\nTổng quan:\nNăng lượng số 1 liên quan đến độc lập, lãnh đạo, tiên phong và khởi đầu. Bạn thường có nhu cầu mạnh mẽ được tự quyết, đi con đường riêng và không thích bị kiểm soát. Đây là con số của tinh thần khai phá, dám làm điều chưa ai làm.\nTính cách cốt lõi:\n- Tự tin, chủ động, có xu hướng dẫn dắt thay vì đi theo.\n- Có nhiều ý tưởng mới, muốn tạo dấu ấn cá nhân.\n- Thẳng thắn, thích sự rõ ràng, nói ít làm nhiều.\nMặt sáng:\n- Khi sống tích cực, số 1 là người truyền cảm hứng, dám chịu trách nhiệm.\n- Biết tự đứng trên đôi chân của mình, không dựa dẫm.\n- Có khả năng mở đường, khởi xướng dự án, start up, bắt đầu giai đoạn mới.\nMặt bóng tối:\n- Dễ thành cố chấp, bảo thủ, chỉ muốn theo ý mình.\n- Thiếu kiên nhẫn, dễ bực bội khi người khác chậm hoặc thiếu quyết đoán.\n- Có thể trở nên ích kỷ, chỉ quan tâm mục tiêu cá nhân.\nTrong tình cảm:\n- Bạn thích được tôn trọng, không muốn bị kiểm soát.\n- Thích mối quan hệ cho phép cả hai cùng phát triển, không bó buộc.\n- Thử thách là học cách lắng nghe, mềm lại, không áp đặt người mình yêu.\nTrong công việc và tài chính:\n- Hợp với vai trò lãnh đạo, khởi nghiệp, quản lý, nghề cần quyết đoán.\n- Dễ thành công khi tự tin theo đuổi ý tưởng riêng.\n- Cần tránh liều lĩnh quá mức hoặc làm việc đơn độc không chịu hợp tác.\nBài học phát triển:\n- Học cách cân bằng giữa độc lập và hợp tác.\n- Biết lắng nghe góp ý, sử dụng sức mạnh cá nhân để nâng người khác lên.\n- Chấp nhận rằng đôi khi đi chậm lại giúp bạn đi xa hơn."
+    },
+    "2": {
+      "title": "Con số Chủ đạo 2 – Người kết nối tinh tế",
+      "oneLiner": "Nhạy cảm, tinh tế, giỏi kết nối và tạo hòa khí nhưng dễ quên mất nhu cầu của mình.",
+      "fullText": "Bạn mang Con số Chủ đạo 2.\nTổng quan:\nSố 2 là năng lượng của sự kết nối, tinh tế, hợp tác và hòa giải. Bạn thường nhạy cảm với cảm xúc người khác, dễ đồng cảm và có khả năng tạo không khí ấm áp, hài hòa.\nTính cách cốt lõi:\n- Nhạy cảm, tinh tế, dễ cảm được 'khí' trong phòng.\n- Ghét xung đột, thích hòa bình, thỏa hiệp.\n- Hướng tới hợp tác, làm việc nhóm, kết nối con người.\nMặt sáng:\n- Giỏi lắng nghe, tạo cảm giác an toàn cho người khác.\n- Trực giác tốt, cảm được điều 'không nói ra'.\n- Hợp với vai trò hỗ trợ, đối tác tin cậy, người đứng sau hậu trường.\nMặt bóng tối:\n- Dễ bị tổn thương, suy nghĩ nhiều vì lời nói nhỏ.\n- Có xu hướng né xung đột đến mức bỏ qua nhu cầu của bản thân.\n- Dễ lệ thuộc cảm xúc vào người khác, khó ra quyết định một mình.\nTrong tình cảm:\n- Rất tình cảm, chung thủy, thích gắn bó sâu.\n- Sẵn sàng hy sinh vì người mình yêu nhưng đôi khi hy sinh quá mức.\n- Bài học là học nói 'không', đặt ranh giới lành mạnh.\nTrong công việc và tài chính:\n- Hợp với nghề liên quan đến chăm sóc, tư vấn, hỗ trợ, HR, ngoại giao.\n- Làm việc tốt trong môi trường hợp tác, ít cạnh tranh gay gắt.\n- Cần tránh chọn đối tác hoặc môi trường chỉ biết lợi dụng sự tốt bụng của bạn.\nBài học phát triển:\n- Học cách tôn trọng cảm xúc mình trước khi cố gắng làm hài lòng người khác.\n- Phát triển sự tự tin, dám đứng ra nói ra nhu cầu cá nhân.\n- Nhận ra rằng sự dịu dàng là sức mạnh, không phải điểm yếu."
+    },
+    "3": {
+      "title": "Con số Chủ đạo 3 – Người sáng tạo và biểu đạt",
+      "oneLiner": "Sáng tạo, hoạt ngôn, mang năng lượng vui tươi nhưng dễ phân tán và thiếu kỷ luật.",
+      "fullText": "Bạn mang Con số Chủ đạo 3.\nTổng quan:\nSố 3 là năng lượng của sáng tạo, biểu đạt và niềm vui. Đây là con số của người thích giao tiếp, kể chuyện, chia sẻ ý tưởng và mang tiếng cười đến cho người khác.\nTính cách cốt lõi:\n- Hoạt ngôn, có khiếu ăn nói, kể chuyện cuốn hút.\n- Tư duy sáng tạo, nhiều ý tưởng nghệ thuật hoặc nội dung.\n- Thích không khí vui, nhẹ, tự do, không bị gò bó.\nMặt sáng:\n- Dễ truyền cảm hứng, tạo động lực cho người xung quanh.\n- Hợp với các lĩnh vực nghệ thuật, viết lách, biểu diễn, truyền thông.\n- Mang năng lượng trẻ trung, làm người khác cảm thấy nhẹ nhàng hơn.\nMặt bóng tối:\n- Dễ phân tán, bắt nhiều thứ rồi không theo tới cùng.\n- Có xu hướng dùng lời nói để né cảm xúc thật, đùa để che tổn thương.\n- Nếu thiếu kỷ luật, năng lực bị lãng phí.\nTrong tình cảm:\n- Lãng mạn, thích tương tác, tán gẫu, chia sẻ cảm xúc.\n- Cần người hiểu được nhu cầu được nói, được nghe, được tương tác.\n- Thử thách là học cách lắng nghe sâu, không chỉ nói phần mình.\nTrong công việc và tài chính:\n- Hợp với môi trường linh hoạt, sáng tạo, cần tương tác nhiều.\n- Có thể làm content, marketing, MC, giáo viên, nghệ sĩ, storyteller.\n- Cần xây kỷ luật và hệ thống để ý tưởng biến thành kết quả thật.\nBài học phát triển:\n- Học cách dùng khả năng biểu đạt để chữa lành, không phải để phàn nàn.\n- Rèn khả năng hoàn thành, không chỉ khởi sự.\n- Thành thật với cảm xúc của mình thay vì chỉ 'diễn' cho vui."
+    },
+    "4": {
+      "title": "Con số Chủ đạo 4 – Người xây nền tảng vững chắc",
+      "oneLiner": "Thực tế, kỷ luật, thích trật tự và ổn định nhưng dễ trở nên cứng nhắc.",
+      "fullText": "Bạn mang Con số Chủ đạo 4.\nTổng quan:\nSố 4 là năng lượng của nền tảng, trật tự, kỷ luật và tính thực tế. Bạn thường cần cảm giác ổn định, vững chắc và thích những gì rõ ràng, cụ thể.\nTính cách cốt lõi:\n- Thực tế, chăm chỉ, chịu khó xây từ gốc.\n- Suy nghĩ logic, thích kế hoạch, quy trình.\n- Không thích sự mơ hồ, thay đổi liên tục, thiếu tổ chức.\nMặt sáng:\n- Là người 'xây nhà' vững chãi, tạo cơ sở cho người khác dựa vào.\n- Đáng tin, nói được làm được, chịu trách nhiệm.\n- Hợp với công việc quản lý vận hành, tài chính, kỹ thuật, xây dựng, sản xuất.\nMặt bóng tối:\n- Dễ thành cứng nhắc, bảo thủ, sợ thay đổi.\n- Quá chú trọng chi tiết mà quên bức tranh lớn.\n- Có thể bị mắc kẹt trong guồng công việc mà quên nhu cầu tinh thần.\nTrong tình cảm:\n- Thực tế, chung thủy, thể hiện tình cảm bằng hành động hơn là lời nói.\n- Muốn mang lại cảm giác an toàn, ổn định cho người mình yêu.\n- Dễ khô khan nếu không học cách bộc lộ tình cảm bằng lời và cử chỉ nhỏ.\nTrong công việc và tài chính:\n- Phát triển tốt khi có mục tiêu cụ thể và quy trình rõ ràng.\n- Hợp xây dựng tài sản từng bước, đầu tư dài hạn, không quá mạo hiểm.\n- Thử thách là chấp nhận đổi mới, công nghệ mới, cách làm mới.\nBài học phát triển:\n- Học linh hoạt hơn, biết khi nào nên buông, không kiểm soát mọi thứ.\n- Cân bằng giữa làm việc và tận hưởng cuộc sống.\n- Nhìn thấy ý nghĩa tinh thần trong những việc rất đời thường mình đang làm."
+    },
+    "5": {
+      "title": "Con số Chủ đạo 5 – Người yêu tự do và trải nghiệm",
+      "oneLiner": "Yêu tự do, thích khám phá, linh hoạt nhưng dễ bốc đồng và thiếu kiên trì.",
+      "fullText": "Bạn mang Con số Chủ đạo 5.\nTổng quan:\nSố 5 là năng lượng của tự do, trải nghiệm, thay đổi và khám phá. Bạn thường không chịu được sự gò bó lâu dài, luôn muốn thử cái mới, đi đây đi đó, gặp gỡ nhiều kiểu người.\nTính cách cốt lõi:\n- Yêu tự do, ghét khuôn khổ cứng nhắc.\n- Thích trải nghiệm, du lịch, thay đổi môi trường.\n- Dễ hứng thú nhanh nhưng cũng chán nhanh.\nMặt sáng:\n- Mang lại màu sắc, sự mới mẻ cho tập thể.\n- Giỏi thích nghi, linh hoạt trước biến động.\n- Hợp với nghề liên quan đến du lịch, bán hàng, truyền thông, sự kiện, startup.\nMặt bóng tối:\n- Dễ rơi vào sống quá bốc đồng, ham vui, thiếu trách nhiệm.\n- Khó kiên trì với một con đường, dễ bỏ giữa chừng.\n- Có xu hướng tìm cảm giác mạnh, dễ sa vào các thói quen xấu nếu không tự chủ.\nTrong tình cảm:\n- Cần không gian và sự tin tưởng, không chịu được kiểm soát.\n- Hấp dẫn, thú vị nhưng đôi khi tạo cảm giác không ổn định cho đối phương.\n- Bài học là học cam kết và trung thực với nhu cầu thật của mình.\nTrong công việc và tài chính:\n- Phù hợp môi trường năng động, thay đổi, không bó buộc giờ hành chính cứng.\n- Có thể kiếm tiền tốt từ các lĩnh vực sáng tạo, thương mại, du lịch, truyền thông.\n- Cần xây kỷ luật tài chính, tránh chi tiêu theo hứng.\nBài học phát triển:\n- Học cách cân bằng giữa tự do và trách nhiệm.\n- Thay vì chạy trốn sự nhàm chán, hãy học tạo niềm vui trong những việc đơn giản.\n- Dùng tò mò và ham khám phá vào việc phát triển bản thân, không chỉ để giải trí."
+    },
+    "6": {
+      "title": "Con số Chủ đạo 6 – Người chăm sóc và chữa lành",
+      "oneLiner": "Ấm áp, trách nhiệm, yêu gia đình nhưng dễ ôm hết việc và quên mất bản thân.",
+      "fullText": "Bạn mang Con số Chủ đạo 6.\nTổng quan:\nSố 6 là năng lượng của trách nhiệm, chăm sóc, gia đình và chữa lành. Bạn thường có xu hướng lo cho người khác, muốn mọi người xung quanh được ấm êm, hài hòa.\nTính cách cốt lõi:\n- Quan tâm, giàu lòng trắc ẩn, dễ thấy mình có trách nhiệm với người khác.\n- Yêu cái đẹp, sự tinh tế, thích không gian gọn gàng, ấm cúng.\n- Thường bị kéo vào vai 'người gánh việc', 'người hòa giải'.\nMặt sáng:\n- Giỏi chăm sóc, hỗ trợ, dạy dỗ, làm người khác thấy an tâm.\n- Hợp với các nghề liên quan đến giáo dục, tư vấn, y tế, nghệ thuật, thiết kế, làm đẹp.\n- Có khả năng tạo nên mái ấm, đội nhóm gắn kết.\nMặt bóng tối:\n- Dễ ôm hết trách nhiệm, làm thay phần của người khác.\n- Có xu hướng kiểm soát dưới danh nghĩa 'quan tâm', khiến người khác ngột ngạt.\n- Tự trách bản thân khi không giúp được ai đó, dù việc đó không thuộc phạm vi của mình.\nTrong tình cảm:\n- Tình cảm sâu sắc, tận tâm, thường đặt gia đình lên cao.\n- Thích chăm lo từng chi tiết nhỏ cho người mình yêu.\n- Bài học là không đánh mất bản thân trong vai trò làm vợ, chồng, cha mẹ hay người yêu.\nTrong công việc và tài chính:\n- Hợp những công việc mang lại giá trị cho cộng đồng, gia đình, trẻ em, phụ nữ.\n- Có gu thẩm mỹ tốt, dễ làm đẹp trong nghệ thuật, trang trí, thời trang.\n- Cần tránh dùng tiền như cách bù đắp cảm xúc, mua sắm hoặc cho tặng quá tay.\nBài học phát triển:\n- Học cách chăm sóc bản thân trước khi chăm người khác.\n- Đặt ranh giới với trách nhiệm, phân biệt đâu là phần của mình, đâu là phần của người khác.\n- Chấp nhận rằng không thể làm hài lòng tất cả mọi người."
+    },
+    "7": {
+      "title": "Con số Chủ đạo 7 – Người tìm kiếm chiều sâu và sự thật",
+      "oneLiner": "Chiêm nghiệm, phân tích, nội tâm sâu nhưng dễ overthinking và thu mình.",
+      "fullText": "Bạn mang Con số Chủ đạo 7.\nTổng quan:\nSố 7 là năng lượng của chiêm nghiệm, phân tích, tìm kiếm sự thật và chiều sâu tinh thần. Người số 7 thường không hài lòng với câu trả lời hời hợt, luôn muốn hiểu 'tại sao' đằng sau mọi chuyện. Các nguồn numerology thường mô tả 7 là người tìm kiếm tri thức, trực giác mạnh và thiên về nội tâm.\nTính cách cốt lõi:\n- Phân tích, hay suy nghĩ, thích đào sâu bản chất vấn đề.\n- Hướng nội, cần thời gian một mình để nạp lại năng lượng.\n- Dễ cảm nhận năng lượng, tinh tế với thế giới vô hình, trực giác mạnh.\nMặt sáng:\n- Giỏi nghiên cứu, học sâu một lĩnh vực.\n- Có khả năng nhìn ra những quy luật, ý nghĩa ẩn phía sau sự kiện.\n- Hợp với các ngành nghiên cứu, data, công nghệ, tâm lý, triết học, tâm linh, chữa lành.\nMặt bóng tối:\n- Dễ overthinking, suy nghĩ quá nhiều rồi tự làm mình mệt.\n- Có xu hướng hoài nghi, khó tin người, khó chia sẻ cảm xúc thật.\n- Nếu tổn thương, số 7 có thể rút vào thế giới riêng, cắt kết nối với bên ngoài.\nTrong tình cảm:\n- Không dễ mở lòng ngay từ đầu, nhưng khi đã tin thì rất sâu sắc.\n- Cần người tôn trọng không gian riêng, không ép phải chia sẻ mọi thứ.\n- Bài học là dám thể hiện cảm xúc, nói ra nhu cầu, không chỉ phân tích trong đầu.\nTrong công việc và tài chính:\n- Hợp với công việc cần nghiên cứu, đào sâu, làm một mình hoặc trong nhóm nhỏ.\n- Có thể rất giỏi trong phân tích, chiến lược, khoa học, công nghệ, tâm linh ứng dụng.\n- Cần tránh bị mắc kẹt trong chuẩn bị, nghiên cứu quá lâu mà không hành động.\nBài học phát triển:\n- Cân bằng giữa lý trí và cảm xúc, giữa phân tích và trải nghiệm.\n- Học cách tin vào cuộc sống và con người, không chỉ tin vào logic của mình.\n- Biết chia sẻ hiểu biết để giúp người khác, thay vì giữ hết trong đầu."
+    },
+    "8": {
+      "title": "Con số Chủ đạo 8 – Người làm chủ nguồn lực và thành tựu",
+      "oneLiner": "Mạnh về quản lý, tài chính, tham vọng cao nhưng dễ bị cuốn vào tiền bạc và quyền lực.",
+      "fullText": "Bạn mang Con số Chủ đạo 8.\nTổng quan:\nSố 8 là năng lượng của sức mạnh, quản lý, vật chất và thành tựu. Đây là con số của quyền lực, tài chính, khả năng tổ chức và vận hành hệ thống. Con số 8 thường liên quan đến thành công vật chất và bài học về trách nhiệm với quyền lực.\nTính cách cốt lõi:\n- Thực tế, định hướng mục tiêu, thích thấy kết quả rõ ràng.\n- Có tố chất lãnh đạo, điều phối nguồn lực, ra quyết định.\n- Nhạy với tiền bạc, tài sản, thành tích.\nMặt sáng:\n- Có khả năng xây dựng sự nghiệp, doanh nghiệp, tổ chức.\n- Biết nhìn bức tranh lớn, kết nối con người và nguồn lực để đạt mục tiêu.\n- Hợp với kinh doanh, quản lý, tài chính, bất động sản, lĩnh vực cần quyết đoán.\nMặt bóng tối:\n- Dễ bị cuốn vào tham vọng, quên mất cảm xúc và đời sống nội tâm.\n- Có thể trở nên độc đoán, kiểm soát, quá coi trọng tiền.\n- Nếu không cân bằng, 8 có thể trải qua các bài test mạnh về tài chính và quyền lực.\nTrong tình cảm:\n- Thể hiện tình cảm bằng việc lo chu toàn, xây dựng tương lai vững chắc.\n- Đôi khi khó mềm mại, khó bộc lộ nhu cầu yếu đuối.\n- Bài học là học cách lắng nghe, chia sẻ cảm xúc thay vì chỉ giải quyết bằng tiền hoặc lý trí.\nTrong công việc và tài chính:\n- Có tiềm năng tạo ra của cải lớn nếu đi đúng hướng và có đạo đức.\n- Hợp với vai trò quản lý cấp cao, kinh doanh, đầu tư, đàm phán.\n- Cần chú ý bài học nhân quả, tránh kiếm tiền bằng cách làm tổn hại người khác.\nBài học phát triển:\n- Sử dụng sức mạnh và nguồn lực để phục vụ, không chỉ để khẳng định cái tôi.\n- Cân bằng giữa thành công bên ngoài và bình an bên trong.\n- Học buông những thứ không còn phù hợp, không bám chấp vào quyền lực."
+    },
+    "9": {
+      "title": "Con số Chủ đạo 9 – Người nhân văn và lý tưởng",
+      "oneLiner": "Nhân ái, giàu lý tưởng, hướng về cộng đồng nhưng dễ ôm đau khổ và bi kịch hóa.",
+      "fullText": "Bạn mang Con số Chủ đạo 9.\nTổng quan:\nSố 9 là năng lượng của nhân ái, kết thúc chu kỳ, cho đi và lý tưởng. Đây là con số của người hướng về cộng đồng, hay suy nghĩ cho người khác và thường mang màu sắc nghệ sĩ hoặc nhân văn.\nTính cách cốt lõi:\n- Nhạy cảm trước nỗi đau của người khác.\n- Có tầm nhìn rộng, thích nói về ý nghĩa, giá trị, nhân văn.\n- Thường mang chút 'đa cảm', chiều sâu cảm xúc.\nMặt sáng:\n- Hợp với các hoạt động thiện nguyện, giáo dục, chữa lành, nghệ thuật, xã hội.\n- Có sức ảnh hưởng cảm xúc lên người khác, truyền cảm hứng bằng câu chuyện.\n- Sống có lý tưởng, muốn làm điều gì đó lớn hơn bản thân.\nMặt bóng tối:\n- Dễ ôm hết nỗi đau của người khác vào mình, kiệt sức cảm xúc.\n- Có thể bị thất vọng khi thực tế không như lý tưởng.\n- Dễ rơi vào bi kịch hóa, cảm giác bị bỏ rơi, không được thấu hiểu.\nTrong tình cảm:\n- Yêu sâu, dễ hy sinh, đôi khi quá lý tưởng hóa người mình yêu.\n- Cần học phân biệt giữa thương và cứu, giữa yêu và gánh trách nhiệm thay.\n- Bài học là học cho đi mà không tự làm mình cạn kiệt.\nTrong công việc và tài chính:\n- Hợp ngành nhân văn, nghệ thuật, xã hội, chăm sóc, tâm linh, chữa lành.\n- Có thể kiếm tiền từ việc mang lại giá trị cho cộng đồng.\n- Cần học kỹ năng thực tế, quản lý tài chính, không chỉ dựa vào cảm hứng.\nBài học phát triển:\n- Học buông những gì đã đến lúc kết thúc, không bám vào quá khứ.\n- Dùng trái tim nhân ái nhưng đi kèm ranh giới lành mạnh.\n- Chấp nhận rằng không thể cứu cả thế giới, nhưng có thể làm tốt phần của mình."
+    },
+    "11": {
+      "title": "Con số Chủ đạo 11 – Master Number trực giác và thức tỉnh",
+      "oneLiner": "Trực giác rất mạnh, cực nhạy cảm với năng lượng, dễ truyền cảm hứng nhưng cũng dễ quá tải.",
+      "fullText": "Bạn mang Con số Chủ đạo 11 – một trong các Master Number.\nTổng quan:\nCon số 11 được xem là con số trực giác, thức tỉnh tinh thần và cảm nhận sâu sắc. Nó như một kênh kết nối với trực giác, nguồn cảm hứng và ý nghĩa tâm linh cao hơn. Năng lượng 11 vừa mang tính nhạy cảm, vừa mang áp lực vì độ 'mạnh' của nó.\nTính cách cốt lõi:\n- Trực giác rất nhạy, dễ cảm năng lượng, dễ mơ, dễ nhận tín hiệu tinh tế.\n- Nhạy cảm, đôi khi dễ lo âu, dễ bị quá tải nếu môi trường nặng.\n- Có xu hướng tìm kiếm ý nghĩa sâu xa, câu hỏi lớn về cuộc sống.\nMặt sáng:\n- Có khả năng truyền cảm hứng, làm cầu nối giữa thực tế và tinh thần.\n- Hợp với các lĩnh vực sáng tạo, nghệ thuật, chữa lành, tâm linh ứng dụng, mentoring.\n- Khi cân bằng, 11 có thể dẫn đường cho người khác bằng trực giác và trải nghiệm của mình.\nMặt bóng tối:\n- Nếu thiếu nền tảng thực tế, dễ rơi vào lo âu, hoang mang, trầm cảm.\n- Dễ bị 'ngợp' bởi cảm xúc và năng lượng người khác.\n- Có thể chạy trốn cảm xúc bằng công việc, giải trí hoặc các thói quen gây nghiện.\nTrong tình cảm:\n- Rất nhạy, cảm được những thay đổi rất nhỏ trong mối quan hệ.\n- Cần người bạn đồng hành biết lắng nghe và tôn trọng thế giới nội tâm của mình.\n- Bài học là học giao tiếp rõ ràng, không chỉ chờ đối phương 'tự hiểu'.\nTrong công việc và tài chính:\n- Phát huy tốt khi làm những việc có ý nghĩa, được kết nối với giá trị lớn hơn tiền.\n- Có khả năng sáng tạo nội dung, dẫn dắt, giảng dạy, chữa lành, nghệ thuật.\n- Cần xây nền tảng thực tế: kỹ năng, kế hoạch, kỷ luật tài chính để tránh chao đảo.\nBài học phát triển:\n- Học 'nối đất' cho năng lượng trực giác: chăm sóc cơ thể, thói quen sống lành mạnh.\n- Biết chọn lọc môi trường và người ở gần, tránh overload năng lượng.\n- Dùng sự nhạy cảm như món quà để nâng mình và người khác, không phải gánh nặng."
+    },
+    "22": {
+      "title": "Con số Chủ đạo 22 – Master Builder kiến tạo hệ thống",
+      "oneLiner": "Tầm nhìn lớn, tư duy hệ thống, có khả năng biến ý tưởng thành cấu trúc nhưng áp lực nội tâm rất cao.",
+      "fullText": "Bạn mang Con số Chủ đạo 22 – Master Number 'nhà kiến tạo'.\nTổng quan:\nCon số 22 được gọi là Master Builder: có khả năng biến ý tưởng lớn thành cấu trúc thực tế. Năng lượng này kết hợp trực giác (2) với tính xây dựng, hệ thống (4) ở mức độ cao hơn bình thường.\nTính cách cốt lõi:\n- Có tầm nhìn lớn, hay nghĩ đến dự án quy mô, xây hệ thống, tổ chức.\n- Suy nghĩ thực tế, biết cách chia nhỏ việc để thực hiện.\n- Cảm nhận được trách nhiệm với cộng đồng hoặc điều gì đó lớn hơn cá nhân.\nMặt sáng:\n- Có khả năng tạo ra công trình, dự án, doanh nghiệp, tổ chức có ảnh hưởng.\n- Giỏi kết nối nguồn lực, con người, thời điểm.\n- Hợp với vai trò lãnh đạo dự án, xây dựng hệ thống đào tạo, cộng đồng, tổ chức lâu dài.\nMặt bóng tối:\n- Áp lực rất lớn, dễ cảm thấy mình 'chưa đủ' so với kỳ vọng.\n- Nếu thiếu kỷ luật, 22 dễ rơi vào hỗn loạn, bỏ dở dự án dang dở.\n- Có thể bị mắc kẹt giữa lý tưởng lớn và thực tế còn nhiều giới hạn.\nTrong tình cảm:\n- Cần người hiểu được mình bận nhiều, mang nhiều trách nhiệm.\n- Có xu hướng lo cho việc lớn mà quên chăm chút những điều nhỏ.\n- Bài học là dành chất lượng cho người mình yêu, không chỉ số lượng thời gian.\nTrong công việc và tài chính:\n- Có tiềm năng xây dựng tài sản, dự án lớn, hợp với kinh doanh, quản trị, xây dựng hệ thống.\n- Dễ thành công khi biết vừa mơ lớn vừa hành động từng bước nhỏ thực tế.\n- Cần tránh ôm quá nhiều cùng lúc, dẫn đến vỡ kế hoạch.\nBài học phát triển:\n- Chấp nhận tiến trình: mọi dự án lớn đều bắt đầu từ những bước rất nhỏ.\n- Học ủy quyền, làm việc cùng người khác thay vì gánh hết.\n- Dùng tầm nhìn để phục vụ cộng đồng, không chỉ để chứng minh giá trị cá nhân."
+    },
+    "33": {
+      "title": "Con số Chủ đạo 33 – Master Healer/Teacher chữa lành và dẫn dắt",
+      "oneLiner": "Rất nhạy với nỗi đau người khác, có năng lượng chữa lành mạnh nhưng dễ kiệt sức và tự trách.",
+      "fullText": "Bạn mang Con số Chủ đạo 33 – Master Number 'người thầy chữa lành'.\nTổng quan:\nSố 33 thường được xem là năng lượng cao của số 6: chăm sóc, yêu thương, chữa lành, cộng thêm trách nhiệm tinh thần và tầm ảnh hưởng rộng hơn. Đây là con số của người có tiềm năng làm thầy, cố vấn, người dẫn đường cảm xúc và tinh thần cho người khác.\nTính cách cốt lõi:\n- Rất nhạy với nỗi đau của người khác, dễ đồng cảm sâu.\n- Có nhu cầu tự nhiên muốn giúp, muốn nâng người khác lên.\n- Thường bị kéo vào vai cố vấn, người lắng nghe, người cho lời khuyên.\nMặt sáng:\n- Có khả năng chữa lành qua lời nói, sự hiện diện, nghệ thuật hoặc hành động.\n- Hợp với vai trò giáo viên, coach, healer, người dẫn dắt cộng đồng, người làm nội dung truyền cảm hứng.\n- Khi cân bằng, năng lượng 33 rất đẹp, tạo không gian an toàn cho nhiều người.\nMặt bóng tối:\n- Dễ kiệt sức cảm xúc vì ôm quá nhiều người, quá nhiều trách nhiệm.\n- Có xu hướng quên bản thân, chỉ chăm người khác.\n- Nếu tổn thương, 33 có thể rơi vào cảm giác tội lỗi, tự trách rất mạnh.\nTrong tình cảm:\n- Yêu sâu, giàu sự hy sinh, thích chăm sóc người mình yêu.\n- Cần học phân biệt giữa yêu thương và cứu rỗi.\n- Bài học là đặt mặt nạ dưỡng khí cho mình trước, rồi mới giúp người khác.\nTrong công việc và tài chính:\n- Hợp những lĩnh vực kết hợp giữa phục vụ con người và sáng tạo: giáo dục, nghệ thuật, chữa lành, tư vấn, nội dung truyền cảm hứng.\n- Có thể tạo thu nhập tốt khi học cách định giá công sức, không cho đi vô điều kiện mãi.\n- Cần học kỹ năng quản lý thời gian và năng lượng để không burn out.\nBài học phát triển:\n- Chấp nhận mình cũng là con người, có giới hạn, không phải phải luôn mạnh mẽ.\n- Học nói 'không' với những yêu cầu vượt quá sức mình.\n- Dùng khả năng chữa lành một cách có cấu trúc, có giới hạn, có sự bảo vệ cho chính bản thân."
+    }
+  },
+  "personalYear": {
+    "1": {
+      "title": "Năm cá nhân 1 – Khởi đầu và gieo hạt",
+      "oneLiner": "Năm mở chu kỳ mới, ưu tiên bắt đầu và định hướng hơn là cầu toàn.",
+      "fullText": "Năm cá nhân 1: Khởi đầu và gieo hạt.\nTổng quan:\nNhiều trường phái numerology xem năm 1 là mở đầu của một chu kỳ 9 năm mới. Đây là thời điểm tốt để khởi động dự án, thay đổi hướng đi, bắt đầu giai đoạn mới trong công việc hoặc cuộc sống. Năng lượng của năm 1 thiên về hành động, chủ động và định hướng tương lai.\nXu hướng chính:\n- Có cơ hội mới xuất hiện: công việc, dự án, mối quan hệ, môi trường sống.\n- Tinh thần độc lập tăng lên, muốn tự quyết nhiều hơn.\n- Dễ có cảm hứng làm mới bản thân: hình ảnh, phong cách sống, tư duy.\nCần chú ý:\n- Đừng mang cả 'hành lý cũ' từ chu kỳ trước vào giai đoạn mới, hãy dọn bớt.\n- Tránh ôm quá nhiều việc khởi động cùng lúc, chọn một vài hướng quan trọng.\n- Đừng chờ mọi thứ hoàn hảo mới bắt đầu, cứ đi những bước đầu tiên.\nGợi ý hành động:\n- Đặt mục tiêu rõ ràng cho 1 đến 3 năm tới.\n- Bắt đầu một thói quen mới tốt cho sức khỏe hoặc sự nghiệp.\n- Dám thử điều trước đây bạn chỉ dám nghĩ chứ chưa làm."
+    },
+    "2": {
+      "title": "Năm cá nhân 2 – Hợp tác, tinh chỉnh và nuôi dưỡng",
+      "oneLiner": "Năm chậm lại để xây quan hệ, tinh chỉnh kế hoạch và học kiên nhẫn.",
+      "fullText": "Năm cá nhân 2: Hợp tác, tinh chỉnh và nuôi dưỡng.\nTổng quan:\nSau năm 1 đầy khởi động, năm 2 thường là giai đoạn chậm lại để tinh chỉnh, xây mối quan hệ và học kiên nhẫn. Năng lượng số 2 thiên về kết nối, lắng nghe và cùng làm với người khác.\nXu hướng chính:\n- Nhiều tình huống liên quan đến đối tác, đồng đội, người yêu, gia đình.\n- Các kế hoạch năm trước cần được điều chỉnh chi tiết, không còn phi nước đại.\n- Độ nhạy cảm tăng, dễ bị ảnh hưởng bởi cảm xúc của người khác.\nCần chú ý:\n- Tránh nóng vội, muốn thấy kết quả lớn ngay lập tức.\n- Học giao tiếp mềm, rõ, tránh tích tụ ấm ức rồi bùng nổ.\n- Cẩn thận với việc hy sinh bản thân quá mức chỉ để giữ hòa khí.\nGợi ý hành động:\n- Xây kỹ kỹ năng làm việc nhóm, kỹ năng lắng nghe.\n- Dành thời gian xây nền tảng cho các mối quan hệ quan trọng.\n- Cho phép mình chậm lại, chăm sóc cảm xúc và cơ thể."
+    },
+    "3": {
+      "title": "Năm cá nhân 3 – Sáng tạo và mở rộng xã hội",
+      "oneLiner": "Năm nhiều cơ hội giao lưu, thể hiện bản thân và phát triển kỹ năng giao tiếp.",
+      "fullText": "Năm cá nhân 3: Sáng tạo, biểu đạt và mở rộng xã hội.\nTổng quan:\nNăm 3 thường được xem là giai đoạn nhiều cơ hội để giao lưu, học hỏi, thể hiện bản thân. Năng lượng của số 3 hỗ trợ mạnh cho việc nói, viết, chia sẻ, sáng tạo nội dung và mở rộng vòng tròn xã hội.\nXu hướng chính:\n- Nhiều lời mời đi chơi, sự kiện, networking, hoạt động cộng đồng.\n- Cảm hứng sáng tạo tăng: học lớp mới, làm dự án cá nhân, thử nội dung mới.\n- Tâm trạng dễ lên xuống theo môi trường và tương tác xã hội.\nCần chú ý:\n- Tránh lan man, ôm quá nhiều hoạt động mà không có trọng tâm.\n- Cẩn thận với việc nói quá đà, lỡ lời, drama không đáng có.\n- Đừng dùng vui chơi hoặc mạng xã hội để né cảm xúc khó chịu.\nGợi ý hành động:\n- Tập trung vào 1–2 kênh thể hiện: viết, nói, vẽ, quay video, dạy học.\n- Xây hình ảnh cá nhân theo hướng chân thật, nhất quán.\n- Dùng năm nay để luyện kỹ năng thuyết trình, giao tiếp, storytelling."
+    },
+    "4": {
+      "title": "Năm cá nhân 4 – Xây nền tảng và kỷ luật",
+      "oneLiner": "Năm xây móng, nhiều việc phải 'cày' nhưng tạo nền cho tương lai.",
+      "fullText": "Năm cá nhân 4: Xây nền tảng, kỷ luật và ổn định.\nTổng quan:\nNăm 4 giống như giai đoạn 'xây móng' cho nhà. Đây không hẳn là năm hào nhoáng, nhưng rất quan trọng để tạo nền tảng cho sự phát triển lâu dài. Năng lượng của số 4 liên quan đến kỷ luật, cấu trúc, sức khỏe và tài chính.\nXu hướng chính:\n- Công việc tăng về khối lượng hoặc trách nhiệm.\n- Cần sắp xếp lại thời gian, hệ thống, quy trình làm việc.\n- Các vấn đề về sức khỏe, thói quen sinh hoạt hoặc tài chính được đưa ra ánh sáng để xử lý.\nCần chú ý:\n- Tránh than vãn vì thấy mọi thứ nặng nề; đây là giai đoạn xây nền chứ không phải giai đoạn gặt.\n- Đừng cố gồng ôm tất cả, hãy chia nhỏ việc và làm từng bước.\n- Cẩn thận với stress tích tụ, cần nghỉ hợp lý.\nGợi ý hành động:\n- Xây thói quen kỷ luật: giờ giấc, tập luyện, ngủ nghỉ.\n- Sắp xếp lại tài chính: chi tiêu, nợ, tiết kiệm, bảo hiểm.\n- Xây hệ thống làm việc rõ ràng để tương lai nhẹ hơn."
+    },
+    "5": {
+      "title": "Năm cá nhân 5 – Biến động và tự do",
+      "oneLiner": "Năm nhiều thay đổi, dịch chuyển và cơ hội khám phá – kèm bài test về kỷ luật.",
+      "fullText": "Năm cá nhân 5: Biến động, tự do và thay đổi.\nTổng quan:\nNăm 5 thường mang theo năng lượng thay đổi, dịch chuyển, bất ngờ. Đây là giai đoạn vũ trụ 'lắc' bạn ra khỏi vùng an toàn để bạn trải nghiệm nhiều hơn, linh hoạt hơn. Năm 5 thường được xem như năm của tự do và biến động.\nXu hướng chính:\n- Có thể có thay đổi về công việc, nơi ở, mối quan hệ, lối sống.\n- Nhiều cơ hội đi lại, du lịch, gặp gỡ người mới.\n- Tâm trạng dễ hứng khởi nhưng cũng dễ chán.\nCần chú ý:\n- Tránh quyết định bốc đồng chỉ vì muốn thoát cảm giác chán nản.\n- Cẩn thận với các thói quen quá đà: ăn chơi, chi tiêu, mua sắm, nghiện mạng.\n- Tránh vừa muốn tự do tuyệt đối, vừa muốn người khác phải cam kết với mình.\nGợi ý hành động:\n- Chủ động tạo thay đổi tích cực: học cái mới, thử dự án mới, thay đổi lối sống lành mạnh.\n- Xây một vài nguyên tắc tối thiểu để không bị cuốn trôi.\n- Xem các biến động như cơ hội điều chỉnh hướng đi."
+    },
+    "6": {
+      "title": "Năm cá nhân 6 – Gia đình, trách nhiệm và chữa lành",
+      "oneLiner": "Năm quay về với gia đình, nhà cửa, các mối quan hệ thân thiết và trách nhiệm.",
+      "fullText": "Năm cá nhân 6: Gia đình, trách nhiệm và chữa lành.\nTổng quan:\nNăm 6 thường liên quan mạnh đến gia đình, nhà cửa, mối quan hệ thân thiết và trách nhiệm. Năng lượng số 6 hướng bạn về những gì thật sự quan trọng với trái tim mình: người thân, mái nhà, cộng đồng gần gũi.\nXu hướng chính:\n- Các việc liên quan đến nhà cửa, cưới hỏi, con cái, người thân trở nên nổi bật.\n- Có thể phải gánh thêm trách nhiệm: chăm sóc ai đó, lo cho gia đình.\n- Cảm xúc lên xuống theo tình trạng các mối quan hệ quan trọng.\nCần chú ý:\n- Tránh ôm hết mọi việc, trở thành 'anh hùng gánh team' trong gia đình.\n- Đừng bỏ qua bản thân vì mải chăm người khác.\n- Cẩn thận với xu hướng kiểm soát người mình thương dưới tên 'quan tâm'.\nGợi ý hành động:\n- Chữa lành các mối quan hệ cũ, nói chuyện những điều tồn đọng.\n- Sắp xếp lại không gian sống cho ấm áp, lành mạnh hơn.\n- Học phân chia việc và trách nhiệm, không gánh thay tất cả."
+    },
+    "7": {
+      "title": "Năm cá nhân 7 – Nội tâm và chiêm nghiệm",
+      "oneLiner": "Năm hướng vào bên trong, học, hiểu mình sâu hơn thay vì mở rộng ra ngoài.",
+      "fullText": "Năm cá nhân 7: Nội tâm, chiêm nghiệm và học hỏi.\nTổng quan:\nNăm 7 thường là giai đoạn hướng vào bên trong. Thay vì mở rộng ra ngoài, năm này khuyến khích bạn dừng lại, soi lại hành trình, học sâu hơn và kết nối với phần bên trong mình. Năng lượng số 7 liên quan đến tri thức, tâm linh, trực giác.\nXu hướng chính:\n- Ít hứng thú với ồn ào bên ngoài, thích ở một mình hơn.\n- Nhiều câu hỏi về ý nghĩa, hướng đi, bản chất các mối quan hệ.\n- Có nhu cầu học một thứ gì đó sâu hơn: chuyên môn, tâm lý, tâm linh, chữa lành.\nCần chú ý:\n- Tránh cô lập bản thân hoàn toàn, cắt hết kết nối.\n- Đừng dùng phân tích để né cảm xúc, hãy cho phép mình cảm.\n- Cẩn thận với xu hướng bi quan hoặc 'nghi ngờ tất cả'.\nGợi ý hành động:\n- Dành thời gian cho việc học, đọc, thiền, viết nhật ký.\n- Chọn một vài người để chia sẻ thật, không cần nhiều.\n- Xem năm này như năm 'reset bên trong' để chuẩn bị cho giai đoạn tăng tốc sau."
+    },
+    "8": {
+      "title": "Năm cá nhân 8 – Thành tựu, tài chính và quyền lực cá nhân",
+      "oneLiner": "Năm của kết quả cụ thể: tiền bạc, công việc, thành tích và bài học về quyền lực.",
+      "fullText": "Năm cá nhân 8: Thành tựu, tài chính và quyền lực cá nhân.\nTổng quan:\nNăm 8 thường được xem là năm của kết quả cụ thể: tiền bạc, công việc, thành tích. Năng lượng số 8 liên quan đến sức mạnh cá nhân, vị trí, sự công nhận và bài học về việc dùng quyền lực thế nào cho đúng.\nXu hướng chính:\n- Cơ hội thăng tiến, tăng thu nhập, mở rộng kinh doanh.\n- Các vấn đề về tiền, nợ, hợp đồng, tài sản nổi bật hơn.\n- Cảm nhận rõ áp lực phải 'làm cho ra kết quả'.\nCần chú ý:\n- Tránh làm việc quá sức, bỏ quên sức khỏe vì thành tích.\n- Đừng để tham vọng cuốn mình vào cạnh tranh thiếu lành mạnh.\n- Cẩn thận với quyết định tài chính lớn, xem kỹ điều khoản.\nGợi ý hành động:\n- Rà soát lại mục tiêu sự nghiệp, tài chính, nâng chuẩn nếu cần.\n- Làm việc với tinh thần chuyên nghiệp, rõ ràng, có trách nhiệm.\n- Dùng năm này để học kỹ năng quản lý tài chính, đàm phán, lãnh đạo."
+    },
+    "9": {
+      "title": "Năm cá nhân 9 – Kết thúc và chuyển hóa",
+      "oneLiner": "Năm khép chu kỳ cũ, buông bớt để chuẩn bị cho vòng mới.",
+      "fullText": "Năm cá nhân 9: Kết thúc, buông bỏ và chuyển hóa.\nTổng quan:\nNăm 9 thường là giai đoạn khép lại chu kỳ 9 năm, giải phóng những gì đã cũ để chuẩn bị cho vòng mới. Đây là năm của kết thúc, thanh lọc, buông bỏ và chữa lành sâu.\nXu hướng chính:\n- Một số mối quan hệ, công việc, dự án có thể kết thúc hoặc đổi hình dạng.\n- Cảm xúc hoài niệm, nhìn lại chặng đường đã qua.\n- Nhiều thứ từng cố giữ nay tự nhiên trôi đi nếu đã hết duyên.\nCần chú ý:\n- Tránh bám víu những gì đã rõ ràng không còn phù hợp.\n- Đừng vội hoảng khi có nhiều thứ kết thúc; đó là không gian cho điều mới sau này.\n- Cẩn thận với xu hướng tự làm mình bi kịch hóa, trách mình, trách đời.\nGợi ý hành động:\n- Dọn dẹp: đồ đạc, mối quan hệ, dự án dở dang, niềm tin cũ.\n- Cho phép mình khóc, buồn, nhớ nhưng đồng thời biết ơn và buông.\n- Hoàn thiện những việc còn dang dở quan trọng, trả nợ, nói lời tạm biệt cần thiết."
+    },
+    "11": {
+      "title": "Năm cá nhân 11 – Năm trực giác và thức tỉnh tinh thần",
+      "oneLiner": "Năm đặc biệt, trực giác tăng mạnh và nhiều trải nghiệm thức tỉnh bên trong.",
+      "fullText": "Năm cá nhân 11: Thức tỉnh tinh thần và trực giác.\nTổng quan:\nNăm 11 là một trong các Master Number trong numerology, mang năng lượng thức tỉnh tinh thần, trực giác mạnh và cảm nhận sâu sắc. Đây là năm đặc biệt khi bạn được kêu gọi kết nối với phần tinh thần cao hơn của mình.\nXu hướng chính:\n- Trực giác trở nên rất nhạy, dễ cảm nhận năng lượng và tín hiệu tinh tế.\n- Nhiều cơ hội học hỏi về tâm linh, chữa lành, phát triển bản thân.\n- Các mối quan hệ có thể có những thay đổi sâu sắc, hướng về chiều sâu hơn.\nCần chú ý:\n- Tránh quá tải cảm xúc, cần 'nối đất' bằng thói quen sống lành mạnh.\n- Đừng để trực giác dẫn bạn vào hoang mang, cần kết hợp với thực tế.\n- Cẩn thận với xu hướng trốn vào thế giới tưởng tượng, cần cân bằng.\nGợi ý hành động:\n- Dành thời gian cho thiền, viết nhật ký, kết nối với thiên nhiên.\n- Chọn môi trường và người ở gần một cách có ý thức, tránh năng lượng tiêu cực.\n- Dùng trực giác để đưa ra lựa chọn thực tế, không chỉ mơ mộng."
+    }
+  },
+  "birthDay": {
+    "1": {
+      "title": "Ngày sinh 1 – Tiên phong và tự chủ",
+      "oneLiner": "Chủ động, mạnh mẽ, thích làm theo cách riêng và dẫn dắt người khác.",
+      "fullText": "Bạn sinh ngày 1.\nTổng quan:\nNgày sinh 1 nhấn mạnh chủ đề độc lập, tự chủ, tiên phong. Bạn thường muốn làm theo cách riêng, ít khi chấp nhận bị dẫn dắt quá chặt.\nƯu điểm:\n- Chủ động, mạnh mẽ, dám đứng ra dẫn dắt.\n- Tự tin, có ý chí, ít ngại bắt đầu việc mới.\nThách thức:\n- Dễ nóng nảy, thiếu kiên nhẫn khi người khác chậm.\n- Khó nghe góp ý, đôi khi hơi cực đoan theo ý mình.\nMặt tối:\n- Có thể trở nên cô lập, 'một mình một kiểu'.\n- Dễ mang cảm giác phải tự lo tất cả, không nhận giúp đỡ.\nGợi ý phát triển:\n- Học lắng nghe và tôn trọng tốc độ, cách làm của người khác.\n- Dùng sự mạnh mẽ để bảo vệ, nâng đỡ chứ không áp đặt."
+    },
+    "2": {
+      "title": "Ngày sinh 2 – Tinh tế và nhạy cảm",
+      "oneLiner": "Nhạy cảm, tinh tế, giỏi lắng nghe nhưng dễ bị tổn thương và giữ trong lòng.",
+      "fullText": "Bạn sinh ngày 2.\nTổng quan:\nNgày sinh 2 nhấn mạnh sự tinh tế, nhạy cảm và nhu cầu kết nối. Bạn dễ cảm được không khí xung quanh và phản ứng mạnh với cảm xúc người khác.\nƯu điểm:\n- Biết lắng nghe, dễ thấu hiểu tâm trạng người đối diện.\n- Giỏi hợp tác, làm việc nhóm, tạo hòa khí.\nThách thức:\n- Dễ bị tổn thương vì những chi tiết nhỏ.\n- Có xu hướng né xung đột, giữ trong lòng.\nMặt tối:\n- Lệ thuộc cảm xúc, dễ bị kéo theo tâm trạng của người khác.\n- Sợ làm người khác buồn nên quên mất nhu cầu của mình.\nGợi ý phát triển:\n- Học đặt ranh giới, dám nói 'không' khi cần.\n- Tập phân biệt đâu là cảm xúc của mình, đâu là của người khác."
+    },
+    "3": {
+      "title": "Ngày sinh 3 – Biểu đạt và vui tươi",
+      "oneLiner": "Hoạt ngôn, vui vẻ, sáng tạo nhưng dễ né cảm xúc khó và thiếu kiên trì.",
+      "fullText": "Bạn sinh ngày 3.\nTổng quan:\nNgày sinh 3 mang năng lượng sáng tạo, biểu đạt và vui tươi. Bạn thường có nhu cầu được nói, được chia sẻ, được thể hiện cá tính.\nƯu điểm:\n- Hoạt ngôn, vui vẻ, dễ tạo không khí thoải mái.\n- Có óc thẩm mỹ, dễ bị thu hút bởi nghệ thuật, cái đẹp.\nThách thức:\n- Dễ phân tán, khó kiên trì với việc dài hơi.\n- Có xu hướng pha trò, né tránh cảm xúc khó.\nMặt tối:\n- Biến năng lực giao tiếp thành lời nói tiêu cực, phàn nàn, tán nhảm.\n- Đặt giá trị bản thân quá nhiều vào việc được chú ý.\nGợi ý phát triển:\n- Dùng khả năng nói/viết để truyền cảm hứng, chữa lành.\n- Rèn kỷ luật và cam kết với những việc quan trọng."
+    },
+    "4": {
+      "title": "Ngày sinh 4 – Kỷ luật và ổn định",
+      "oneLiner": "Chăm chỉ, thực tế, đáng tin nhưng dễ cứng nhắc và lo xa.",
+      "fullText": "Bạn sinh ngày 4.\nTổng quan:\nNgày 4 nhấn mạnh tính thực tế, trật tự, kỷ luật. Bạn thường cần cảm giác an toàn, chắc chắn và thích những gì rõ ràng, cụ thể.\nƯu điểm:\n- Chăm chỉ, chịu khó xây dựng từ gốc.\n- Cẩn thận, có trách nhiệm, đáng tin cậy.\nThách thức:\n- Dễ cứng nhắc, khó thay đổi kế hoạch.\n- Đôi khi quá lo xa, khó tận hưởng hiện tại.\nMặt tối:\n- Bảo thủ, khép kín trước ý tưởng mới.\n- Đắm chìm trong công việc, bỏ quên đời sống tinh thần.\nGợi ý phát triển:\n- Học linh hoạt, thử nghiệm những điều nhỏ ngoài vùng an toàn.\n- Cân bằng giữa 'làm cho chắc' và 'cho phép mình trải nghiệm'."
+    },
+    "5": {
+      "title": "Ngày sinh 5 – Tự do và trải nghiệm",
+      "oneLiner": "Linh hoạt, thích khám phá, nhanh nhạy nhưng dễ bốc đồng và khó kỷ luật.",
+      "fullText": "Bạn sinh ngày 5.\nTổng quan:\nNgày 5 gắn với tự do, trải nghiệm và thay đổi. Bạn thường khó chịu với sự gò bó, thích chuyển động và khám phá.\nƯu điểm:\n- Linh hoạt, dễ thích nghi với môi trường mới.\n- Nhanh nhạy, tò mò, ham học từ trải nghiệm.\nThách thức:\n- Khó duy trì kỷ luật, hay chán nhanh.\n- Dễ bốc đồng trong lời nói, hành động.\nMặt tối:\n- Tìm cảm giác mạnh quá mức, dễ cuốn vào thói quen xấu.\n- Né tránh trách nhiệm, lẩn trốn khi gặp ràng buộc.\nGợi ý phát triển:\n- Đặt một vài nguyên tắc nền tảng, dù vẫn sống linh hoạt.\n- Dùng năng lượng khám phá cho việc phát triển bản thân, không chỉ để giải trí."
+    },
+    "6": {
+      "title": "Ngày sinh 6 – Chăm sóc và gia đình",
+      "oneLiner": "Ấm áp, chu đáo, thích lo cho người khác nhưng dễ ôm việc và kiệt sức.",
+      "fullText": "Bạn sinh ngày 6.\nTổng quan:\nNgày 6 nhấn mạnh chủ đề chăm sóc, gia đình, trách nhiệm. Bạn thường thấy mình tự nhiên rơi vào vai 'người lo cho mọi người'.\nƯu điểm:\n- Ấm áp, quan tâm, sẵn sàng hỗ trợ.\n- Có gu thẩm mỹ, yêu cái đẹp, thích không gian dễ chịu.\nThách thức:\n- Dễ ôm việc, làm thay phần của người khác.\n- Cảm thấy có lỗi nếu từ chối giúp.\nMặt tối:\n- Kiểm soát người mình thương dưới danh nghĩa 'lo cho em'.\n- Quên mất nhu cầu cá nhân, dẫn đến kiệt sức cảm xúc.\nGợi ý phát triển:\n- Học phân biệt đâu là trách nhiệm của mình, đâu là của người khác.\n- Chăm sóc bản thân như chính cách bạn chăm người khác."
+    },
+    "7": {
+      "title": "Ngày sinh 7 – Nội tâm và suy ngẫm",
+      "oneLiner": "Sâu sắc, thích suy nghĩ, quan sát nhưng dễ overthinking và khó chia sẻ.",
+      "fullText": "Bạn sinh ngày 7.\nTổng quan:\nNgày 7 nhấn mạnh chiều sâu nội tâm, suy ngẫm và nhu cầu hiểu bản chất mọi việc. Bạn thường suy nghĩ nhiều hơn nói.\nƯu điểm:\n- Quan sát tốt, suy luận sắc bén.\n- Có chiều sâu, thích nghiên cứu, tìm hiểu.\nThách thức:\n- Dễ overthinking, khó thư giãn hoàn toàn.\n- Khó chia sẻ cảm xúc thật với người khác.\nMặt tối:\n- Thu mình, cô lập khi bị tổn thương.\n- Hoài nghi, khó tin vào ý tốt của người khác.\nGợi ý phát triển:\n- Tập nói ra suy nghĩ với người đáng tin.\n- Kết hợp học hỏi với trải nghiệm thực tế, tránh chỉ sống trong đầu."
+    },
+    "8": {
+      "title": "Ngày sinh 8 – Thành tựu và sức mạnh cá nhân",
+      "oneLiner": "Quyết đoán, định hướng kết quả, có tố chất quản lý nhưng dễ cứng rắn và đặt nặng tiền bạc.",
+      "fullText": "Bạn sinh ngày 8.\nTổng quan:\nNgày 8 gắn với sức mạnh cá nhân, thành tựu và tài chính. Bạn có xu hướng chú trọng hiệu quả, kết quả và vị trí.\nƯu điểm:\n- Quyết đoán, thực tế, định hướng mục tiêu rõ ràng.\n- Có khả năng tổ chức, quản lý, dẫn dắt.\nThách thức:\n- Dễ cứng rắn quá, khó bộc lộ sự yếu đuối.\n- Dễ đánh giá người khác qua thành tích, tiền bạc.\nMặt tối:\n- Đặt mục tiêu vật chất lên quá cao, bỏ quên cảm xúc.\n- Dễ vướng bài học mạnh về tiền, quyền lực nếu dùng sai.\nGợi ý phát triển:\n- Xem tiền là công cụ, không phải thước đo giá trị của bạn.\n- Kết hợp tham vọng với đạo đức, trách nhiệm và lòng nhân ái."
+    },
+    "9": {
+      "title": "Ngày sinh 9 – Nhân văn và sâu sắc",
+      "oneLiner": "Nhạy cảm, nhân ái, dễ đồng cảm nhưng cũng dễ bi kịch hóa và níu giữ quá lâu.",
+      "fullText": "Bạn sinh ngày 9.\nTổng quan:\nNgày 9 nhấn mạnh lòng trắc ẩn, tính nhân văn và nhu cầu cho đi. Bạn thường dễ bị chạm bởi nỗi đau của người khác.\nƯu điểm:\n- Nhạy cảm, sâu sắc, có trực giác về cảm xúc.\n- Dễ đồng cảm, sẵn sàng giúp đỡ.\nThách thức:\n- Dễ ôm chuyện người khác vào mình.\n- Hay kỳ vọng lý tưởng, rồi thất vọng khi thực tế không như mơ.\nMặt tối:\n- Bi kịch hóa câu chuyện của bản thân.\n- Ở lại quá lâu trong những mối quan hệ đã hết hạn.\nGợi ý phát triển:\n- Học cho đi có giới hạn, không quên chính mình.\n- Dùng trái tim nhân ái để tạo hành động cụ thể, thay vì chỉ cảm thấy nặng nề."
+    },
+    "10": {
+      "title": "Ngày sinh 10 – Lãnh đạo khuếch đại",
+      "oneLiner": "Có tố chất lãnh đạo, ảnh hưởng mạnh nhưng dễ chủ quan và cứng đầu.",
+      "fullText": "Bạn sinh ngày 10.\nTổng quan:\nNgày 10 kết hợp năng lượng của 1 (tiên phong) và 0 (khuếch đại). Bạn có tiềm năng lãnh đạo, tạo ảnh hưởng nếu biết khai thác.\nƯu điểm:\n- Khả năng dẫn dắt tự nhiên, mang lại cảm hứng.\n- Độc lập, có ý thức mạnh về cái tôi.\nThách thức:\n- Dễ chủ quan, nghĩ mình luôn đúng.\n- Có xu hướng 'tự chơi một mình' khi không hài lòng.\nMặt tối:\n- Cố chấp, khó nhận lỗi.\n- Dễ tạo ấn tượng áp đảo, khiến người khác dè chừng.\nGợi ý phát triển:\n- Luyện khiêm tốn, coi feedback là dữ liệu để điều chỉnh.\n- Dùng sức ảnh hưởng của mình để mở đường cho người khác."
+    },
+    "11": {
+      "title": "Ngày sinh 11 – Trực giác nhạy và năng lượng Master",
+      "oneLiner": "Trực giác mạnh, rất nhạy năng lượng nhưng dễ lo âu và quá tải.",
+      "fullText": "Bạn sinh ngày 11.\nTổng quan:\nNgày 11 được xem là dạng Master của ngày 2: trực giác mạnh, cực nhạy về năng lượng, đồng thời rất cảm xúc. Bạn như 'ăng-ten' dễ bắt sóng mọi thứ xung quanh.\nƯu điểm:\n- Trực giác tốt, dễ cảm được điều người khác không nói.\n- Có khả năng truyền cảm hứng, kết nối chiều sâu.\nThách thức:\n- Dễ lo âu, căng thẳng, mất ngủ nếu môi trường nặng.\n- Khó phân biệt đâu là cảm xúc của mình, đâu là của người khác.\nMặt tối:\n- Trốn vào thế giới tưởng tượng hoặc tâm linh không cân bằng.\n- Dễ rơi vào cực đoan: hoặc quá mơ mộng, hoặc quá bi quan.\nGợi ý phát triển:\n- Học 'nối đất': chăm sóc cơ thể, thói quen sống, vận động.\n- Chọn môi trường và người gần gũi một cách có ý thức."
+    },
+    "12": {
+      "title": "Ngày sinh 12 – Giao tiếp và kết nối",
+      "oneLiner": "Biết cách diễn đạt, cân bằng giữa chính kiến và lắng nghe nhưng dễ dao động theo ý người khác.",
+      "fullText": "Bạn sinh ngày 12.\nTổng quan:\nNgày 12 kết hợp 1 (cái tôi, chủ động) và 2 (hợp tác, nhạy cảm) → tổng 3 (biểu đạt). Bạn mang năng lượng của người kết nối, trình bày, giao tiếp.\nƯu điểm:\n- Biết cách diễn đạt ý tưởng để người khác hiểu.\n- Vừa có chính kiến, vừa có khả năng lắng nghe.\nThách thức:\n- Đôi khi dao động giữa ý mình và ý người.\n- Dễ bị phân tán bởi nhiều mối quan hệ.\nMặt tối:\n- Dùng lời nói để kiểm soát hoặc 'thao túng nhẹ'.\n- Thay đổi thái độ theo nhóm, khó nhất quán.\nGợi ý phát triển:\n- Rèn sự rõ ràng nội tâm trước khi nói.\n- Dùng tài giao tiếp để xây cầu nối, không phải tạo chia rẽ."
+    },
+    "13": {
+      "title": "Ngày sinh 13 – Bài học kỷ luật và lao động",
+      "oneLiner": "Có tiềm năng rất bền bỉ nhưng dễ trì hoãn và thích đường tắt.",
+      "fullText": "Bạn sinh ngày 13.\nTổng quan:\nNgày 13 thường được xem là mang bài học về lao động, kỷ luật (liên quan nợ nghiệp 13/4 trong một số trường phái). Bạn đến để học cách xây bền từ những bước nhỏ.\nƯu điểm:\n- Có tiềm năng rất bền bỉ khi đã quyết tâm.\n- Nếu rèn được kỷ luật, bạn tạo được thành quả vững chắc.\nThách thức:\n- Dễ trì hoãn, ngại việc 'lặt vặt', thích đường tắt.\n- Thấy việc phải làm lặp lại là nhàm chán.\nMặt tối:\n- Bỏ dở giữa chừng, kết quả luôn 'chưa tới nơi tới chốn'.\n- Tự gắn nhãn mình là 'xui xẻo' thay vì nhìn vào thói quen.\nGợi ý phát triển:\n- Chia nhỏ việc, tập trung làm từng bước đều.\n- Xem lao động, kỷ luật như bài tập luyện nội lực, không phải trừng phạt."
+    },
+    "14": {
+      "title": "Ngày sinh 14 – Tự do và giới hạn",
+      "oneLiner": "Linh hoạt, có sức hút nhưng dễ cực đoan, nghiện trải nghiệm và thiếu nhất quán.",
+      "fullText": "Bạn sinh ngày 14.\nTổng quan:\nNgày 14 gắn với bài học về tự do và trách nhiệm (liên quan nợ nghiệp 14/5). Bạn nhạy với sự gò bó nhưng cũng dễ bị cuốn vào trải nghiệm.\nƯu điểm:\n- Linh hoạt, thích nghi nhanh.\n- Có sức hút, dễ kết nối xã hội.\nThách thức:\n- Dễ sa vào cực đoan: quá tự do hoặc quá kiểm soát.\n- Tính nhất quán không cao nếu không có mục tiêu rõ.\nMặt tối:\n- Nghiện cảm xúc mạnh, nghiện người, nghiện trải nghiệm.\n- Đưa ra lựa chọn vội vàng rồi hối hận.\nGợi ý phát triển:\n- Tập dừng lại trước khi quyết định, hỏi 'việc này phục vụ hướng đi dài hạn không?'.\n- Gắn tự do với kỷ luật, không tách hai thứ này ra."
+    },
+    "15": {
+      "title": "Ngày sinh 15 – Tình cảm và giằng co tự do – trách nhiệm",
+      "oneLiner": "Ấm áp, sáng tạo, yêu gia đình nhưng bên trong có phần nổi loạn và dễ bù đắp bằng cảm xúc nhanh.",
+      "fullText": "Bạn sinh ngày 15.\nTổng quan:\nNgày 15 kết hợp trách nhiệm, gia đình (6) và năng lượng trải nghiệm (5). Bạn vừa muốn ổn định, vừa có phần nổi loạn bên trong.\nƯu điểm:\n- Thấu cảm, biết chăm sóc người khác.\n- Sáng tạo trong cách tạo không khí dễ chịu, vui vẻ.\nThách thức:\n- Giằng co giữa việc 'ngoan' theo mong đợi và nhu cầu tự do.\n- Dễ dùng ăn uống, mua sắm, tình cảm để bù đắp khoảng trống.\nMặt tối:\n- Bị kẹt trong các mối quan hệ lệ thuộc.\n- Khó nói 'không' với người mình thương, dù bản thân mệt.\nGợi ý phát triển:\n- Học trung thực với nhu cầu cá nhân.\n- Xây lối sống đơn giản, lành mạnh để đỡ phụ thuộc vào kích thích nhanh."
+    },
+    "16": {
+      "title": "Ngày sinh 16 – Sụp đổ và tái sinh",
+      "oneLiner": "Trải nghiệm những cú đập bỏ sâu để thức tỉnh và xây lại từ bên trong.",
+      "fullText": "Bạn sinh ngày 16.\nTổng quan:\nNgày 16 liên quan bài học về cái tôi, sự sụp đổ và tái sinh (thường trùng với nợ nghiệp 16/7). Thường có những giai đoạn cuộc đời bạn buộc phải nhìn lại rất sâu.\nƯu điểm:\n- Khả năng tự quan sát, tự phân tích cao.\n- Có tiềm năng thức tỉnh tinh thần mạnh khi chịu học từ trải nghiệm.\nThách thức:\n- Dễ trải qua những cú 'đập bỏ' trong mối quan hệ, công việc.\n- Cảm giác bị phản bội, hụt chân có thể lặp lại nếu không thay đổi gốc rễ.\nMặt tối:\n- Thu mình, mất niềm tin, trở nên lạnh lùng.\n- Đổ lỗi hoàn cảnh mà không dám xem lại hệ niềm tin của mình.\nGợi ý phát triển:\n- Nhìn mỗi lần sụp đổ như cơ hội chỉnh lại nền tảng bên trong.\n- Học buông cái tôi cứng, mở ra với việc học và chữa lành."
+    },
+    "17": {
+      "title": "Ngày sinh 17 – Quyết tâm và chiều sâu",
+      "oneLiner": "Suy nghĩ sâu, định hướng thành tựu, có thể đi đường dài nhưng dễ tự gây áp lực.",
+      "fullText": "Bạn sinh ngày 17.\nTổng quan:\nNgày 17 kết hợp quyết tâm (1), nội tâm (7) và tổng 8 (thành tựu). Bạn có khả năng đi đường dài nếu vừa tin trực giác, vừa hành động thực tế.\nƯu điểm:\n- Chiều sâu suy nghĩ nhưng không xa rời mục tiêu.\n- Có khả năng làm việc độc lập, tạo kết quả rõ ràng.\nThách thức:\n- Dễ làm việc quá nhiều một mình, khó nhờ hỗ trợ.\n- Khó chia sẻ hiện trạng thật của mình với người khác.\nMặt tối:\n- Hoặc quá lý trí, hoặc quá khép kín.\n- Tự gây áp lực rất lớn lên bản thân.\nGợi ý phát triển:\n- Học tin người, chia sẻ trách nhiệm.\n- Kết hợp thời gian hành động và thời gian nghỉ, chiêm nghiệm."
+    },
+    "18": {
+      "title": "Ngày sinh 18 – Lý tưởng và trách nhiệm cộng đồng",
+      "oneLiner": "Có tầm nhìn nhân văn, nghĩ cho tập thể nhưng dễ xung đột giữa lợi ích riêng và chung.",
+      "fullText": "Bạn sinh ngày 18.\nTổng quan:\nNgày 18 tổng về 9, nhấn mạnh chủ đề nhân văn, phục vụ cộng đồng, nhưng đi kèm là năng lượng 1 và 8 (cái tôi và quyền lực). Bạn có thể vừa lý tưởng, vừa thực tế.\nƯu điểm:\n- Có tầm nhìn rộng, nghĩ về tác động xã hội.\n- Khả năng tổ chức, dẫn dắt các hoạt động cộng đồng.\nThách thức:\n- Dễ mệt mỏi vì ôm quá nhiều việc 'vì mọi người'.\n- Xung đột giữa lợi ích cá nhân và lợi ích chung.\nMặt tối:\n- Cảm giác bị lợi dụng hoặc 'không ai hiểu mình'.\n- Mất niềm tin vào con người khi trải nghiệm thất vọng.\nGợi ý phát triển:\n- Chọn vài hoạt động trọng tâm, không ôm hết.\n- Giữ cho trái tim mềm nhưng có nguyên tắc rõ ràng."
+    },
+    "19": {
+      "title": "Ngày sinh 19 – Quyền lực cá nhân và tự lập",
+      "oneLiner": "Tự lập, có tố chất lãnh đạo nhưng phải học dùng sức mạnh một cách trưởng thành.",
+      "fullText": "Bạn sinh ngày 19.\nTổng quan:\nNgày 19 liên quan bài học về cái tôi và quyền lực cá nhân (thường gắn với nợ nghiệp 19/1). Bạn đến để học sử dụng sức mạnh bản thân một cách trưởng thành.\nƯu điểm:\n- Tự lập, không thích dựa dẫm.\n- Có tố chất lãnh đạo, đi trước mở đường.\nThách thức:\n- Dễ rơi vào cực đoan: hoặc hi sinh quá mức, hoặc quá ích kỷ.\n- Khó xin giúp đỡ, sợ bị coi là yếu.\nMặt tối:\n- Sử dụng sức mạnh cá nhân để thao túng, kiểm soát.\n- Hoặc ngược lại: luôn thấy mình là nạn nhân, không dám đứng lên.\nGợi ý phát triển:\n- Học cân bằng giữa cho đi và bảo vệ bản thân.\n- Dùng kinh nghiệm khó khăn để trở thành người dẫn đường, không phải để tự thương hại."
+    },
+    "20": {
+      "title": "Ngày sinh 20 – Nhạy cảm và cần an toàn",
+      "oneLiner": "Rất nhạy, cần môi trường êm ái, an toàn, dễ lo âu và tự ti.",
+      "fullText": "Bạn sinh ngày 20.\nTổng quan:\nNgày 20 mang năng lượng của 2 được khuếch đại bởi 0: rất nhạy, cần môi trường mềm và an toàn. Bạn cảm được những điều rất nhỏ mà nhiều người bỏ qua.\nƯu điểm:\n- Nhạy cảm, tinh tế, giàu lòng trắc ẩn.\n- Giỏi làm việc trong các vai trò hỗ trợ, hậu trường.\nThách thức:\n- Dễ lo âu, thiếu tự tin vào quyết định của mình.\n- Sợ làm người khác buồn nên hay chiều theo.\nMặt tối:\n- Ở lâu trong trạng thái tự ti, thu mình.\n- Dễ bị người khác lợi dụng sự tốt bụng.\nGợi ý phát triển:\n- Xây cảm giác an toàn từ bên trong: tự công nhận mình.\n- Tập đưa ra những quyết định nhỏ và đứng vững với chúng."
+    },
+    "21": {
+      "title": "Ngày sinh 21 – Cầu nối và hòa giải",
+      "oneLiner": "Thân thiện, dễ gần, giỏi làm cầu nối nhưng dễ kẹt giữa các phe.",
+      "fullText": "Bạn sinh ngày 21.\nTổng quan:\nNgày 21 kết hợp 2 (kết nối) và 1 (chủ động), tổng 3 (biểu đạt). Bạn có khả năng làm cầu nối giữa con người với nhau.\nƯu điểm:\n- Thân thiện, dễ gần, biết cách trò chuyện.\n- Cảm được nhu cầu của tập thể và điều phối nhẹ nhàng.\nThách thức:\n- Ngại nói ra ý kiến thật nếu khác số đông.\n- Dễ bị 'kẹt' giữa các phe.\nMặt tối:\n- Nói cho vừa lòng nhiều bên nhưng không trung thực với mình.\n- Đặt bản thân vào thế 'người hòa giải bất đắc dĩ' quá thường xuyên.\nGợi ý phát triển:\n- Học thể hiện quan điểm một cách tôn trọng.\n- Chỉ nhận vai trò trung gian khi thật sự sẵn lòng."
+    },
+    "22": {
+      "title": "Ngày sinh 22 – Master Builder xây hệ thống",
+      "oneLiner": "Tư duy hệ thống, tầm nhìn dài nhưng áp lực nội tâm lớn, dễ ôm đồm.",
+      "fullText": "Bạn sinh ngày 22.\nTổng quan:\nNgày 22 thường được coi là Master Number của 4: năng lượng xây dựng, kiến tạo ở mức lớn. Bạn có tiềm năng biến ý tưởng thành cấu trúc.\nƯu điểm:\n- Tư duy hệ thống, giỏi lập kế hoạch.\n- Có khả năng gắn tầm nhìn dài hạn với bước đi cụ thể.\nThách thức:\n- Áp lực nội tâm lớn, luôn thấy mình 'phải làm được nhiều hơn'.\n- Dễ nản lòng khi kết quả chưa tương xứng nỗ lực.\nMặt tối:\n- Ôm đồm, kiệt sức, rồi buông hết.\n- Trở nên cứng nhắc, chỉ nhìn vào hiệu quả.\nGợi ý phát triển:\n- Chia nhỏ tầm nhìn lớn thành các giai đoạn.\n- Học làm việc với đội nhóm, không gánh một mình."
+    },
+    "23": {
+      "title": "Ngày sinh 23 – Giao tiếp linh hoạt",
+      "oneLiner": "Nhanh nhạy trong giao tiếp, ứng biến tốt nhưng dễ lỡ lời và thiếu tập trung.",
+      "fullText": "Bạn sinh ngày 23.\nTổng quan:\nNgày 23 mang màu sắc giao tiếp (3) kết hợp sự linh hoạt (5). Bạn dễ tỏa sáng qua lời nói, chữ viết, tương tác.\nƯu điểm:\n- Nhanh nhạy trong giao tiếp, ứng biến tốt.\n- Hợp với công việc cần tương tác liên tục.\nThách thức:\n- Dễ nói quá đà, lỡ lời.\n- Khó duy trì sự tập trung lâu.\nMặt tối:\n- Sử dụng lời nói để thao túng, nói một đằng nghĩ một nẻo.\n- Bị cuốn vào mạng xã hội, drama.\nGợi ý phát triển:\n- Luyện kỹ năng lắng nghe chủ động.\n- Dùng khả năng giao tiếp để xây, không để phá."
+    },
+    "24": {
+      "title": "Ngày sinh 24 – Trụ cột ấm áp",
+      "oneLiner": "Chu đáo, tận tâm, tạo cảm giác an toàn nhưng dễ hy sinh quá mức.",
+      "fullText": "Bạn sinh ngày 24.\nTổng quan:\nNgày 24 gắn với chủ đề gia đình, trách nhiệm và chăm sóc. Bạn có xu hướng đem lại cảm giác an toàn cho người khác.\nƯu điểm:\n- Tận tâm, chu đáo, chịu khó đứng sau hỗ trợ.\n- Xây được những mối quan hệ bền chặt.\nThách thức:\n- Dễ hy sinh quá mức.\n- Thấy khó chịu khi người khác không biết ơn.\nMặt tối:\n- Dùng sự chăm sóc như cách giữ người bên cạnh.\n- Đè nén nhu cầu của mình rồi bùng nổ.\nGợi ý phát triển:\n- Học nói ra nhu cầu và giới hạn.\n- Chăm lo cho hệ thần kinh, tránh để mình kiệt sức."
+    },
+    "25": {
+      "title": "Ngày sinh 25 – Trực giác và tự do nội tâm",
+      "oneLiner": "Độc lập, trực giác tốt, vừa cần tự do vừa cần thời gian một mình, dễ do dự.",
+      "fullText": "Bạn sinh ngày 25.\nTổng quan:\nNgày 25 kết hợp trực giác, chiều sâu (7) với sự linh hoạt (5). Bạn vừa thích tự do, vừa cần thời gian một mình để suy ngẫm.\nƯu điểm:\n- Suy nghĩ độc lập, không dễ bị dẫn dắt.\n- Nhạy với các chủ đề tâm linh, tâm lý, phát triển bản thân.\nThách thức:\n- Dễ dao động giữa ở yên và muốn đi.\n- Overthinking về lựa chọn của mình.\nMặt tối:\n- Trốn tránh cam kết, sợ bị ràng buộc.\n- Khó tin người, nhưng cũng khó tin chính mình.\nGợi ý phát triển:\n- Học ra quyết định dựa trên cả lý trí và trực giác.\n- Tập cam kết với vài điều cốt lõi, không cần quá nhiều."
+    },
+    "26": {
+      "title": "Ngày sinh 26 – Trách nhiệm và thành tựu",
+      "oneLiner": "Giỏi quản lý, lo cho gia đình nhưng dễ ôm hết việc và căng thẳng kéo dài.",
+      "fullText": "Bạn sinh ngày 26.\nTổng quan:\nNgày 26 tổng về 8, liên quan đến thành tựu và trách nhiệm. Bạn thường bị thu hút bởi các mục tiêu thực tế, nhưng đồng thời mang nặng trách nhiệm gia đình hoặc tập thể.\nƯu điểm:\n- Có năng lực quản lý, tổ chức công việc.\n- Quan tâm đến chất lượng cuộc sống của người mình thương.\nThách thức:\n- Dễ ôm việc, khó chia sẻ gánh nặng.\n- Bị kẹt giữa lo kiếm tiền và lo cho gia đình.\nMặt tối:\n- Tự biến mình thành 'trụ cột bất đắc dĩ'.\n- Căng thẳng kéo dài, khó thư giãn.\nGợi ý phát triển:\n- Học phân quyền, nhờ hỗ trợ.\n- Định nghĩa lại thành công: không chỉ là tiền, mà còn là sức khỏe và bình an."
+    },
+    "27": {
+      "title": "Ngày sinh 27 – Nhân văn và trực giác",
+      "oneLiner": "Nhân ái, dễ đồng cảm với người yếu thế nhưng dễ ôm chuyện thiên hạ.",
+      "fullText": "Bạn sinh ngày 27.\nTổng quan:\nNgày 27 tổng về 9, mang năng lượng nhân văn và trực giác mạnh. Bạn thường cảm được những câu chuyện phía sau vẻ bề ngoài của người khác.\nƯu điểm:\n- Dễ đồng cảm với người yếu thế.\n- Có khả năng làm việc trong môi trường đa dạng.\nThách thức:\n- Hay ôm chuyện thiên hạ vào lòng.\n- Dễ khó chịu với bất công, nhưng không phải lúc nào cũng biết cách hành động.\nMặt tối:\n- Hoặc đóng vai 'cứu tinh', hoặc hoàn toàn rút lui khỏi xã hội.\n- Khó tin rằng bản thân xứng đáng nhận lại.\nGợi ý phát triển:\n- Chọn một vài lĩnh vực bạn thật sự muốn đóng góp.\n- Luyện kỹ năng bảo vệ năng lượng cảm xúc của mình."
+    },
+    "28": {
+      "title": "Ngày sinh 28 – Lãnh đạo mềm",
+      "oneLiner": "Nhạy cảm nhưng quyết đoán, biết cân nhắc cảm xúc khi ra quyết định.",
+      "fullText": "Bạn sinh ngày 28.\nTổng quan:\nNgày 28 kết hợp 2 (hợp tác) và 8 (quyền lực), tổng 10→1. Bạn có thể vừa nhạy cảm, vừa quyết đoán trong hành động.\nƯu điểm:\n- Biết cân nhắc cảm xúc người khác trước khi quyết.\n- Có năng lực lãnh đạo mềm.\nThách thức:\n- Dễ bị kéo giữa việc làm vừa lòng người khác và nhu cầu thành công.\n- Có thể tự hạn chế mình vì sợ làm ai đó buồn.\nMặt tối:\n- Hoặc trở nên lạnh lùng, cứng rắn quá mức.\n- Hoặc trở nên quá nhún nhường, bỏ quên mình.\nGợi ý phát triển:\n- Xác định rõ giá trị lõi của bản thân.\n- Ra quyết định dựa trên cả lòng trắc ẩn và sự công bằng."
+    },
+    "29": {
+      "title": "Ngày sinh 29 – Tình cảm sâu và bài học ranh giới",
+      "oneLiner": "Cảm nhận rất sâu trong các mối quan hệ, nhưng dễ phụ thuộc và cực đoan khi tổn thương.",
+      "fullText": "Bạn sinh ngày 29.\nTổng quan:\nNgày 29 tổng về 11 (Master Number), thường gắn với trực giác, cảm xúc và các mối quan hệ sâu. Những trải nghiệm tình cảm của bạn thường đậm.\nƯu điểm:\n- Cảm nhận rất tốt 'khí' trong mối quan hệ.\n- Có khả năng lắng nghe, đồng hành tinh tế.\nThách thức:\n- Dễ phụ thuộc cảm xúc vào mối quan hệ quan trọng.\n- Khi bị tổn thương, có thể phản ứng rất cực đoan.\nMặt tối:\n- Ở trong các liên kết không lành mạnh quá lâu.\n- Đánh mất bản sắc để giữ người khác ở lại.\nGợi ý phát triển:\n- Học yêu bản thân trước, rồi mới yêu người khác từ nơi lành mạnh.\n- Tham gia các thực hành giúp ổn định hệ thần kinh và trực giác."
+    },
+    "30": {
+      "title": "Ngày sinh 30 – Biểu đạt và phong cách sống",
+      "oneLiner": "Thu hút, có duyên nói chuyện nhưng dễ phung phí năng lượng vào 'cho vui'.",
+      "fullText": "Bạn sinh ngày 30.\nTổng quan:\nNgày 30 tổng về 3, nhấn mạnh biểu đạt và sáng tạo. Bạn có nhu cầu thể hiện bản thân thông qua lời nói, hình ảnh, phong cách sống.\nƯu điểm:\n- Dễ thu hút, có duyên nói chuyện.\n- Giỏi tạo không khí vui vẻ, hài hước.\nThách thức:\n- Dễ phung phí năng lượng vào việc giải trí, tán gẫu.\n- Khó chịu với sự nhàm chán, lặp lại.\nMặt tối:\n- Trốn tránh trách nhiệm bằng các hoạt động 'cho vui'.\n- Dùng lời nói để phán xét, chỉ trích.\nGợi ý phát triển:\n- Dùng khả năng biểu đạt để chia sẻ tri thức, giá trị.\n- Đặt khung giờ cho vui chơi, khung giờ cho tập trung."
+    },
+    "31": {
+      "title": "Ngày sinh 31 – Sáng tạo có cấu trúc",
+      "oneLiner": "Vừa sáng tạo vừa thực tế, có thể biến ý tưởng thành kết quả nếu dám bắt đầu.",
+      "fullText": "Bạn sinh ngày 31.\nTổng quan:\nNgày 31 tổng về 4, nhấn mạnh xây dựng nền tảng, nhưng với cấu trúc 3–1, bạn mang sự sáng tạo đi kèm tính thực tế.\nƯu điểm:\n- Có thể vừa nghĩ ý tưởng, vừa triển khai.\n- Kết hợp được trực giác sáng tạo và kỷ luật.\nThách thức:\n- Dễ thấy bản thân bị kẹt giữa mơ ước và điều kiện thực tế.\n- Nếu thiếu kế hoạch, ý tưởng dễ bị bỏ dở.\nMặt tối:\n- Tự chê mình 'không đủ giỏi' nên không dám bắt đầu.\n- Khô cứng kreativity vì sợ sai.\nGợi ý phát triển:\n- Cho phép mình thử nghiệm từng bước nhỏ.\n- Thiết kế cấu trúc đơn giản để nâng đỡ sự sáng tạo của bạn."
+    }
+  },
+  "expression": {
+    "1": {
+      "title": "Sứ mệnh 1 – Thể hiện vai trò tiên phong",
+      "oneLiner": "Bạn được mời gọi thể hiện mình như người dẫn dắt, độc lập và chủ động.",
+      "fullText": "Expression 1 – Sứ mệnh 1.\nTổng quan:\nBạn mang năng lượng của người tiên phong, lãnh đạo trong cách thể hiện bản thân. Tên gọi trao cho bạn nhiệm vụ học về độc lập, tự chủ và dẫn dắt.\nƯu điểm:\n- Có khả năng đứng ra chịu trách nhiệm, ra quyết định.\n- Thích chủ động đề xuất, khởi xướng dự án.\nThách thức và mặt tối:\n- Dễ trở nên độc đoán, coi ý mình là trung tâm.\n- Khó chấp nhận đi theo, dễ xung đột với cấp trên hoặc người dẫn dắt.\nHành trình phát triển:\n- Học lãnh đạo bằng ảnh hưởng, không chỉ bằng quyền lực.\n- Biết lắng nghe đội nhóm và sử dụng sự quyết đoán để phục vụ mục tiêu chung."
+    },
+    "2": {
+      "title": "Sứ mệnh 2 – Thể hiện sự hợp tác và tinh tế",
+      "oneLiner": "Bạn đến để thể hiện mình qua vai trò kết nối, hòa giải và làm 'người số 2' đáng tin.",
+      "fullText": "Expression 2 – Sứ mệnh 2.\nTổng quan:\nBạn đến với đời với nhiệm vụ học sâu về hợp tác, kết nối và tinh tế trong đối nhân xử thế. Cách bạn thể hiện mình thường mềm, nhún, nhưng chứa nhiều sức mạnh bên trong.\nƯu điểm:\n- Giỏi làm việc trong vai trò 'người số 2' đáng tin cậy.\n- Khả năng ngoại giao, hòa giải, tạo cầu nối.\nThách thức và mặt tối:\n- Dễ tự hạ thấp mình, ngại đứng ra nhận công.\n- Né xung đột đến mức trở thành thụ động.\nHành trình phát triển:\n- Học nhìn nhận sức mạnh của sự mềm dẻo.\n- Thực hành giao tiếp thẳng thắn nhưng tôn trọng, không tự xóa mình."
+    },
+    "3": {
+      "title": "Sứ mệnh 3 – Thể hiện sáng tạo và truyền thông",
+      "oneLiner": "Bạn được mời gọi tỏa sáng qua nói, viết, trình bày và sáng tạo nội dung.",
+      "fullText": "Expression 3 – Sứ mệnh 3.\nTổng quan:\nBạn mang sứ mệnh biểu đạt, sáng tạo và truyền thông. Cuộc đời thường đưa bạn vào những tình huống cần nói, viết, trình bày.\nƯu điểm:\n- Dễ diễn đạt ý tưởng thành lời hoặc hình ảnh.\n- Có gu thẩm mỹ, óc sáng tạo.\nThách thức và mặt tối:\n- Dễ dùng lời nói thiếu trách nhiệm.\n- Năng lượng tản mạn, khó hoàn thành việc dài hạn.\nHành trình phát triển:\n- Rèn kỹ năng viết/nói có cấu trúc.\n- Dùng tài năng sáng tạo để mang lại giá trị, không chỉ để gây chú ý."
+    },
+    "4": {
+      "title": "Sứ mệnh 4 – Thể hiện vai trò xây dựng và tổ chức",
+      "oneLiner": "Bạn thể hiện tốt nhất khi xây nền, tạo hệ thống, giữ trật tự và ổn định.",
+      "fullText": "Expression 4 – Sứ mệnh 4.\nTổng quan:\nBạn có sứ mệnh xây dựng, tổ chức và tạo nền tảng. Cách thể hiện bản thân thiên về sự chắc chắn, đáng tin.\nƯu điểm:\n- Có khả năng hệ thống hóa, đưa ý tưởng vào quy trình.\n- Kiên nhẫn, chịu khó với các bước lặp lại.\nThách thức và mặt tối:\n- Dễ bám vào cấu trúc cũ, ngại thay đổi.\n- Thiên về kiểm soát, khó chấp nhận sự linh hoạt.\nHành trình phát triển:\n- Học mở cửa với đổi mới theo từng bước nhỏ.\n- Xem kỷ luật là công cụ giải phóng, không phải xiềng xích."
+    },
+    "5": {
+      "title": "Sứ mệnh 5 – Thể hiện tự do và trải nghiệm",
+      "oneLiner": "Bạn được kêu gọi mang năng lượng linh hoạt, khám phá và thích nghi vào cuộc đời.",
+      "fullText": "Expression 5 – Sứ mệnh 5.\nTổng quan:\nBạn có sứ mệnh học về tự do, thích nghi và trải nghiệm. Cách bạn xuất hiện thường sống động, linh hoạt, dễ tạo cảm giác phóng khoáng.\nƯu điểm:\n- Dễ kết nối với nhiều nhóm người.\n- Thích nghi nhanh, phù hợp môi trường biến động.\nThách thức và mặt tối:\n- Dễ chạy theo cảm xúc, thiếu ổn định.\n- Khó cam kết lâu dài với một con đường.\nHành trình phát triển:\n- Xây vài nguyên tắc cốt lõi giữ mình ổn định.\n- Dùng trải nghiệm phong phú để trở thành người kể chuyện, người dẫn đường."
+    },
+    "6": {
+      "title": "Sứ mệnh 6 – Thể hiện chăm sóc và chữa lành",
+      "oneLiner": "Bạn tỏa sáng khi trở thành người chăm sóc, xây tổ ấm và tạo không gian an toàn.",
+      "fullText": "Expression 6 – Sứ mệnh 6.\nTổng quan:\nBạn mang sứ mệnh chăm sóc, chữa lành và xây dựng không gian an toàn cho người khác. Cách bạn thể hiện bản thân thường mang màu 'người nhà'.\nƯu điểm:\n- Tận tâm, trách nhiệm, dễ trở thành điểm tựa.\n- Có mắt thẩm mỹ, tạo được sự ấm áp.\nThách thức và mặt tối:\n- Ôm việc, dễ trở thành 'người gánh team'.\n- Khó tách ra khỏi các mối quan hệ lệ thuộc.\nHành trình phát triển:\n- Học chăm sóc bản thân trước khi chăm người khác.\n- Đặt giới hạn rõ ràng về trách nhiệm."
+    },
+    "7": {
+      "title": "Sứ mệnh 7 – Thể hiện chiều sâu và tri thức",
+      "oneLiner": "Bạn có sứ mệnh đào sâu, nghiên cứu, đặt câu hỏi và tìm sự thật.",
+      "fullText": "Expression 7 – Sứ mệnh 7.\nTổng quan:\nBạn có sứ mệnh đào sâu, nghiên cứu, đặt câu hỏi và tìm kiếm sự thật bên dưới bề mặt. Cách bạn hiện diện có thể trầm hơn, hướng nội hơn.\nƯu điểm:\n- Khả năng phân tích, quan sát sắc bén.\n- Hợp với các lĩnh vực tri thức sâu, nghiên cứu, tâm lý, dữ liệu.\nThách thức và mặt tối:\n- Dễ xa rời thực tế, sống nhiều trong suy nghĩ.\n- Khó tin người, đôi khi khép kín thái quá.\nHành trình phát triển:\n- Cân bằng giữa nghiên cứu và hành động.\n- Chia sẻ hiểu biết để tạo giá trị cho cộng đồng."
+    },
+    "8": {
+      "title": "Sứ mệnh 8 – Thể hiện quản lý và quyền lực",
+      "oneLiner": "Bạn mang sứ mệnh làm việc với tiền bạc, nguồn lực, tổ chức và quyền lực.",
+      "fullText": "Expression 8 – Sứ mệnh 8.\nTổng quan:\nBạn mang sứ mệnh làm việc với nguồn lực, tiền bạc, tổ chức và quyền lực. Cuộc đời thường đưa bạn tới vị trí quản lý, điều phối.\nƯu điểm:\n- Khả năng nhìn bức tranh lớn và lập chiến lược.\n- Giỏi tổ chức, quản trị, ra quyết định.\nThách thức và mặt tối:\n- Dễ đặt tiền và vị trí lên quá cao.\n- Có thể trở nên cứng rắn, thiếu cảm xúc.\nHành trình phát triển:\n- Học sử dụng quyền lực với lòng nhân ái.\n- Định nghĩa lại thành công: vừa có thành tựu, vừa có bình an."
+    },
+    "9": {
+      "title": "Sứ mệnh 9 – Thể hiện nhân văn và phục vụ",
+      "oneLiner": "Bạn được kêu gọi sống nhân văn, chữa lành, giáo dục hoặc phục vụ cộng đồng.",
+      "fullText": "Expression 9 – Sứ mệnh 9.\nTổng quan:\nBạn có sứ mệnh nhân văn, liên quan đến chữa lành, giáo dục, nghệ thuật hoặc phục vụ cộng đồng. Cách bạn thể hiện bản thân thường mang màu cảm xúc, sâu sắc.\nƯu điểm:\n- Dễ truyền cảm hứng và chạm vào trái tim người khác.\n- Hợp với lĩnh vực nghệ thuật, xã hội, giáo dục, tâm linh.\nThách thức và mặt tối:\n- Dễ mệt mỏi vì ôm nhiều nỗi đau.\n- Khó buông các mối quan hệ hoặc dự án đã hết duyên.\nHành trình phát triển:\n- Học cho đi nhưng không tự thiêu mình.\n- Dùng trải nghiệm của mình để hỗ trợ người khác bước ra khỏi khổ đau."
+    },
+    "11": {
+      "title": "Sứ mệnh 11 – Master trực giác và cảm hứng",
+      "oneLiner": "Bạn mang sứ mệnh làm kênh dẫn trực giác, cảm hứng và thức tỉnh tinh thần.",
+      "fullText": "Expression 11 – Sứ mệnh 11 (Master Number).\nTổng quan:\nBạn mang sứ mệnh làm kênh dẫn trực giác, cảm hứng và thức tỉnh tinh thần. Cách bạn thể hiện bản thân thường đi kèm chiều sâu cảm xúc và nhạy cảm năng lượng.\nƯu điểm:\n- Trực giác sắc, dễ nhận ra 'làn sóng ngầm'.\n- Có thể truyền cảm hứng qua lời nói, hình ảnh, hiện diện.\nThách thức và mặt tối:\n- Dễ quá tải, lo âu, lạc trong cảm xúc.\n- Nếu thiếu nền tảng thực tế, dễ rơi vào hoang mang.\nHành trình phát triển:\n- Xây thói quen sống lành mạnh, giữ cơ thể ổn định.\n- Học dùng trực giác để đưa ra lựa chọn thực tế, chứ không chỉ mơ mộng."
+    },
+    "22": {
+      "title": "Sứ mệnh 22 – Master Builder kiến tạo lớn",
+      "oneLiner": "Bạn mang sứ mệnh xây dựng các dự án, hệ thống, tổ chức có tầm ảnh hưởng.",
+      "fullText": "Expression 22 – Sứ mệnh 22 (Master Builder).\nTổng quan:\nBạn mang sứ mệnh kiến tạo các cấu trúc lớn: dự án, tổ chức, hệ thống. Cách thể hiện bản thân hướng đến việc biến ý tưởng thành hiện thực.\nƯu điểm:\n- Tư duy hệ thống, thực tế, biết chia nhỏ tầm nhìn.\n- Có năng lực dẫn dắt đội nhóm thực thi mục tiêu lớn.\nThách thức và mặt tối:\n- Áp lực nội tâm lớn, dễ tự chê mình chưa đủ.\n- Nếu thiếu kỷ luật, dễ rơi vào hỗn loạn, bỏ dở.\nHành trình phát triển:\n- Học làm từng bước nhỏ, nhất quán.\n- Xây đội ngũ, không ôm hết mọi thứ một mình."
+    },
+    "33": {
+      "title": "Sứ mệnh 33 – Master Teacher/Healer dẫn dắt và chữa lành",
+      "oneLiner": "Bạn mang sứ mệnh dạy, chữa lành và nâng đỡ tinh thần cho nhiều người.",
+      "fullText": "Expression 33 – Sứ mệnh 33 (Master Teacher/Healer).\nTổng quan:\nBạn mang sứ mệnh chữa lành, dạy dỗ, đồng hành tinh thần với người khác. Cách bạn thể hiện bản thân thường gắn với việc nâng đỡ, truyền cảm hứng.\nƯu điểm:\n- Rất nhạy với nhu cầu cảm xúc của người xung quanh.\n- Có khả năng dạy, dẫn, chia sẻ từ trải nghiệm thật.\nThách thức và mặt tối:\n- Dễ kiệt sức vì ôm quá nhiều vai trò chăm sóc.\n- Cảm giác tội lỗi khi không giúp được ai đó.\nHành trình phát triển:\n- Học đặt mặt nạ dưỡng khí cho mình trước.\n- Xây ranh giới lành mạnh quanh thời gian, năng lượng và trách nhiệm."
+    }
+  },
+  "soulUrge": {
+    "1": {
+      "title": "Nhu cầu linh hồn 1 – Được tự chủ và tự quyết",
+      "oneLiner": "Sâu bên trong, bạn khao khát được là chính mình và tự quyết cuộc đời.",
+      "fullText": "Soul Urge 1 – Nhu cầu linh hồn 1.\nTổng quan:\nSâu bên trong, bạn khao khát được là chính mình, được tự quyết cuộc đời và được công nhận như một cá thể độc lập.\nƯu điểm:\n- Động lực mạnh mẽ khi được tự do lựa chọn.\n- Thích thử sức ở vai trò dẫn dắt.\nThách thức và mặt tối:\n- Dễ phản ứng mạnh khi cảm thấy bị kiểm soát.\n- Có thể thấy khó chịu với phụ thuộc, kể cả phụ thuộc cảm xúc.\nHành trình phát triển:\n- Học nói ra nhu cầu về không gian, sự tự do một cách rõ ràng.\n- Tìm môi trường cho phép bạn tự chủ nhưng vẫn kết nối."
+    },
+    "2": {
+      "title": "Nhu cầu linh hồn 2 – Được gắn bó và hòa hợp",
+      "oneLiner": "Bạn khao khát mối quan hệ an toàn, gắn bó và ấm áp.",
+      "fullText": "Soul Urge 2 – Nhu cầu linh hồn 2.\nTổng quan:\nLinh hồn bạn khao khát sự gắn bó, hòa hợp và an toàn trong các mối quan hệ.\nƯu điểm:\n- Tìm được nhiều ý nghĩa trong việc đồng hành cùng người khác.\n- Nhạy với 'sự lệch' trong tương tác, dễ điều chỉnh.\nThách thức và mặt tối:\n- Rất khó chịu khi bị bỏ rơi hoặc bị lờ đi.\n- Dễ đánh mất mình để giữ hòa khí.\nHành trình phát triển:\n- Học yêu mình như cách bạn quan tâm người khác.\n- Xây các mối quan hệ hai chiều, không phải một chiều cho đi."
+    },
+    "3": {
+      "title": "Nhu cầu linh hồn 3 – Được biểu đạt và sáng tạo",
+      "oneLiner": "Bạn khao khát được nói, được thể hiện và chơi với sáng tạo.",
+      "fullText": "Soul Urge 3 – Nhu cầu linh hồn 3.\nTổng quan:\nBạn khao khát được thể hiện, được sáng tạo, được nói lên tiếng nói riêng.\nƯu điểm:\n- Cảm giác sống động khi được chơi với nghệ thuật, chữ nghĩa, hình ảnh.\nThách thức và mặt tối:\n- Thấy ngột ngạt nếu phải im lặng quá lâu.\n- Dễ sử dụng hài hước để tránh đối diện cảm xúc sâu.\nHành trình phát triển:\n- Tìm kênh biểu đạt phù hợp: viết, vẽ, nói, diễn.\n- Học chia sẻ cả phần vui lẫn phần khó của mình."
+    },
+    "4": {
+      "title": "Nhu cầu linh hồn 4 – Được an toàn và có cấu trúc",
+      "oneLiner": "Bạn cần cảm giác có nền tảng vững, kế hoạch rõ ràng để an tâm.",
+      "fullText": "Soul Urge 4 – Nhu cầu linh hồn 4.\nTổng quan:\nSâu thẳm, bạn cần cảm giác an toàn, ổn định, có cấu trúc rõ ràng.\nƯu điểm:\n- Thấy yên tâm khi có kế hoạch, có nền tảng.\nThách thức và mặt tối:\n- Lo lắng mạnh khi mọi thứ quá mơ hồ.\n- Dễ bám vào kiểm soát để bớt bất an.\nHành trình phát triển:\n- Xây những thói quen ổn định giúp bạn an tâm.\n- Chấp nhận rằng một phần cuộc sống luôn có yếu tố bất định."
+    },
+    "5": {
+      "title": "Nhu cầu linh hồn 5 – Được tự do và khám phá",
+      "oneLiner": "Linh hồn bạn khao khát tự do, trải nghiệm và thay đổi.",
+      "fullText": "Soul Urge 5 – Nhu cầu linh hồn 5.\nTổng quan:\nLinh hồn bạn khao khát tự do, không gian để khám phá và thay đổi.\nƯu điểm:\n- Sống động khi được đi, được trải nghiệm điều mới.\nThách thức và mặt tối:\n- Rất khó chịu với luật lệ cứng, ràng buộc.\n- Dễ bỏ chạy khỏi những tình huống cần cam kết.\nHành trình phát triển:\n- Định nghĩa tự do theo cách sâu hơn: tự do bên trong.\n- Xây vài ranh giới do chính bạn chọn để bảo vệ bản thân."
+    },
+    "6": {
+      "title": "Nhu cầu linh hồn 6 – Được yêu và chăm sóc",
+      "oneLiner": "Bạn khao khát thuộc về một mái nhà, một vòng tròn thân thuộc.",
+      "fullText": "Soul Urge 6 – Nhu cầu linh hồn 6.\nTổng quan:\nBạn khao khát được thuộc về, được chăm sóc và chăm sóc lại người khác.\nƯu điểm:\n- Tìm thấy ý nghĩa trong gia đình, tổ ấm, cộng đồng nhỏ.\nThách thức và mặt tối:\n- Sợ bị từ chối, sợ bị 'thất bại' trong vai trò người thân.\nHành trình phát triển:\n- Học rằng bạn xứng đáng được yêu kể cả khi không làm gì.\n- Cho phép mình nhận lại, không chỉ cho đi."
+    },
+    "7": {
+      "title": "Nhu cầu linh hồn 7 – Được yên tĩnh và đào sâu",
+      "oneLiner": "Linh hồn bạn khao khát sự tĩnh lặng, chiều sâu và thời gian một mình.",
+      "fullText": "Soul Urge 7 – Nhu cầu linh hồn 7.\nTổng quan:\nLinh hồn bạn khao khát sự tĩnh lặng, chiều sâu, thời gian một mình để hiểu bản thân và cuộc sống.\nƯu điểm:\n- Thấy nuôi dưỡng khi được học, đọc, chiêm nghiệm.\nThách thức và mặt tối:\n- Cảm thấy bị xâm lấn nếu không có không gian riêng.\nHành trình phát triển:\n- Thiết kế những khoảng thời gian 'rút vào trong' trong lịch sống.\n- Học chia sẻ chọn lọc với vài người đáng tin, không cần quá nhiều."
+    },
+    "8": {
+      "title": "Nhu cầu linh hồn 8 – Được tạo ra thành tựu",
+      "oneLiner": "Bạn khao khát thấy năng lực của mình biến thành kết quả cụ thể.",
+      "fullText": "Soul Urge 8 – Nhu cầu linh hồn 8.\nTổng quan:\nBạn khao khát được tạo ra giá trị cụ thể, nhìn thấy năng lực mình chuyển hóa thành thành tựu.\nƯu điểm:\n- Cảm thấy sống khi được xây dựng, phát triển sự nghiệp.\nThách thức và mặt tối:\n- Dễ thấy trống rỗng nếu không có mục tiêu rõ.\nHành trình phát triển:\n- Tìm sự cân bằng giữa tham vọng và bình an.\n- Đặt mục tiêu gắn với giá trị, không chỉ với con số."
+    },
+    "9": {
+      "title": "Nhu cầu linh hồn 9 – Được sống có ý nghĩa và cho đi",
+      "oneLiner": "Linh hồn bạn khao khát được đóng góp, được sống vì điều lớn hơn bản thân.",
+      "fullText": "Soul Urge 9 – Nhu cầu linh hồn 9.\nTổng quan:\nLinh hồn bạn khao khát ý nghĩa, được cho đi, được sống với điều có ích cho người khác.\nƯu điểm:\n- Thấy hạnh phúc khi được đóng góp cho cộng đồng.\nThách thức và mặt tối:\n- Dễ cảm thấy mình không đủ nếu chưa 'làm được gì lớn'.\nHành trình phát triển:\n- Nhìn nhận cả những hành động nhỏ cũng là cho đi.\n- Học buông những gì đã xong, không bám vào cảm giác tội lỗi."
+    },
+    "11": {
+      "title": "Nhu cầu linh hồn 11 – Được chạm vào chiều sâu tinh thần",
+      "oneLiner": "Bạn khao khát được sống đúng với trực giác và thế giới nội tâm sâu sắc.",
+      "fullText": "Soul Urge 11 – Nhu cầu linh hồn 11.\nTổng quan:\nBạn khao khát được sống đúng với trực giác, được kết nối với chiều sâu tinh thần.\nƯu điểm:\n- Cảm thấy rất sống khi được chạm vào nghệ thuật, tâm linh, ý nghĩa.\nThách thức và mặt tối:\n- Dễ bị cuốn vào thế giới bên trong đến mức quá tải.\nHành trình phát triển:\n- Xây thói quen 'nối đất' cho năng lượng trực giác.\n- Tìm cộng đồng an toàn để chia sẻ trải nghiệm nội tâm."
+    },
+    "22": {
+      "title": "Nhu cầu linh hồn 22 – Được xây dựng điều lớn và bền vững",
+      "oneLiner": "Sâu bên trong, bạn khao khát kiến tạo thứ gì đó có tầm và có tuổi thọ.",
+      "fullText": "Soul Urge 22 – Nhu cầu linh hồn 22.\nTổng quan:\nSâu bên trong, bạn khao khát xây được thứ gì đó có tầm ảnh hưởng và bền vững.\nƯu điểm:\n- Thấy ý nghĩa khi được tham gia vào dự án lớn, dài hơi.\nThách thức và mặt tối:\n- Dễ nản khi mọi thứ tiến triển chậm.\nHành trình phát triển:\n- Học kiên trì với từng bước, không so mình với người khác.\n- Chấp nhận giới hạn cá nhân và tìm đồng đội."
+    },
+    "33": {
+      "title": "Nhu cầu linh hồn 33 – Được yêu sâu và chữa lành sâu",
+      "oneLiner": "Bạn khao khát tình yêu, sự chữa lành sâu sắc và được nâng đỡ tinh thần.",
+      "fullText": "Soul Urge 33 – Nhu cầu linh hồn 33.\nTổng quan:\nBạn khao khát được chữa lành, được yêu thương sâu và được yêu sâu.\nƯu điểm:\n- Tự nhiên muốn nâng đỡ, ôm ấp người khác.\nThách thức và mặt tối:\n- Dễ kiệt sức nếu luôn ở trong vai cứu tinh.\nHành trình phát triển:\n- Học đặt giới hạn cho việc cho đi.\n- Thực hành tự-đồng-cảm với chính mình như với người khác."
+    }
+  },
+  "personality": {
+    "1": {
+      "title": "Personality 1 – Ấn tượng mạnh và quyết đoán",
+      "oneLiner": "Bạn xuất hiện như người độc lập, thẳng thắn, có chính kiến.",
+      "fullText": "Personality 1.\nTổng quan:\nBạn dễ tạo ấn tượng mạnh, quyết đoán, có chính kiến. Người khác cảm nhận bạn là người độc lập.\nƯu điểm:\n- Thẳng thắn, rõ ràng.\n- Tạo cảm giác đáng tin khi cần người dẫn dắt.\nMặt tối và thách thức:\n- Có thể bị xem là cứng, hơi khó gần.\n- Dễ bị gắn nhãn 'cái tôi cao'.\nGợi ý phát triển:\n- Giữ sự rõ ràng nhưng thêm chút mềm mại trong cách diễn đạt."
+    },
+    "2": {
+      "title": "Personality 2 – Mềm mại và dễ gần",
+      "oneLiner": "Bạn toát lên sự nhẹ nhàng, thân thiện và 'biết điều'.",
+      "fullText": "Personality 2.\nTổng quan:\nBạn toát lên sự nhẹ nhàng, dễ gần, thân thiện. Người khác thường thấy bạn là người 'biết điều'.\nƯu điểm:\n- Tạo an toàn, dễ tâm sự.\nMặt tối và thách thức:\n- Bị người khác đánh giá thấp sức mạnh bên trong.\nGợi ý phát triển:\n- Thể hiện quan điểm rõ ràng hơn, không chỉ 'chiều' theo."
+    },
+    "3": {
+      "title": "Personality 3 – Vui vẻ và hoạt ngôn",
+      "oneLiner": "Bạn xuất hiện với năng lượng tươi, nói nhiều, cười nhiều và dễ tạo không khí.",
+      "fullText": "Personality 3.\nTổng quan:\nBạn xuất hiện với năng lượng vui vẻ, hoạt ngôn, nhiều câu chuyện. Dễ được nhớ vì cách nói, cách cười.\nƯu điểm:\n- Đem lại không khí tích cực cho môi trường.\nMặt tối và thách thức:\n- Người khác có thể nghĩ bạn 'không sâu'.\nGợi ý phát triển:\n- Học dùng sự hóm hỉnh đúng lúc, đúng chỗ.\n- Cho phép mình cũng nghiêm túc khi cần."
+    },
+    "4": {
+      "title": "Personality 4 – Ổn định và đáng tin",
+      "oneLiner": "Bạn tạo cảm giác chắc chắn, an toàn, có trật tự.",
+      "fullText": "Personality 4.\nTổng quan:\nBạn tạo cảm giác chắc chắn, an toàn, có trật tự. Người khác tin bạn trong việc 'giữ hệ thống'.\nƯu điểm:\n- Đáng tin, ổn định, ít bất ngờ.\nMặt tối và thách thức:\n- Dễ bị xem là khô, khó linh hoạt.\nGợi ý phát triển:\n- Để lộ một phần sự hài hước/ấm áp bên trong."
+    },
+    "5": {
+      "title": "Personality 5 – Phóng khoáng và thú vị",
+      "oneLiner": "Bạn mang vibe tự do, hay di chuyển, khó đoán, dễ thu hút.",
+      "fullText": "Personality 5.\nTổng quan:\nBạn xuất hiện với năng lượng phóng khoáng, thích chuyển động. Người khác thấy bạn thú vị, khó đoán.\nƯu điểm:\n- Thu hút, dễ kết nối.\nMặt tối và thách thức:\n- Bị xem là thiếu ổn định.\nGợi ý phát triển:\n- Giữ lời hứa và hạn chế overpromise khi hào hứng."
+    },
+    "6": {
+      "title": "Personality 6 – Ấm áp và 'người nhà'",
+      "oneLiner": "Bạn toát ra sự ấm áp, chăm sóc, khiến người khác dễ dựa vào.",
+      "fullText": "Personality 6.\nTổng quan:\nBạn toát ra sự ấm áp, 'nhà' và chăm sóc. Người khác dễ vô thức dựa dẫm vào bạn.\nƯu điểm:\n- Tạo cảm giác thân thuộc.\nMặt tối và thách thức:\n- Dễ bị kéo vào vai mẹ/cha của tất cả.\nGợi ý phát triển:\n- Đặt giới hạn: bạn không phải luôn là người gánh hộ mọi thứ."
+    },
+    "7": {
+      "title": "Personality 7 – Trầm và sâu",
+      "oneLiner": "Bạn mang vẻ suy tư, khó đoán, khiến người khác cảm nhận sự sâu sắc.",
+      "fullText": "Personality 7.\nTổng quan:\nBạn có vẻ trầm, suy tư, khó đoán. Người khác cảm thấy ở bạn sự sâu sắc.\nƯu điểm:\n- Mang lại cảm giác 'có chiều sâu', đáng để trao đổi ý nghĩa.\nMặt tối và thách thức:\n- Dễ bị hiểu lầm là lạnh, xa cách.\nGợi ý phát triển:\n- Chủ động mỉm cười, mở vài câu chuyện nhẹ trước khi đi vào chiều sâu."
+    },
+    "8": {
+      "title": "Personality 8 – Quyền lực và uy tín",
+      "oneLiner": "Bạn xuất hiện với khí chất mạnh, có uy, dễ được tôn trọng.",
+      "fullText": "Personality 8.\nTổng quan:\nBạn tạo ấn tượng mạnh, có quyền lực cá nhân. Người khác có thể hơi 'ngại' bạn lúc đầu.\nƯu điểm:\n- Được tôn trọng, lắng nghe trong bối cảnh công việc.\nMặt tối và thách thức:\n- Dễ bị nghi ngờ là tham vọng quá mức.\nGợi ý phát triển:\n- Thỉnh thoảng để lộ sự dễ tổn thương, nhân văn của mình."
+    },
+    "9": {
+      "title": "Personality 9 – Mềm, sâu và hơi nghệ sĩ",
+      "oneLiner": "Bạn toát ra sự tình cảm, sâu sắc, có chút nghệ sĩ.",
+      "fullText": "Personality 9.\nTổng quan:\nBạn toát ra sự mềm, sâu, có chút nghệ sĩ. Người khác cảm nhận bạn là người tình cảm.\nƯu điểm:\n- Dễ tạo cảm giác được thấu hiểu.\nMặt tối và thách thức:\n- Có thể bị nhìn như 'hay buồn', 'drama'.\nGợi ý phát triển:\n- Cân bằng giữa chia sẻ cảm xúc và giữ ranh giới cá nhân."
+    },
+    "11": {
+      "title": "Personality 11 – Khí chất nhạy và khác biệt",
+      "oneLiner": "Bạn mang năng lượng tinh tế, hơi 'khác', khó nắm bắt nhưng thu hút.",
+      "fullText": "Personality 11.\nTổng quan:\nBạn mang khí chất hơi 'khác', nhạy, tinh tế. Người khác cảm nhận bạn như người có trực giác.\nƯu điểm:\n- Thu hút theo kiểu năng lượng, không ồn ào.\nMặt tối và thách thức:\n- Dễ bị hiểu lầm, người khác khó 'đọc' bạn.\nGợi ý phát triển:\n- Giao tiếp rõ ràng hơn về nhu cầu và giới hạn của mình."
+    },
+    "22": {
+      "title": "Personality 22 – Trụ cột và tầm nhìn",
+      "oneLiner": "Bạn xuất hiện như người có tầm, có trách nhiệm, dễ bị mặc định là 'gánh team'.",
+      "fullText": "Personality 22.\nTổng quan:\nBạn xuất hiện với hình ảnh người có tầm nhìn, trách nhiệm. Dễ được mặc định là 'trụ cột'.\nƯu điểm:\n- Tạo cảm giác có thể dựa vào khi cần xử lý việc lớn.\nMặt tối và thách thức:\n- Bị kỳ vọng quá mức.\nGợi ý phát triển:\n- Học nói 'không' với những gánh nặng không phải của mình."
+    },
+    "33": {
+      "title": "Personality 33 – Khí chất healer/teacher",
+      "oneLiner": "Bạn như người thầy/cố vấn tự nhiên, ai cũng muốn đến tâm sự.",
+      "fullText": "Personality 33.\nTổng quan:\nBạn mang năng lượng của người chăm sóc, giáo viên, healer. Người khác dễ tìm đến bạn tâm sự.\nƯu điểm:\n- Tạo không gian an toàn cho người khác mở lòng.\nMặt tối và thách thức:\n- Dễ trở thành 'thùng rác cảm xúc' nếu không có ranh giới.\nGợi ý phát triển:\n- Rõ ràng về khả năng và giới hạn hỗ trợ cảm xúc của mình."
+    }
+  },
+  "karmicLessons": {
+    "1": {
+      "title": "Bài học nghiệp 1 – Chủ động và tự tin",
+      "oneLiner": "Từ 'tùy mọi người' sang 'tôi chọn'.",
+      "fullText": "Bài học nghiệp 1 – Chủ động và tự tin.\nÝ nghĩa:\nThiếu số 1 trong tên thường gợi ý bạn cần học về tự khẳng định, dám nói 'tôi', dám đưa ra quyết định.\nMặt thách thức:\n- Dễ phụ thuộc vào ý kiến người khác.\n- Ngại bắt đầu, sợ sai.\nHướng phát triển:\n- Luyện nói ra ý kiến riêng trong những việc nhỏ.\n- Tập đưa ra lựa chọn thay vì luôn 'tùy mọi người'."
+    },
+    "2": {
+      "title": "Bài học nghiệp 2 – Hợp tác và lắng nghe",
+      "oneLiner": "Học tinh tế trong kết nối, không chỉ đúng về lý.",
+      "fullText": "Bài học nghiệp 2 – Hợp tác và lắng nghe.\nÝ nghĩa:\nThiếu số 2 cho thấy bạn cần học về làm việc với người khác, tôn trọng khác biệt.\nMặt thách thức:\n- Dễ quá thẳng, thiếu tinh tế.\nHướng phát triển:\n- Luyện kỹ năng lắng nghe chủ động.\n- Chú ý đến cảm xúc của người đối diện, không chỉ nội dung."
+    },
+    "3": {
+      "title": "Bài học nghiệp 3 – Biểu đạt và niềm vui",
+      "oneLiner": "Từ im lặng, nén cảm xúc sang dám nói và dám vui.",
+      "fullText": "Bài học nghiệp 3 – Biểu đạt và niềm vui.\nÝ nghĩa:\nThiếu số 3 gợi ý bạn cần học cách biểu đạt cảm xúc, suy nghĩ, và cho phép mình vui.\nMặt thách thức:\n- Khó nói ra điều mình nghĩ.\nHướng phát triển:\n- Thử viết nhật ký, nói chuyện với người tin cậy.\n- Tìm hoạt động sáng tạo nhỏ phù hợp."
+    },
+    "4": {
+      "title": "Bài học nghiệp 4 – Kỷ luật và cấu trúc",
+      "oneLiner": "Từ bừa bộn, cảm tính sang có hệ thống và nền tảng.",
+      "fullText": "Bài học nghiệp 4 – Kỷ luật và cấu trúc.\nÝ nghĩa:\nThiếu số 4 cho thấy bài học về tổ chức, ổn định, đi đường dài.\nMặt thách thức:\n- Dễ bừa bộn, thiếu hệ thống.\nHướng phát triển:\n- Bắt đầu từ những thói quen nhỏ: dọn bàn, quản lý thời gian.\n- Học chia nhỏ mục tiêu lớn thành từng bước rõ ràng."
+    },
+    "5": {
+      "title": "Bài học nghiệp 5 – Tự do gắn với trách nhiệm",
+      "oneLiner": "Từ bám an toàn sang dám thay đổi một cách có ý thức.",
+      "fullText": "Bài học nghiệp 5 – Tự do gắn với trách nhiệm.\nÝ nghĩa:\nThiếu số 5 nhắc bạn học linh hoạt, chấp nhận thay đổi và biết tận dụng cơ hội.\nMặt thách thức:\n- Có thể bám vào an toàn quá, sợ thay đổi.\nHướng phát triển:\n- Cho phép mình thử những trải nghiệm mới trong phạm vi an toàn.\n- Học nhìn biến động như cơ hội, không chỉ là rủi ro."
+    },
+    "6": {
+      "title": "Bài học nghiệp 6 – Tình cảm và trách nhiệm với người thân",
+      "oneLiner": "Từ né tránh tình cảm sang hiện diện thật với gia đình và người thân.",
+      "fullText": "Bài học nghiệp 6 – Tình cảm và trách nhiệm với người thân.\nÝ nghĩa:\nThiếu số 6 gợi ý bài học về chăm sóc, gắn kết gia đình, cộng đồng.\nMặt thách thức:\n- Dễ né tránh các trách nhiệm tình cảm.\nHướng phát triển:\n- Chủ động quan tâm đến người thân bằng những cử chỉ nhỏ.\n- Học giữ lời hứa trong các mối quan hệ gần gũi."
+    },
+    "7": {
+      "title": "Bài học nghiệp 7 – Nội tâm và niềm tin",
+      "oneLiner": "Từ sống bề mặt sang dám nhìn sâu vào bên trong.",
+      "fullText": "Bài học nghiệp 7 – Nội tâm và niềm tin.\nÝ nghĩa:\nThiếu số 7 cho thấy bạn cần học về chiều sâu nội tâm, sự tin tưởng vào trực giác và trải nghiệm.\nMặt thách thức:\n- Dễ sống quá bề mặt, tránh nhìn sâu.\nHướng phát triển:\n- Tập dành thời gian một mình để soi lại mình.\n- Học từ trải nghiệm thay vì chỉ chạy theo nhịp sống."
+    },
+    "8": {
+      "title": "Bài học nghiệp 8 – Tài chính và quyền lực cá nhân",
+      "oneLiner": "Học đứng vững trước bài toán tiền bạc và trách nhiệm.",
+      "fullText": "Bài học nghiệp 8 – Tài chính và quyền lực cá nhân.\nÝ nghĩa:\nThiếu số 8 gợi ý bạn cần học về quản lý tiền, giá trị lao động và ranh giới trong quyền lực.\nMặt thách thức:\n- Có thể cực đoan: hoặc xem nhẹ tiền, hoặc rất bất an về tiền.\nHướng phát triển:\n- Học kiến thức tài chính cơ bản.\n- Tập chịu trách nhiệm cho lựa chọn liên quan tới tiền bạc."
+    },
+    "9": {
+      "title": "Bài học nghiệp 9 – Lòng trắc ẩn và buông bỏ",
+      "oneLiner": "Từ quá tập trung vào bản thân sang biết cảm thông và chấp nhận kết thúc.",
+      "fullText": "Bài học nghiệp 9 – Lòng trắc ẩn và buông bỏ.\nÝ nghĩa:\nThiếu số 9 cho thấy bài học về sự cảm thông, cho đi và chấp nhận kết thúc.\nMặt thách thức:\n- Dễ tập trung quá nhiều vào 'cái tôi' và mục tiêu cá nhân.\nHướng phát triển:\n- Tập nhìn mọi chuyện dưới nhiều góc nhìn.\n- Học buông những thứ đã rõ ràng không còn phù hợp."
+    }
+  },
+  "karmicDebt": {
+    "13": {
+      "title": "Nợ nghiệp 13/4 – Bài học lao động và kỷ luật",
+      "oneLiner": "Học làm đều, bền, tránh đường tắt và than 'xui'.",
+      "fullText": "Karmic Debt 13/4 – Bài học về lao động và kỷ luật.\nTổng quan:\nCon số 13 trước khi rút gọn về 4 thường được xem là chỉ báo cho bài học về nỗ lực bền bỉ, tránh tâm lý 'đi đường tắt'.\nMẫu trải nghiệm:\n- Cảm giác phải làm lại nhiều lần.\n- Thành quả đến chậm hơn mong đợi nếu thiếu kỷ luật.\nMặt tối:\n- Trì hoãn, lười những việc lặp lại.\n- Dễ than 'xui', 'bất công' nhưng không xem lại thói quen.\nHướng phát triển:\n- Chấp nhận tiến trình từng bước, tập trung vào quá trình.\n- Xem mỗi lần phải làm lại như cơ hội để làm tốt hơn."
+    },
+    "14": {
+      "title": "Nợ nghiệp 14/5 – Bài học tự do và giới hạn",
+      "oneLiner": "Học dùng tự do một cách có trách nhiệm, tránh cực đoan và nghiện cảm xúc mạnh.",
+      "fullText": "Karmic Debt 14/5 – Bài học về tự do và giới hạn.\nTổng quan:\n14/5 gắn với chủ đề sử dụng tự do cá nhân một cách có trách nhiệm. Quá khứ tượng trưng có thể là lạm dụng tự do.\nMẫu trải nghiệm:\n- Cuộc sống nhiều biến động, thay đổi liên tục.\n- Các tình huống cực đoan liên quan đến nghiện, lệ thuộc, đứt gãy.\nMặt tối:\n- Chạy trốn cảm xúc qua trải nghiệm mạnh.\n- Khó nói 'đủ', ranh giới lỏng lẻo.\nHướng phát triển:\n- Học thiết lập giới hạn lành mạnh cho bản thân.\n- Dùng tự do để phát triển chứ không tự hủy."
+    },
+    "16": {
+      "title": "Nợ nghiệp 16/7 – Bài học cái tôi và thức tỉnh",
+      "oneLiner": "Những cú đổ vỡ lớn đến để bạn thức tỉnh và xây lại trên nền mới.",
+      "fullText": "Karmic Debt 16/7 – Bài học về cái tôi và thức tỉnh.\nTổng quan:\n16/7 thường liên quan đến các cú 'sụp đổ' buộc bạn phải nhìn lại cái tôi, hệ niềm tin và cách bạn xây dựng cuộc đời.\nMẫu trải nghiệm:\n- Đổ vỡ đột ngột trong mối quan hệ, công việc, vị trí.\n- Cảm giác bị 'mất hết' rồi phải làm lại từ đầu ở cấp sâu hơn.\nMặt tối:\n- Mất niềm tin, trở nên lạnh và tách mình khỏi cuộc đời.\n- Đổ lỗi hoàn cảnh, không chịu nhìn vào bài học bên trong.\nHướng phát triển:\n- Nhìn các đổ vỡ như lời mời thức tỉnh, không phải trừng phạt.\n- Xây lại cuộc đời trên nền tảng giá trị thật, không chỉ hình thức."
+    },
+    "19": {
+      "title": "Nợ nghiệp 19/1 – Bài học quyền lực cá nhân và trách nhiệm",
+      "oneLiner": "Từ cực đoan (quá ích kỷ hoặc quá hi sinh) sang tự chủ lành mạnh.",
+      "fullText": "Karmic Debt 19/1 – Bài học về quyền lực cá nhân và trách nhiệm.\nTổng quan:\n19/1 được xem là bài học về cái tôi, sự tự lập và cách sử dụng sức mạnh cá nhân. Chủ đề là chuyển từ ích kỷ sang tự chủ lành mạnh.\nMẫu trải nghiệm:\n- Phải tự đứng lên sau nhiều tình huống bị bỏ rơi hoặc không được hỗ trợ.\n- Bài học về việc vừa tự lập vừa biết nhờ giúp khi cần.\nMặt tối:\n- Hoặc cực kỳ phụ thuộc, hoặc cực kỳ tự tách mình.\n- Sử dụng sức mạnh cá nhân để áp đặt người khác.\nHướng phát triển:\n- Học làm chủ cuộc đời mà không tách khỏi cộng đồng.\n- Dùng sự mạnh mẽ để nâng người khác, không để chứng minh bản ngã."
+    }
+  },
+  "attitude": {
+    "1": {
+      "title": "Thái độ 1 – Chủ động và thẳng thắn",
+      "oneLiner": "Bạn tiếp cận cuộc đời theo kiểu chủ động, trực diện, ít vòng vo.",
+      "fullText": "Bạn mang Thái độ 1.\nTổng quan:\nẤn tượng ban đầu của bạn là người mạnh mẽ, rõ ràng, chủ động. Bạn ít khi chờ người khác mở lời mà thường là người đề xuất, hỏi trước, làm trước.\nKhi cân bằng:\nBạn truyền được cảm hứng, tạo cảm giác an tâm vì biết mình muốn gì và dám nói ra.\nKhi mất cân bằng:\nCó thể hơi vội, dễ tạo cảm giác áp lực, áp đảo người mới gặp.\nGợi ý phát triển:\nGiữ sự rõ ràng nhưng thêm chút mềm mại, để người khác có không gian bày tỏ."
+    },
+    "2": {
+      "title": "Thái độ 2 – Mềm mại và tinh tế",
+      "oneLiner": "Bạn xuất hiện nhẹ nhàng, lắng nghe nhiều hơn là nói.",
+      "fullText": "Bạn mang Thái độ 2.\nTổng quan:\nẤn tượng ban đầu là người dịu, biết điều, không ồn ào. Bạn quan sát không khí xung quanh rồi mới tham gia.\nKhi cân bằng:\nBạn tạo được cảm giác an toàn, người khác thấy dễ mở lòng.\nKhi mất cân bằng:\nDễ bị xem nhẹ hoặc bị lấn lướt, vì bạn ngại nói thẳng.\nGợi ý phát triển:\nGiữ sự tinh tế nhưng học nói rõ nhu cầu của mình, không chỉ chiều người khác."
+    },
+    "3": {
+      "title": "Thái độ 3 – Vui tươi và cởi mở",
+      "oneLiner": "Bạn mang đến năng lượng nói cười, dễ bắt chuyện và tạo không khí.",
+      "fullText": "Bạn mang Thái độ 3.\nTổng quan:\nẤn tượng ban đầu là người thân thiện, nói chuyện duyên, dễ bắt sóng với nhiều kiểu người.\nKhi cân bằng:\nBạn giúp không khí bớt căng, dễ kết nối nhóm.\nKhi mất cân bằng:\nDễ nói hơi nhiều, đùa quá đà hoặc lỡ lời mà không biết.\nGợi ý phát triển:\nVẫn giữ sự hóm hỉnh, nhưng để ý thời điểm và đối tượng, học lắng nghe sâu hơn."
+    },
+    "4": {
+      "title": "Thái độ 4 – Ổn định và thực tế",
+      "oneLiner": "Bạn xuất hiện như người chắc chắn, trọng thực tế, không màu mè.",
+      "fullText": "Bạn mang Thái độ 4.\nTổng quan:\nẤn tượng đầu là người đứng đắn, nghiêm túc, thích rõ ràng. Bạn hay hỏi chi tiết, thích biết cụ thể trước khi làm.\nKhi cân bằng:\nBạn tạo cảm giác đáng tin, có thể giao việc, giao trách nhiệm.\nKhi mất cân bằng:\nCó thể bị xem là khô, cứng, khó gần hoặc hơi bảo thủ.\nGợi ý phát triển:\nThêm một chút linh hoạt và chia sẻ cảm xúc cá nhân, người khác sẽ thấy bạn dễ chạm hơn."
+    },
+    "5": {
+      "title": "Thái độ 5 – Linh hoạt và phóng khoáng",
+      "oneLiner": "Bạn cho người ta cảm giác tự do, thú vị, khó đoán.",
+      "fullText": "Bạn mang Thái độ 5.\nTổng quan:\nẤn tượng ban đầu là người năng động, thích trải nghiệm, có gì đó rất 'tự do'. Bạn thường dễ đồng ý thử cái mới.\nKhi cân bằng:\nBạn mang lại màu sắc, sự cởi mở cho tập thể, phá băng rất tốt.\nKhi mất cân bằng:\nDễ bị hiểu là thiếu ổn định, hời hợt hoặc không đáng tin lâu dài.\nGợi ý phát triển:\nGiữ sự linh hoạt nhưng thể hiện rõ cam kết với những việc quan trọng."
+    },
+    "6": {
+      "title": "Thái độ 6 – Ấm áp và chăm sóc",
+      "oneLiner": "Bạn tạo cảm giác 'người nhà', dễ quan tâm và lo cho người khác.",
+      "fullText": "Bạn mang Thái độ 6.\nTổng quan:\nẤn tượng ban đầu là người ấm, dễ gần, hay để ý xem ai có cần giúp gì không.\nKhi cân bằng:\nBạn làm người khác cảm thấy được chào đón, được để ý.\nKhi mất cân bằng:\nDễ thành 'ôm việc', can thiệp hơi sâu hoặc bị lợi dụng sự tốt bụng.\nGợi ý phát triển:\nBiết chọn lúc giúp và giữ ranh giới, bạn vẫn ấm áp mà không bị kiệt sức."
+    },
+    "7": {
+      "title": "Thái độ 7 – Trầm lặng và suy tư",
+      "oneLiner": "Bạn có vẻ ít nói, quan sát nhiều, hơi bí ẩn.",
+      "fullText": "Bạn mang Thái độ 7.\nTổng quan:\nẤn tượng ban đầu là người trầm, không vội mở lòng. Bạn quan sát kỹ trước khi tin ai đó.\nKhi cân bằng:\nBạn tạo cảm giác sâu sắc, đáng để trao đổi chuyện nghiêm túc.\nKhi mất cân bằng:\nNgười khác có thể nghĩ bạn lạnh, khó gần hoặc không thích họ.\nGợi ý phát triển:\nChỉ cần thêm vài câu chào, mỉm cười, người khác sẽ cảm thấy dễ tiếp cận bạn hơn."
+    },
+    "8": {
+      "title": "Thái độ 8 – Mạnh mẽ và có uy",
+      "oneLiner": "Bạn toát ra khí chất quyết đoán, chuyên nghiệp và 'có gì đó quyền lực'.",
+      "fullText": "Bạn mang Thái độ 8.\nTổng quan:\nẤn tượng ban đầu là người chắc chắn, thực tế, làm việc nghiêm túc. Bạn hay nhìn nhanh vào kết quả, con số, hiệu quả.\nKhi cân bằng:\nNgười khác tin bạn trong việc ra quyết định, xử lý việc khó.\nKhi mất cân bằng:\nCó thể bị xem là hơi lạnh, tham vọng hoặc chỉ quan tâm kết quả.\nGợi ý phát triển:\nThêm chút chia sẻ cá nhân, sự nhân văn, bạn sẽ vừa có uy vừa dễ thương."
+    },
+    "9": {
+      "title": "Thái độ 9 – Nhân văn và sâu sắc",
+      "oneLiner": "Bạn toát ra sự mềm, sâu, có chút nghệ sĩ hoặc lý tưởng.",
+      "fullText": "Bạn mang Thái độ 9.\nTổng quan:\nẤn tượng ban đầu là người tình cảm, có chiều sâu, suy nghĩ cho tập thể.\nKhi cân bằng:\nBạn tạo cảm giác được thấu hiểu, nhiều người thấy an ủi khi nói chuyện với bạn.\nKhi mất cân bằng:\nDễ mang vibe hơi buồn, nặng, hoặc 'quá lý tưởng'.\nGợi ý phát triển:\nGiữ trái tim nhân ái nhưng đừng ôm hết nỗi buồn của người khác vào mình."
+    }
+  },
+  "maturity": {
+    "1": {
+      "title": "Trưởng thành 1 – Tự chủ và dẫn dắt",
+      "oneLiner": "Càng lớn, bạn càng được kêu gọi tự đứng vững và dẫn đường.",
+      "fullText": "Bạn mang Trưởng thành 1.\nÝ nghĩa:\nGiai đoạn chín muồi trong đời sẽ xoay quanh việc khẳng định bản thân, tự chủ và tiên phong.\nKhi cân bằng:\nBạn dùng sự độc lập để mở đường, dám chịu trách nhiệm cho lựa chọn của mình.\nKhi mất cân bằng:\nDễ thành cố chấp, 'tự chơi một mình', khó nghe góp ý.\nGợi ý phát triển:\nHọc lãnh đạo bằng ảnh hưởng và tấm gương, không chỉ bằng ý chí."
+    },
+    "2": {
+      "title": "Trưởng thành 2 – Hợp tác và gắn bó",
+      "oneLiner": "Cuộc đời về sau mời bạn học sâu về quan hệ, lắng nghe và tinh tế.",
+      "fullText": "Bạn mang Trưởng thành 2.\nÝ nghĩa:\nGiai đoạn sau trong đời sẽ xoay quanh chủ đề hợp tác, quan hệ thân thiết, cảm xúc.\nKhi cân bằng:\nBạn trở thành người kết nối, hòa giải, xây những liên kết sâu và ấm.\nKhi mất cân bằng:\nDễ phụ thuộc cảm xúc, sợ mất lòng, khó nói ra nhu cầu thật.\nGợi ý phát triển:\nHọc đứng vững trong chính mình rồi mới chìa tay cho người khác."
+    },
+    "3": {
+      "title": "Trưởng thành 3 – Biểu đạt và sáng tạo",
+      "oneLiner": "Càng về sau, bạn càng được kêu gọi nói, chia sẻ, sáng tạo nhiều hơn.",
+      "fullText": "Bạn mang Trưởng thành 3.\nÝ nghĩa:\nGiai đoạn chín sẽ khuyến khích bạn dùng tiếng nói, câu chữ, hình ảnh để biểu đạt bản thân.\nKhi cân bằng:\nBạn lan tỏa niềm vui, cảm hứng, trở thành người kể chuyện, người chia sẻ.\nKhi mất cân bằng:\nDễ lan man, nói nhiều làm ít hoặc dùng lời nói thiếu trách nhiệm.\nGợi ý phát triển:\nRèn cấu trúc cho việc nói/viết, chọn vài kênh trọng tâm để dồn năng lượng."
+    },
+    "4": {
+      "title": "Trưởng thành 4 – Xây nền và ổn định",
+      "oneLiner": "Bạn càng lớn, đời càng mời gọi bạn xây nền tảng vững, đi đường dài.",
+      "fullText": "Bạn mang Trưởng thành 4.\nÝ nghĩa:\nThời kỳ trưởng thành nhấn mạnh việc tạo cấu trúc: nghề nghiệp vững, gia đình ổn, tài chính rõ.\nKhi cân bằng:\nBạn trở thành trụ cột chắc chắn, làm được việc dài hơi.\nKhi mất cân bằng:\nDễ cứng nhắc, sợ đổi mới, bám vào an toàn.\nGợi ý phát triển:\nGiữ kỷ luật nhưng mở cửa cho những cải tiến nhỏ, đừng giam mình trong khuôn cũ."
+    },
+    "5": {
+      "title": "Trưởng thành 5 – Tự do có ý thức",
+      "oneLiner": "Giai đoạn chín mời bạn sống linh hoạt nhưng có trách nhiệm với lựa chọn.",
+      "fullText": "Bạn mang Trưởng thành 5.\nÝ nghĩa:\nVề sau, cuộc đời thường có nhiều thay đổi, di chuyển, cơ hội khám phá.\nKhi cân bằng:\nBạn trở thành người linh hoạt, dẫn người khác qua thay đổi một cách nhẹ nhàng.\nKhi mất cân bằng:\nDễ chạy theo cảm xúc, thiếu ổn định, quyết định bốc đồng.\nGợi ý phát triển:\nĐịnh nghĩa lại tự do: không phải muốn gì làm nấy, mà là đủ vững để chọn điều tốt cho mình."
+    },
+    "6": {
+      "title": "Trưởng thành 6 – Gia đình và chữa lành",
+      "oneLiner": "Về sau, bạn được gọi về với chủ đề gia đình, trách nhiệm và yêu thương.",
+      "fullText": "Bạn mang Trưởng thành 6.\nÝ nghĩa:\nGiai đoạn chín thường gắn nhiều với nhà cửa, gia đình, người thân và vai trò chăm sóc.\nKhi cân bằng:\nBạn xây được mái nhà ấm, cộng đồng nhỏ an toàn.\nKhi mất cân bằng:\nDễ ôm hết trách nhiệm, quên mất bản thân.\nGợi ý phát triển:\nHọc chăm chính mình song song với chăm người khác, không đặt mình ra khỏi phương trình."
+    },
+    "7": {
+      "title": "Trưởng thành 7 – Nội tâm và chiêm nghiệm",
+      "oneLiner": "Bạn càng lớn, đời càng đẩy bạn vào hành trình hiểu mình sâu hơn.",
+      "fullText": "Bạn mang Trưởng thành 7.\nÝ nghĩa:\nGiai đoạn chín mang màu học hỏi, chiêm nghiệm, quay vào bên trong.\nKhi cân bằng:\nBạn trở thành người có chiều sâu, chia sẻ được những hiểu biết đắt giá.\nKhi mất cân bằng:\nDễ cô lập, hoài nghi, sống quá nhiều trong đầu.\nGợi ý phát triển:\nCân bằng giữa suy nghĩ và trải nghiệm, giữa một mình và kết nối lành mạnh."
+    },
+    "8": {
+      "title": "Trưởng thành 8 – Thành tựu và quyền lực cá nhân",
+      "oneLiner": "Về sau, chủ đề công việc – tiền – trách nhiệm sẽ nổi bật rõ.",
+      "fullText": "Bạn mang Trưởng thành 8.\nÝ nghĩa:\nGiai đoạn chín thường đi kèm các bài test về sự nghiệp, tài chính, vị trí.\nKhi cân bằng:\nBạn có thể đạt thành tựu tốt, quản lý nguồn lực hiệu quả.\nKhi mất cân bằng:\nDễ bị cuốn vào tham vọng, đặt tiền lên trên mọi thứ.\nGợi ý phát triển:\nDùng sức mạnh để phục vụ, không phải chỉ để chứng minh giá trị."
+    },
+    "9": {
+      "title": "Trưởng thành 9 – Nhân văn và cho đi",
+      "oneLiner": "Bạn càng trưởng thành, càng được kéo về những giá trị nhân văn, cộng đồng.",
+      "fullText": "Bạn mang Trưởng thành 9.\nÝ nghĩa:\nGiai đoạn chín gắn với chủ đề cho đi, đóng góp, kết thúc chu kỳ cũ.\nKhi cân bằng:\nBạn sống có ý nghĩa, dùng trải nghiệm mình để nâng người khác.\nKhi mất cân bằng:\nDễ ôm đau khổ, bi kịch hóa, khó buông.\nGợi ý phát triển:\nCho đi với ranh giới lành mạnh, trân trọng cả phần đời đã qua lẫn điều mới đang đến."
+    }
+  },
+  "rationalThought": {
+    "1": {
+      "title": "Tư duy 1 – Quyết đoán và trực diện",
+      "oneLiner": "Bạn suy nghĩ nhanh, thích đi thẳng vào trọng tâm và ra quyết định sớm.",
+      "fullText": "Bạn mang Tư duy 1.\nCách xử lý thông tin:\nBạn ưu tiên 'cái chính' hơn là chi tiết lắt nhắt, thích có kết luận rõ.\nMặt mạnh:\nNhanh nhạy, không ngại quyết, hợp xử lý tình huống khẩn.\nThách thức:\nDễ bỏ qua dữ liệu bổ sung, hơi chủ quan.\nGợi ý:\nTrước khi chốt, thử hỏi thêm một góc nhìn khác để cân bằng."
+    },
+    "2": {
+      "title": "Tư duy 2 – So sánh và cân nhắc",
+      "oneLiner": "Bạn nghĩ nhiều về 'bên này – bên kia', thích cân bằng các phương án.",
+      "fullText": "Bạn mang Tư duy 2.\nCách xử lý thông tin:\nBạn tự nhiên so sánh, đối chiếu, cảm nhận bầu khí xung quanh trước khi quyết.\nMặt mạnh:\nThận trọng, biết xem xét cảm xúc và bối cảnh.\nThách thức:\nDễ do dự, sợ làm ai buồn, khó chọn dứt điểm.\nGợi ý:\nĐặt tiêu chí rõ ràng, rồi chọn phương án gần nhất với tiêu chí đó."
+    },
+    "3": {
+      "title": "Tư duy 3 – Liên tưởng và kể chuyện",
+      "oneLiner": "Bạn nghĩ bằng hình ảnh, câu chuyện, ví dụ hơn là con số khô.",
+      "fullText": "Bạn mang Tư duy 3.\nCách xử lý thông tin:\nBạn liên tưởng nhanh, kết nối ý tưởng đa chiều.\nMặt mạnh:\nGiỏi biến thông tin phức tạp thành nội dung dễ hiểu.\nThách thức:\nDễ tản mạn, khó giữ mạch logic chặt.\nGợi ý:\nViết ra dàn ý, chia ý tưởng thành từng nhóm, rồi hãy trình bày."
+    },
+    "4": {
+      "title": "Tư duy 4 – Cấu trúc và hệ thống",
+      "oneLiner": "Bạn nghĩ theo trình tự, thích mọi thứ rõ ràng, có bước, có quy trình.",
+      "fullText": "Bạn mang Tư duy 4.\nCách xử lý thông tin:\nBạn tự chia vấn đề thành phần nhỏ, từng bước.\nMặt mạnh:\nRất hợp làm kế hoạch, quy trình, phân tích kỹ thuật.\nThách thức:\nDễ bị kẹt trong chi tiết, chậm xoay chuyển.\nGợi ý:\nThỉnh thoảng ngẩng lên nhìn lại bức tranh lớn trước khi thêm bước mới."
+    },
+    "5": {
+      "title": "Tư duy 5 – Linh hoạt và khám phá",
+      "oneLiner": "Bạn thích thử nhiều khả năng, khó chịu khi bị ép theo một cách nghĩ.",
+      "fullText": "Bạn mang Tư duy 5.\nCách xử lý thông tin:\nBạn mở nhiều tab trong đầu, thích nghĩ 'nếu... thì...'.\nMặt mạnh:\nNhìn được các kịch bản, hợp với môi trường biến động.\nThách thức:\nDễ phân tán, khó đi tới kết luận cuối.\nGợi ý:\nSau khi brainstorm, chọn 1–2 kịch bản khả thi nhất để đào sâu."
+    },
+    "6": {
+      "title": "Tư duy 6 – Tình cảm và trách nhiệm",
+      "oneLiner": "Khi suy nghĩ, bạn không tách rời yếu tố con người và cảm xúc.",
+      "fullText": "Bạn mang Tư duy 6.\nCách xử lý thông tin:\nBạn nghĩ nhiều về tác động lên người thân, đội nhóm, tập thể.\nMặt mạnh:\nQuyết định thường nhân văn, có tình có lý.\nThách thức:\nDễ ôm hết trách nhiệm, khó dứt với lựa chọn 'làm người khác buồn'.\nGợi ý:\nNhớ rằng quyết định tốt phải cân bằng cả người khác lẫn chính bạn."
+    },
+    "7": {
+      "title": "Tư duy 7 – Phân tích và đào sâu",
+      "oneLiner": "Bạn thích đi đến gốc rễ, đặt nhiều câu 'tại sao' trước khi chấp nhận.",
+      "fullText": "Bạn mang Tư duy 7.\nCách xử lý thông tin:\nBạn tự động soi logic, tra nguồn, kiểm chứng.\nMặt mạnh:\nGiỏi phân tích, hợp nghiên cứu, chiến lược.\nThách thức:\nDễ overthinking, chậm quyết, khó hài lòng với câu trả lời đơn giản.\nGợi ý:\nĐặt deadline cho việc phân tích, đến hạn thì chọn phương án tốt nhất tại thời điểm đó."
+    },
+    "8": {
+      "title": "Tư duy 8 – Chiến lược và kết quả",
+      "oneLiner": "Bạn suy nghĩ theo kiểu 'lợi – hại', 'được – mất' rất rõ.",
+      "fullText": "Bạn mang Tư duy 8.\nCách xử lý thông tin:\nBạn nhanh chóng ước lượng tác động, chi phí, lợi ích.\nMặt mạnh:\nHợp với quản lý, kinh doanh, ra quyết định thực tế.\nThách thức:\nDễ bỏ qua yếu tố cảm xúc, giá trị mềm.\nGợi ý:\nKhi quyết việc lớn, thêm một câu hỏi: 'Điều này có phù hợp với giá trị của mình không?'."
+    },
+    "9": {
+      "title": "Tư duy 9 – Tầm nhìn và ý nghĩa",
+      "oneLiner": "Bạn tự nhiên nghĩ rộng, nghĩ xa, hiếm khi chỉ nhìn vấn đề riêng lẻ.",
+      "fullText": "Bạn mang Tư duy 9.\nCách xử lý thông tin:\nBạn hay đặt câu hỏi về ý nghĩa, tác động dài hạn, tính nhân văn.\nMặt mạnh:\nNhìn được bức tranh lớn, hợp định hướng, giáo dục, xã hội.\nThách thức:\nDễ thiếu kiên nhẫn với bước nhỏ, chi tiết thực thi.\nGợi ý:\nKết hợp với người giỏi chi tiết, hoặc tự luyện kỷ luật chia tầm nhìn lớn thành việc nhỏ cụ thể."
+    }
+  },
+  "balance": {
+    "1": {
+      "title": "Balance 1 – Đối mặt và chủ động",
+      "oneLiner": "Khi căng thẳng, bạn có xu hướng lao vào giải quyết ngay.",
+      "fullText": "Bạn mang Balance 1.\nPhản ứng khi stress:\nBạn muốn giải quyết vấn đề, nói thẳng, làm thẳng.\nMặt mạnh:\nKhông né tránh, dám đối mặt.\nMặt tối:\nDễ nóng, nói câu sắc quá làm người khác tổn thương.\nGợi ý:\nTạm dừng vài nhịp trước khi phản hồi, để lời nói đi kèm sự tỉnh táo."
+    },
+    "2": {
+      "title": "Balance 2 – Lùi lại và dịu đi",
+      "oneLiner": "Khi căng, bạn hay nhún nhường, cố giữ hòa khí trước.",
+      "fullText": "Bạn mang Balance 2.\nPhản ứng khi stress:\nBạn giảm tone, tránh xung đột, nhường nhịn.\nMặt mạnh:\nGiữ được không khí bớt bùng nổ.\nMặt tối:\nDễ nuốt giận, tích tụ ấm ức lâu dài.\nGợi ý:\nSau khi tình hình dịu, hãy tìm lúc an toàn để nói cảm xúc thật của mình."
+    },
+    "3": {
+      "title": "Balance 3 – Nói, chia sẻ và giải tỏa",
+      "oneLiner": "Bạn thường dùng lời nói, trò chuyện để xả bớt căng thẳng.",
+      "fullText": "Bạn mang Balance 3.\nPhản ứng khi stress:\nBạn cần nói ra, kể lại, chia sẻ với ai đó.\nMặt mạnh:\nKhông giữ trong lòng, dễ được hỗ trợ.\nMặt tối:\nDễ nói quá nhiều, kể lan man, hoặc vô tình kể chuyện riêng người khác.\nGợi ý:\nChọn người phù hợp để chia sẻ và tập nói vào trọng tâm cảm xúc chính."
+    },
+    "4": {
+      "title": "Balance 4 – Siết kỷ luật và kiểm soát",
+      "oneLiner": "Căng thẳng khiến bạn muốn lập lại trật tự, kiểm soát mọi chi tiết.",
+      "fullText": "Bạn mang Balance 4.\nPhản ứng khi stress:\nBạn dọn dẹp, lập kế hoạch, siết quy trình.\nMặt mạnh:\nTạo được cảm giác chắc chắn, không bị cuốn trôi.\nMặt tối:\nDễ cứng, ép bản thân và người khác theo khuôn.\nGợi ý:\nNhớ chừa khoảng trống cho cảm xúc, không phải chuyện gì cũng giải bằng 'kế hoạch'."
+    },
+    "5": {
+      "title": "Balance 5 – Muốn trốn và đổi gió",
+      "oneLiner": "Khi mệt, bạn muốn đi đâu đó, đổi không khí, làm gì khác ngay.",
+      "fullText": "Bạn mang Balance 5.\nPhản ứng khi stress:\nBạn tìm cách thoát khỏi bối cảnh: đi chơi, đổi việc, đổi môi trường.\nMặt mạnh:\nBiết dùng trải nghiệm để làm mới mình.\nMặt tối:\nDễ thành trốn tránh, không xử lý gốc rễ vấn đề.\nGợi ý:\nCho phép mình xả, nhưng quay lại giải quyết phần cốt lõi khi đã bình tĩnh hơn."
+    },
+    "6": {
+      "title": "Balance 6 – Lo cho người khác nhiều hơn cho mình",
+      "oneLiner": "Stress khiến bạn càng gánh thêm trách nhiệm, càng chăm mọi người.",
+      "fullText": "Bạn mang Balance 6.\nPhản ứng khi stress:\nBạn muốn mọi người xung quanh ổn, đôi khi quên mất mình.\nMặt mạnh:\nBạn giữ được sự ấm áp, không làm không khí nặng hơn.\nMặt tối:\nDễ kiệt sức và sau đó cảm thấy không ai hiểu công sức của mình.\nGợi ý:\nKhi rất mệt, hãy ưu tiên nghỉ và nhận giúp đỡ trước khi tiếp tục gánh việc."
+    },
+    "7": {
+      "title": "Balance 7 – Rút vào bên trong",
+      "oneLiner": "Bạn thường cần một mình, im lặng để xử lý căng thẳng.",
+      "fullText": "Bạn mang Balance 7.\nPhản ứng khi stress:\nBạn thu mình lại, suy nghĩ, phân tích, ít nói.\nMặt mạnh:\nTránh được xung đột bộc phát, có thời gian soi lại bản thân.\nMặt tối:\nDễ bị hiểu lầm là lạnh lùng, né tránh.\nGợi ý:\nBáo cho người thân một câu: 'Mình cần yên một chút, không phải giận đâu' để tránh hiểu sai."
+    },
+    "8": {
+      "title": "Balance 8 – Kiểm soát tình hình",
+      "oneLiner": "Bạn phản ứng bằng cách đứng lên nắm quyền tổ chức và quyết định.",
+      "fullText": "Bạn mang Balance 8.\nPhản ứng khi stress:\nBạn muốn điều phối, phân việc, sắp xếp lại.\nMặt mạnh:\nHợp xử lý khủng hoảng, giữ mọi thứ không loạn.\nMặt tối:\nDễ thành áp đặt, bỏ qua cảm xúc người khác.\nGợi ý:\nHỏi thêm: 'Mọi người đang cảm thấy thế nào?' trước khi đưa ra chỉ thị tiếp theo."
+    },
+    "9": {
+      "title": "Balance 9 – Nhìn rộng và buông bớt",
+      "oneLiner": "Căng thẳng khiến bạn tự hỏi: 'Chuyện này thực sự quan trọng đến đâu?'.",
+      "fullText": "Bạn mang Balance 9.\nPhản ứng khi stress:\nBạn phóng tầm nhìn rộng, cố hiểu ý nghĩa lớn của mọi việc.\nMặt mạnh:\nGiúp bớt dính vào tiểu tiết, bớt cực đoan.\nMặt tối:\nDễ bỏ qua cảm xúc cụ thể của chính mình, của người liên quan.\nGợi ý:\nVừa nhìn rộng, vừa cho phép mình thừa nhận: 'Mình đang buồn/giận/thất vọng'."
+    }
+  },
+  "hiddenPassion": {
+    "1": {
+      "title": "Hidden Passion 1 – Đam mê khẳng định và dẫn dắt",
+      "oneLiner": "Sâu bên trong, bạn rất muốn được tự chủ, dẫn đường và tạo dấu ấn riêng.",
+      "fullText": "Bạn mang Hidden Passion 1 – Đam mê ẩn 1.\nTổng quan:\nDù bên ngoài bạn thể hiện thế nào, sâu bên trong bạn khao khát được tự quyết, được coi trọng ý kiến và được đi con đường riêng. Bạn không thật sự thích bị chỉ đạo quá chi tiết.\nKhi sống đúng:\n- Bạn dám nhận trách nhiệm, dám nói \"để tôi làm\".\n- Bạn chủ động bắt đầu dự án, thử hướng đi mới.\n- Bạn dùng sự mạnh mẽ để mở đường, không phải để áp đặt.\nKhi sống lệch:\n- Bạn dễ bực khi bị xem thường hoặc bị kiểm soát.\n- Dễ tranh đấu cái tôi, muốn chứng minh mình đúng bằng mọi giá.\nGợi ý phát triển:\nCho phép bản thân nhận vai trò tiên phong ở những lĩnh vực bạn giỏi, đồng thời luyện nghệ thuật lắng nghe và phối hợp. Khi đó, đam mê dẫn dắt bên trong trở thành sức mạnh rất đẹp."
+    },
+    "2": {
+      "title": "Hidden Passion 2 – Đam mê gắn bó và hòa hợp",
+      "oneLiner": "Sâu bên trong, bạn khao khát mối quan hệ ấm áp, an toàn và tinh tế.",
+      "fullText": "Bạn mang Hidden Passion 2 – Đam mê ẩn 2.\nTổng quan:\nDù ngoài mặt có thể mạnh mẽ hay lý trí, bên trong bạn vẫn mong có những mối quan hệ nhẹ nhàng, thấu hiểu, không cần gồng.\nKhi sống đúng:\n- Bạn trân trọng những kết nối chất lượng, ít nhưng sâu.\n- Bạn tự nhiên trở thành người lắng nghe, đồng hành.\n- Bạn biết dùng sự dịu dàng để chữa lành xung đột.\nKhi sống lệch:\n- Dễ chịu đựng quá lâu trong mối quan hệ không lành mạnh vì sợ mất.\n- Dễ để người khác quyết giùm mình để giữ hòa khí.\nGợi ý phát triển:\nHọc đặt ranh giới, tập nói ra nhu cầu của mình. Khi bạn vừa mềm vừa rõ, đam mê về kết nối bên trong sẽ giúp bạn xây được những mối quan hệ rất đẹp."
+    },
+    "3": {
+      "title": "Hidden Passion 3 – Đam mê biểu đạt và sáng tạo",
+      "oneLiner": "Sâu bên trong, bạn muốn được nói, được viết, được thể hiện bản thân thật nhiều.",
+      "fullText": "Bạn mang Hidden Passion 3 – Đam mê ẩn 3.\nTổng quan:\nDù có thể đang làm công việc khô khan, bên trong bạn vẫn muốn một đời sống nhiều màu, có tiếng cười, có sáng tạo.\nKhi sống đúng:\n- Bạn có nhu cầu chia sẻ, kể chuyện, làm nội dung, làm nghệ thuật.\n- Bạn cảm thấy sống động khi được chơi với chữ, hình, âm thanh.\nKhi sống lệch:\n- Nếu bị kìm nén lâu, bạn dễ nói nhiều, than thở hoặc đùa quá đà.\n- Dễ dùng giải trí, buôn chuyện để trốn việc khó.\nGợi ý phát triển:\nChủ động mở kênh sáng tạo nhỏ cho bản thân: viết, vẽ, quay clip, dạy, dẫn. Không cần phải thành nghề, chỉ cần có chỗ cho đam mê ẩn này thở."
+    },
+    "4": {
+      "title": "Hidden Passion 4 – Đam mê xây nền và làm cho chắc",
+      "oneLiner": "Sâu bên trong, bạn cần cảm giác vững chãi, có cấu trúc và thành quả rõ ràng.",
+      "fullText": "Bạn mang Hidden Passion 4 – Đam mê ẩn 4.\nTổng quan:\nCho dù bên ngoài có thể thích bay nhảy, bên trong bạn vẫn khao khát có nền tảng: nghề vững, tài chính rõ, cuộc sống có trật tự.\nKhi sống đúng:\n- Bạn thấy thỏa mãn khi xây được cái gì đó bền: kỹ năng, hệ thống, tài sản.\n- Bạn kiên trì học, kiên trì làm từng bước.\nKhi sống lệch:\n- Dễ lo xa, căng thẳng nếu mọi thứ quá mơ hồ.\n- Dễ bị kẹt trong công việc mà quên nghỉ ngơi.\nGợi ý phát triển:\nThiết kế cho mình vài trụ cột rõ ràng (thói quen, công việc, tài chính) rồi cho phép bản thân linh hoạt trong những phần còn lại. Đam mê ổn định bên trong là món quà, không phải gánh nặng."
+    },
+    "5": {
+      "title": "Hidden Passion 5 – Đam mê tự do và trải nghiệm",
+      "oneLiner": "Sâu bên trong, bạn rất khó chịu nếu bị gò bó quá lâu trong khuôn cố định.",
+      "fullText": "Bạn mang Hidden Passion 5 – Đam mê ẩn 5.\nTổng quan:\nBạn khao khát được đi, được thử, được đổi gió – không chỉ về địa lý mà cả trong tư duy và phong cách sống.\nKhi sống đúng:\n- Bạn chủ động tạo ra các trải nghiệm mới có ích: học mới, môi trường mới, người mới.\n- Bạn truyền cho người khác cảm hứng khám phá.\nKhi sống lệch:\n- Dễ chán nhanh, bỏ ngang, tìm kích thích mạnh để quên buồn.\n- Dễ dùng tự do như cái cớ để trốn trách nhiệm.\nGợi ý phát triển:\nĐặt vài nguyên tắc nền (sức khỏe, tiền, giá trị) rồi cho phép mình tự do trong khung đó. Khi đó, đam mê tự do bên trong sẽ trở thành động lực phát triển chứ không kéo bạn đi lạc."
+    },
+    "6": {
+      "title": "Hidden Passion 6 – Đam mê yêu và chăm",
+      "oneLiner": "Sâu bên trong, bạn muốn có một vòng tròn thân thuộc để chăm sóc và được chăm.",
+      "fullText": "Bạn mang Hidden Passion 6 – Đam mê ẩn 6.\nTổng quan:\nDù bề ngoài có thể rất lý trí hoặc bận rộn sự nghiệp, bên trong bạn vẫn rất coi trọng mái nhà, những người thân, và cảm giác thuộc về.\nKhi sống đúng:\n- Bạn chăm chút không gian sống, bữa ăn, những chi tiết nhỏ cho người mình thương.\n- Bạn thấy đầy hơn khi được san sẻ, nâng đỡ.\nKhi sống lệch:\n- Dễ ôm hết việc, làm thay phần người khác.\n- Dễ dùng 'quan tâm' để kiểm soát.\nGợi ý phát triển:\nHọc chăm sóc bản thân như chăm người khác. Khi khung cuộc sống của bạn an toàn với chính bạn, đam mê chăm sóc bên trong sẽ tỏa ra rất đẹp."
+    },
+    "7": {
+      "title": "Hidden Passion 7 – Đam mê chiều sâu và sự thật",
+      "oneLiner": "Sâu bên trong, bạn luôn muốn hiểu 'bản chất thật' của mọi thứ.",
+      "fullText": "Bạn mang Hidden Passion 7 – Đam mê ẩn 7.\nTổng quan:\nBên trong bạn là người thích đào sâu, nghiên cứu, chiêm nghiệm – dù đôi khi bên ngoài bạn có thể đang sống khá bận rộn, nhiều hoạt động.\nKhi sống đúng:\n- Bạn tìm thời gian cho việc học sâu: sách, khóa học, thực hành nội tâm.\n- Bạn đặt câu hỏi chất lượng, không dừng ở câu trả lời hời hợt.\nKhi sống lệch:\n- Dễ overthinking, nghi ngờ quá nhiều.\n- Dễ thấy mình 'không thuộc về' nếu môi trường quá hời hợt.\nGợi ý phát triển:\nCho phép mình có các khoảng thời gian tĩnh, học, viết, thiền, suy ngẫm. Khi đó, đam mê chiều sâu bên trong sẽ trở thành nền tảng trí tuệ rất mạnh."
+    },
+    "8": {
+      "title": "Hidden Passion 8 – Đam mê thành tựu và nguồn lực",
+      "oneLiner": "Sâu bên trong, bạn muốn thấy năng lực của mình biến thành kết quả rõ ràng.",
+      "fullText": "Bạn mang Hidden Passion 8 – Đam mê ẩn 8.\nTổng quan:\nBạn không chỉ muốn 'sống cho vui', bạn muốn xây được cái gì đó rõ ràng: sự nghiệp, tài sản, vị thế, dự án.\nKhi sống đúng:\n- Bạn có động lực rất lớn khi thấy cơ hội phát triển thật sự.\n- Bạn nghiêm túc với công việc, với chất lượng.\nKhi sống lệch:\n- Dễ bị cuốn vào so sánh, hơn thua, thành tích.\n- Dễ quên cảm xúc của bản thân và người thân.\nGợi ý phát triển:\nĐịnh nghĩa lại thành công theo cách của riêng bạn: vừa có thành tựu, vừa có sức khỏe, quan hệ, bình an. Khi đó, đam mê thành tựu bên trong sẽ thúc bạn đi xa mà không kiệt sức."
+    },
+    "9": {
+      "title": "Hidden Passion 9 – Đam mê ý nghĩa và cho đi",
+      "oneLiner": "Sâu bên trong, bạn cần cảm giác mình đang sống có ích, chứ không chỉ để tồn tại.",
+      "fullText": "Bạn mang Hidden Passion 9 – Đam mê ẩn 9.\nTổng quan:\nBạn có nhu cầu rất lớn về ý nghĩa: làm cái gì đó góp phần cho người khác, cho cộng đồng, cho đời.\nKhi sống đúng:\n- Bạn chọn các hoạt động, dự án, nghề nghiệp mang màu nhân văn.\n- Bạn dễ chạm đến trái tim người khác bằng câu chuyện và trải nghiệm của mình.\nKhi sống lệch:\n- Dễ ôm chuyện thiên hạ, tự trách mình vì không giúp được hết.\n- Dễ buồn sâu, bi kịch hóa nếu không thấy ý nghĩa.\nGợi ý phát triển:\nNhìn nhận cả những đóng góp nhỏ của mình cũng là cho đi. Nuôi dưỡng bản thân tốt để còn có thể cho đi lâu dài – đó cũng là một phần của đam mê nhân văn bên trong bạn."
+    }
+  },
+  "pinnacles": {
+    "1": {
+      "title": "Đỉnh cao 1 – Giai đoạn khởi đầu và tự khẳng định",
+      "oneLiner": "Đây là giai đoạn bạn được kêu gọi bước ra, tự chủ và tiên phong.",
+      "fullText": "Pinnacle 1 – Đỉnh cao 1.\nÝ nghĩa giai đoạn:\nKhi đi vào Đỉnh 1, cuộc đời thường tạo cơ hội để bạn tách khỏi cái cũ, làm điều mới, tự đứng trên chân mình.\nXu hướng chính:\n- Khởi nghiệp, đổi việc, chuyển hướng mạnh.\n- Cảm giác muốn tự quyết, không đi theo lối mòn.\n- Nhiều lần phải chọn: nghe mình hay nghe người khác.\nGợi ý sống tốt giai đoạn này:\n- Dám bắt đầu, dám nhận trách nhiệm cho lựa chọn.\n- Nuôi dưỡng sự tự tin dựa trên năng lực thực, không chỉ cảm xúc.\n- Học phân biệt ích kỷ với tự chủ lành mạnh."
+    },
+    "2": {
+      "title": "Đỉnh cao 2 – Giai đoạn quan hệ và hợp tác",
+      "oneLiner": "Đỉnh này xoay quanh mối quan hệ, sự tinh tế và khả năng làm việc cùng người khác.",
+      "fullText": "Pinnacle 2 – Đỉnh cao 2.\nÝ nghĩa giai đoạn:\nĐây là thời kỳ cuộc đời nhấn mạnh bài học về hợp tác, lắng nghe và kết nối.\nXu hướng chính:\n- Các mối quan hệ thân thiết trở nên rất quan trọng.\n- Nhiều tình huống yêu cầu kiên nhẫn, ngoại giao, nhẹ nhàng.\nGợi ý sống tốt giai đoạn này:\n- Học nói thật nhưng nói mềm.\n- Xây những liên kết hai chiều, không lệ thuộc.\n- Đặt chất lượng mối quan hệ lên trước cái tôi thắng – thua."
+    },
+    "3": {
+      "title": "Đỉnh cao 3 – Giai đoạn sáng tạo và biểu đạt",
+      "oneLiner": "Đỉnh này mở ra cơ hội nói, viết, thể hiện và mở rộng mạng lưới xã hội.",
+      "fullText": "Pinnacle 3 – Đỉnh cao 3.\nÝ nghĩa giai đoạn:\nĐây là lúc vũ trụ khuyến khích bạn tỏa sáng, dùng tiếng nói và sự sáng tạo.\nXu hướng chính:\n- Nhiều dịp xuất hiện trước đám đông, làm nội dung, dạy, thuyết trình.\n- Mở rộng vòng tròn bạn bè, cộng đồng.\nGợi ý sống tốt giai đoạn này:\n- Chăm chút kỹ năng giao tiếp và hình ảnh cá nhân.\n- Dùng khả năng biểu đạt để truyền cảm hứng, không chỉ để than phiền.\n- Kỷ luật với các dự án sáng tạo để chúng đi đến kết quả."
+    },
+    "4": {
+      "title": "Đỉnh cao 4 – Giai đoạn xây nền và lao động bền bỉ",
+      "oneLiner": "Đỉnh này là thời kỳ 'cày', đặt móng cho tương lai lâu dài.",
+      "fullText": "Pinnacle 4 – Đỉnh cao 4.\nÝ nghĩa giai đoạn:\nCuộc đời đưa trọng tâm về cấu trúc, công việc, sức khỏe, tài chính và kỷ luật.\nXu hướng chính:\n- Nhiều việc phải làm, trách nhiệm tăng.\n- Cần sắp xếp lại hệ thống, quy trình, kế hoạch.\nGợi ý sống tốt giai đoạn này:\n- Nhìn lao động bền bỉ như khoản đầu tư, không phải trừng phạt.\n- Đừng ôm quá nhiều, hãy chia nhỏ việc và làm đều.\n- Chăm sức khỏe thể chất, vì đây là \"máy\" gánh mọi kế hoạch."
+    },
+    "5": {
+      "title": "Đỉnh cao 5 – Giai đoạn biến động và mở rộng trải nghiệm",
+      "oneLiner": "Đỉnh này thường mang nhiều thay đổi, di chuyển và tự do.",
+      "fullText": "Pinnacle 5 – Đỉnh cao 5.\nÝ nghĩa giai đoạn:\nĐây là thời kỳ cuộc đời dùng biến động để mở rộng bạn ra khỏi vùng an toàn.\nXu hướng chính:\n- Thay đổi công việc, chỗ ở, phong cách sống.\n- Cơ hội đi xa, tiếp xúc nhiều người, văn hóa, môi trường mới.\nGợi ý sống tốt giai đoạn này:\n- Chủ động tạo thay đổi tích cực thay vì chờ biến động đập tới.\n- Xây vài nguyên tắc cốt lõi (sức khỏe, tài chính, giá trị) để không bị lạc.\n- Học rút kinh nghiệm nhanh từ trải nghiệm, không chỉ \"cho vui\"."
+    },
+    "6": {
+      "title": "Đỉnh cao 6 – Giai đoạn gia đình, trách nhiệm và chữa lành",
+      "oneLiner": "Đỉnh này xoay quanh nhà cửa, người thân, tình cảm và trách nhiệm.",
+      "fullText": "Pinnacle 6 – Đỉnh cao 6.\nÝ nghĩa giai đoạn:\nNăng lượng giai đoạn nhấn mạnh việc chăm sóc, xây tổ ấm và chữa lành mối quan hệ.\nXu hướng chính:\n- Các việc liên quan đến kết hôn, sinh con, người thân, nhà cửa.\n- Có thể phải gánh thêm trách nhiệm cho gia đình.\nGợi ý sống tốt giai đoạn này:\n- Chọn việc mình thật sự có thể gánh, không ôm hết.\n- Xây ranh giới lành mạnh trong gia đình.\n- Học vừa yêu vừa buông, không kiểm soát dưới danh nghĩa \"lo cho\"."
+    },
+    "7": {
+      "title": "Đỉnh cao 7 – Giai đoạn chiêm nghiệm và thức tỉnh",
+      "oneLiner": "Đỉnh này đưa bạn vào hành trình hiểu mình, hiểu đời sâu hơn.",
+      "fullText": "Pinnacle 7 – Đỉnh cao 7.\nÝ nghĩa giai đoạn:\nĐây là thời kỳ nội tâm, tri thức, tâm linh hoặc nghiên cứu trở nên nổi bật.\nXu hướng chính:\n- Ít hứng thú với ồn ào bên ngoài, cần thời gian một mình.\n- Thích học sâu, tìm ý nghĩa các trải nghiệm đã qua.\nGợi ý sống tốt giai đoạn này:\n- Dành thời gian cho học, thiền, viết, chữa lành bên trong.\n- Tránh cô lập hoàn toàn, giữ một vài kết nối chân thành.\n- Không vội đánh giá giai đoạn này là \"chậm\" – nó đang tái cấu trúc bạn từ gốc."
+    },
+    "8": {
+      "title": "Đỉnh cao 8 – Giai đoạn thành tựu và quyền lực cá nhân",
+      "oneLiner": "Đỉnh này liên quan mạnh đến sự nghiệp, tài chính và vị thế.",
+      "fullText": "Pinnacle 8 – Đỉnh cao 8.\nÝ nghĩa giai đoạn:\nĐây là thời kỳ có thể thu về thành tựu cụ thể, đồng thời học bài học về trách nhiệm với quyền lực.\nXu hướng chính:\n- Cơ hội thăng tiến, mở rộng kinh doanh, tăng thu nhập.\n- Nhiều quyết định tài chính, hợp đồng, đầu tư.\nGợi ý sống tốt giai đoạn này:\n- Làm việc chuyên nghiệp, minh bạch, có nguyên tắc.\n- Không đánh đổi sức khỏe và đạo đức chỉ để lấy thành tích.\n- Dùng vị trí và nguồn lực của mình để tạo giá trị cho người khác."
+    },
+    "9": {
+      "title": "Đỉnh cao 9 – Giai đoạn kết thúc và đóng góp",
+      "oneLiner": "Đỉnh này thiên về hoàn thiện, buông bỏ và chia sẻ cho cộng đồng.",
+      "fullText": "Pinnacle 9 – Đỉnh cao 9.\nÝ nghĩa giai đoạn:\nGiai đoạn này giống như mùa thu hoạch và dọn vườn: hoàn thành, kết thúc, chia sẻ.\nXu hướng chính:\n- Khép lại một số chương lớn: công việc, mối quan hệ, cách sống cũ.\n- Cảm hứng tham gia hoạt động nhân văn, xã hội, chữa lành.\nGợi ý sống tốt giai đoạn này:\n- Chấp nhận cho đi, đóng lại cửa đã tới lúc khép.\n- Dùng kinh nghiệm đã có để hỗ trợ người khác.\n- Không bám vào cảm giác mất mát; hãy nhìn vào không gian mới được tạo ra."
+    }
+  },
+  "challenges": {
+    "0": {
+      "title": "Thử thách 0 – Giai đoạn bình ổn và tự chọn",
+      "oneLiner": "Bạn không có thử thách lớn, đây là lúc bạn được tự do chọn hướng đi.",
+      "fullText": "Challenge 0 – Thử thách 0.\nChủ đề chính:\nĐây là một giai đoạn đặc biệt, không có áp lực thử thách cụ thể nào đè nặng lên bạn.\nÝ nghĩa:\nVũ trụ đang cho bạn một 'khoảng nghỉ' hoặc một quyền tự do lựa chọn rất cao. Bạn có thể chọn học bất kỳ bài học nào bạn muốn, hoặc đơn giản là tận hưởng sự bình ổn.\nGợi ý chuyển hóa:\nĐừng vì không có áp lực mà trở nên trì trệ. Hãy dùng sự tự do này để trau dồi những kỹ năng bạn thực sự yêu thích hoặc chuẩn bị cho những giai đoạn bùng nổ tiếp theo."
+    },
+    "1": {
+      "title": "Thử thách 1 – Bài học về cái tôi và tự chủ",
+      "oneLiner": "Bạn học cách đứng vững mà không cực đoan, mạnh mà không áp đặt.",
+      "fullText": "Challenge 1 – Thử thách 1.\nChủ đề chính:\n- Tự tin, tự lập, dám nói \"tôi\".\n- Nhưng không rơi vào cố chấp, độc đoán.\nBiểu hiện lệch:\n- Hoặc quá phụ thuộc, không dám quyết.\n- Hoặc quá cứng, luôn muốn theo ý mình.\nGợi ý chuyển hóa:\n- Luyện đưa ra quyết định cho chính đời mình, kể cả quyết định nhỏ.\n- Lắng nghe feedback như dữ liệu, không phải phán xét giá trị bản thân."
+    },
+    "2": {
+      "title": "Thử thách 2 – Bài học về hợp tác và cảm xúc",
+      "oneLiner": "Bạn học đứng vững trong các mối quan hệ mà không hòa tan bản thân.",
+      "fullText": "Challenge 2 – Thử thách 2.\nChủ đề chính:\n- Hợp tác, gắn bó, tinh tế trong đối nhân xử thế.\nBiểu hiện lệch:\n- Dễ tổn thương, suy diễn, khó nói thẳng.\n- Né xung đột, chịu đựng trong im lặng.\nGợi ý chuyển hóa:\n- Học nói \"mình cảm thấy...\" thay vì im hoặc bùng nổ.\n- Xây vài ranh giới rõ ràng trong mối quan hệ quan trọng."
+    },
+    "3": {
+      "title": "Thử thách 3 – Bài học biểu đạt và niềm vui lành mạnh",
+      "oneLiner": "Bạn học dám thể hiện và cho phép mình vui, mà không trốn tránh trách nhiệm.",
+      "fullText": "Challenge 3 – Thử thách 3.\nChủ đề chính:\n- Biểu đạt, sáng tạo và tận hưởng cuộc sống.\nBiểu hiện lệch:\n- Khó nói ra suy nghĩ, cảm xúc.\n- Hoặc nói nhiều, tán nhảm, đùa để né vấn đề.\nGợi ý chuyển hóa:\n- Tập nói, viết, thể hiện cảm xúc theo cách có trách nhiệm.\n- Cho phép mình vui nhưng vẫn giữ lời với những việc quan trọng."
+    },
+    "4": {
+      "title": "Thử thách 4 – Bài học kỷ luật và xây nền",
+      "oneLiner": "Bạn học rời khỏi sự bừa bộn để xây cấu trúc đủ vững cho giấc mơ.",
+      "fullText": "Challenge 4 – Thử thách 4.\nChủ đề chính:\n- Tổ chức, kỷ luật, làm việc đều và bền.\nBiểu hiện lệch:\n- Thiếu kiên trì, dễ bỏ dở.\n- Hoặc ngược lại: quá cứng, không dám đổi mới.\nGợi ý chuyển hóa:\n- Bắt đầu từ các thói quen nhỏ hàng ngày.\n- Xem kỷ luật như hàng rào bảo vệ ước mơ, không phải nhà tù."
+    },
+    "5": {
+      "title": "Thử thách 5 – Bài học tự do gắn với trách nhiệm",
+      "oneLiner": "Bạn học đón nhận thay đổi mà không tự làm mình vỡ nát.",
+      "fullText": "Challenge 5 – Thử thách 5.\nChủ đề chính:\n- Tự do, thay đổi, trải nghiệm.\nBiểu hiện lệch:\n- Hoặc bám vào an toàn, cực sợ thay đổi.\n- Hoặc sống quá bốc đồng, nghiện cảm xúc mạnh.\nGợi ý chuyển hóa:\n- Cho phép mình thử mới trong khung an toàn do chính mình đặt.\n- Nhìn lại sau mỗi biến động: mình học được gì, muốn giữ lại điều gì."
+    },
+    "6": {
+      "title": "Thử thách 6 – Bài học tình cảm và trách nhiệm với người thân",
+      "oneLiner": "Bạn học cân bằng giữa yêu thương và ranh giới, giữa cho đi và giữ mình.",
+      "fullText": "Challenge 6 – Thử thách 6.\nChủ đề chính:\n- Gia đình, người thân, trách nhiệm tình cảm.\nBiểu hiện lệch:\n- Né trách nhiệm, sợ ràng buộc.\n- Hoặc ôm hết việc, kiểm soát người mình thương.\nGợi ý chuyển hóa:\n- Định nghĩa lại \"trách nhiệm\" cho rõ phạm vi.\n- Học nói 'không' và chấp nhận rằng bạn không thể cứu tất cả mọi người."
+    },
+    "7": {
+      "title": "Thử thách 7 – Bài học niềm tin và chiều sâu nội tâm",
+      "oneLiner": "Bạn học tin vào trải nghiệm của mình, vừa phân tích vừa sống thật.",
+      "fullText": "Challenge 7 – Thử thách 7.\nChủ đề chính:\n- Nội tâm, niềm tin, sự thật bên trong.\nBiểu hiện lệch:\n- Sống quá bề mặt, sợ nhìn sâu.\n- Hoặc rơi vào overthinking, cô lập, hoài nghi tất cả.\nGợi ý chuyển hóa:\n- Dành thời gian cho việc soi lại mình một cách lành mạnh (viết, thiền, trị liệu...).\n- Chấp nhận rằng không câu trả lời nào hoàn hảo; hãy chọn điều hợp với mình nhất hiện tại."
+    },
+    "8": {
+      "title": "Thử thách 8 – Bài học tiền bạc và quyền lực cá nhân",
+      "oneLiner": "Bạn học đứng vững trước bài toán tài chính, địa vị và trách nhiệm.",
+      "fullText": "Challenge 8 – Thử thách 8.\nChủ đề chính:\n- Tài chính, sự nghiệp, vị thế, quyền lực.\nBiểu hiện lệch:\n- Hoặc xem nhẹ tiền, tránh va chạm với tiền.\n- Hoặc quá ám ảnh thành công vật chất.\nGợi ý chuyển hóa:\n- Học cơ bản về tài chính, hợp đồng, luật chơi.\n- Xây giá trị nội tâm để không bị tiền hoặc quyền lực định nghĩa mình."
+    },
+    "9": {
+      "title": "Thử thách 9 – Bài học lòng trắc ẩn và buông bỏ",
+      "oneLiner": "Bạn học yêu thương sâu nhưng không bám vào những gì đã đến lúc rời đi.",
+      "fullText": "Challenge 9 – Thử thách 9.\nChủ đề chính:\n- Lòng trắc ẩn, cho đi, kết thúc và khép chu kỳ.\nBiểu hiện lệch:\n- Khó buông, ở lại quá lâu trong thứ đã hết duyên.\n- Dễ bi kịch hóa, tự thương hại.\nGợi ý chuyển hóa:\n- Thực tập buông bỏ từng chút: đồ đạc, thói quen, niềm tin cũ.\n- Đặt câu hỏi: \"Điều này còn phục vụ sự trưởng thành của mình không?\" rồi can đảm lựa chọn."
+    }
+  },
+  "personalMonth": {
+    "1": {
+      "title": "Tháng cá nhân 1 – Bắt đầu và chủ động",
+      "oneLiner": "Tháng để khởi động việc mới, nói ra ý tưởng và chủ động một bước.",
+      "fullText": "Tháng cá nhân 1: Khởi đầu và chủ động.\nXu hướng tháng:\n- Ý tưởng mới, cơ hội mới hoặc lời mời mới xuất hiện.\n- Bạn có cảm hứng làm khác đi so với thói quen.\nCần chú ý:\n- Đừng khởi động quá nhiều thứ cùng lúc.\n- Tránh chờ người khác cho phép rồi mới làm.\nGợi ý nhanh:\n- Chọn 1–2 việc quan trọng để bắt đầu trong tháng.\n- Viết xuống mục tiêu rõ ràng và bước đầu tiên cụ thể."
+    },
+    "2": {
+      "title": "Tháng cá nhân 2 – Quan hệ và lắng nghe",
+      "oneLiner": "Tháng để chậm lại, xây quan hệ, tinh chỉnh thay vì phi nước đại.",
+      "fullText": "Tháng cá nhân 2: Quan hệ và lắng nghe.\nXu hướng tháng:\n- Nhiều tình huống liên quan đến cộng tác, đối tác, người thân.\n- Độ nhạy cảm tăng, cả về tốt lẫn khó.\nCần chú ý:\n- Tránh quyết định nóng vội chỉ vì cảm xúc nhất thời.\n- Đừng im lặng chịu đựng, cũng đừng nổ tung.\nGợi ý nhanh:\n- Tập nói chuyện 1-1 với những người quan trọng.\n- Dùng tháng này để điều chỉnh, phối hợp, chứ không phải bẻ lái lớn."
+    },
+    "3": {
+      "title": "Tháng cá nhân 3 – Giao tiếp và sáng tạo",
+      "oneLiner": "Tháng thuận cho nói, viết, thuyết trình, làm nội dung, networking.",
+      "fullText": "Tháng cá nhân 3: Giao tiếp và sáng tạo.\nXu hướng tháng:\n- Nhiều lời mời gặp gỡ, sự kiện, chia sẻ.\n- Ý tưởng sáng tạo trồi lên dễ hơn.\nCần chú ý:\n- Tránh lan man, ôm quá nhiều hoạt động xã giao.\n- Cẩn thận với lời nói khi cảm xúc lên cao.\nGợi ý nhanh:\n- Chọn vài kênh thể hiện: viết, nói, quay clip, dạy.\n- Dùng năng lượng tháng để đẩy các dự án cần giao tiếp."
+    },
+    "4": {
+      "title": "Tháng cá nhân 4 – Kỷ luật và sắp xếp",
+      "oneLiner": "Tháng để dọn nền, chỉnh quy trình, tập trung vào việc cần làm.",
+      "fullText": "Tháng cá nhân 4: Kỷ luật và sắp xếp.\nXu hướng tháng:\n- Công việc và trách nhiệm nổi bật hơn vui chơi.\n- Các vấn đề về thời gian, sức khỏe, tài chính lộ rõ.\nCần chú ý:\n- Không tự gắn nhãn \"xui\" khi phải làm nhiều việc nền tảng.\n- Tránh làm việc kiểu nước đến chân mới nhảy.\nGợi ý nhanh:\n- Dọn bàn, dọn lịch, dọn to-do – ưu tiên những việc thật sự quan trọng.\n- Thiết lập 1–2 thói quen nhỏ bạn giữ đều trong cả tháng."
+    },
+    "5": {
+      "title": "Tháng cá nhân 5 – Thay đổi và trải nghiệm",
+      "oneLiner": "Tháng dễ có biến động, phù hợp cho việc thử mới có kiểm soát.",
+      "fullText": "Tháng cá nhân 5: Thay đổi và trải nghiệm.\nXu hướng tháng:\n- Có thể có thay đổi lịch trình, kế hoạch, môi trường.\n- Cơ hội đi lại, tham gia hoạt động mới.\nCần chú ý:\n- Tránh quyết định bốc đồng vì chán hiện tại.\n- Cẩn thận với chi tiêu theo cảm xúc.\nGợi ý nhanh:\n- Chủ động chọn 1–2 trải nghiệm mới phục vụ phát triển bản thân.\n- Giữ vài khung giờ, vài nguyên tắc cố định để không bị cuốn trôi."
+    },
+    "6": {
+      "title": "Tháng cá nhân 6 – Gia đình và trách nhiệm",
+      "oneLiner": "Tháng tập trung vào nhà cửa, người thân và các mối quan hệ gần.",
+      "fullText": "Tháng cá nhân 6: Gia đình và trách nhiệm.\nXu hướng tháng:\n- Chủ đề nhà cửa, người thân, tình cảm trở nên rõ hơn.\n- Có thể phát sinh việc phải lo cho ai đó.\nCần chú ý:\n- Đừng ôm hết, học chia sẻ việc.\n- Tránh để cảm giác tội lỗi điều khiển hành động.\nGợi ý nhanh:\n- Sắp xếp lại không gian sống cho gọn, ấm.\n- Dành thời gian chất lượng cho những mối quan hệ cốt lõi."
+    },
+    "7": {
+      "title": "Tháng cá nhân 7 – Nội tâm và học hỏi",
+      "oneLiner": "Tháng phù hợp để bớt ồn, thêm thời gian cho bản thân và việc học.",
+      "fullText": "Tháng cá nhân 7: Nội tâm và học hỏi.\nXu hướng tháng:\n- Bạn bớt hứng thú với tụ tập ồn ào.\n- Các câu hỏi về ý nghĩa, hướng đi có thể trỗi lên.\nCần chú ý:\n- Tránh cô lập hoàn toàn, cắt mọi kết nối.\n- Đừng dùng trí óc để né cảm xúc.\nGợi ý nhanh:\n- Đọc, học, viết nhật ký, thiền – chọn 1–2 hoạt động nuôi dưỡng bên trong.\n- Nếu có cảm xúc lên, cho phép mình cảm và chia sẻ chọn lọc với người tin cậy."
+    },
+    "8": {
+      "title": "Tháng cá nhân 8 – Công việc và tài chính",
+      "oneLiner": "Tháng tập trung mạnh vào kết quả, tiền bạc, hợp đồng, hiệu suất.",
+      "fullText": "Tháng cá nhân 8: Công việc và tài chính.\nXu hướng tháng:\n- Nhiều việc phải giải quyết trong công việc.\n- Các vấn đề hoặc cơ hội về tiền, lương, hợp đồng được đưa ra.\nCần chú ý:\n- Tránh làm việc quá sức, quên nghỉ.\n- Đọc kỹ điều khoản trước khi ký kết.\nGợi ý nhanh:\n- Rà lại mục tiêu tài chính ngắn hạn.\n- Hành xử chuyên nghiệp, rõ ràng và công bằng trong mọi giao dịch."
+    },
+    "9": {
+      "title": "Tháng cá nhân 9 – Kết thúc và dọn dẹp",
+      "oneLiner": "Tháng để hoàn thành, buông bớt và dọn chỗ cho điều mới.",
+      "fullText": "Tháng cá nhân 9: Kết thúc và dọn dẹp.\nXu hướng tháng:\n- Một số việc, mối quan hệ, dự án đến hồi nên khép.\n- Cảm xúc hoài niệm, nhớ lại chuyện cũ.\nCần chú ý:\n- Tránh bám vào cái đã rõ ràng không còn phù hợp.\n- Đừng tự làm mình bi kịch hóa.\nGợi ý nhanh:\n- Hoàn thiện những việc còn dang dở quan trọng.\n- Dọn đồ, dọn file, dọn những liên kết không còn lành mạnh để chuẩn bị cho chu kỳ mới."
+    }
+  },
+  "personalDay": {
+    "1": {
+      "title": "Ngày cá nhân 1 – Ngày chủ động",
+      "oneLiner": "Ngày tốt để bắt đầu việc nhỏ, nói ra ý tưởng hoặc đi bước đầu tiên.",
+      "fullText": "Năng lượng ngày 1:\n- Hợp: khởi động, đề xuất, xin việc, mở lời, đăng ký, quyết định chuyện nhỏ.\n- Không hợp lắm: ngồi chờ, do dự quá lâu.\nGợi ý:\nHỏi mình: \"Hôm nay mình có thể bắt đầu một việc nhỏ nào đó?\" rồi làm luôn."
+    },
+    "2": {
+      "title": "Ngày cá nhân 2 – Ngày kết nối",
+      "oneLiner": "Phù hợp cho làm việc nhóm, nói chuyện nhẹ nhàng, chăm mối quan hệ.",
+      "fullText": "Năng lượng ngày 2:\n- Hợp: gặp gỡ 1-1, lắng nghe, đàm phán mềm, chăm sóc người thân.\n- Không hợp lắm: ép mình phải ra quyết định lớn ngay lập tức.\nGợi ý:\nDành thời gian cho ít nhất một cuộc trò chuyện chất lượng trong ngày."
+    },
+    "3": {
+      "title": "Ngày cá nhân 3 – Ngày giao tiếp và vui vẻ",
+      "oneLiner": "Tốt cho nói, viết, chia sẻ, thuyết trình, làm social, brainstorming.",
+      "fullText": "Năng lượng ngày 3:\n- Hợp: làm nội dung, gặp gỡ bạn bè, lên ý tưởng, trình bày kế hoạch.\n- Không hợp lắm: cố gắng làm việc cần tập trung sâu nhiều giờ.\nGợi ý:\nCho phép mình cởi mở hơn một chút, chia sẻ ý tưởng hoặc cảm xúc với người phù hợp."
+    },
+    "4": {
+      "title": "Ngày cá nhân 4 – Ngày kỷ luật và hoàn thành",
+      "oneLiner": "Phù hợp để làm việc nền, checklist, dọn dẹp và xử lý chi tiết.",
+      "fullText": "Năng lượng ngày 4:\n- Hợp: hoàn thành việc tồn, dọn nhà, dọn inbox, làm giấy tờ, kế hoạch.\n- Không hợp lắm: quyết định liều lĩnh, bẻ lái quá lớn.\nGợi ý:\nChọn 3 việc quan trọng phải xong trong ngày và kiên trì làm đến cùng."
+    },
+    "5": {
+      "title": "Ngày cá nhân 5 – Ngày linh hoạt và trải nghiệm",
+      "oneLiner": "Tốt cho đi lại, thay đổi lịch một chút, thử điều gì mới.",
+      "fullText": "Năng lượng ngày 5:\n- Hợp: đi chơi, networking, học thử, đổi góc làm việc, đổi nhịp.\n- Không hợp lắm: cố giữ mọi thứ y chang kế hoạch cũ.\nGợi ý:\nThử làm khác đi một chi tiết nhỏ trong thói quen – theo hướng tích cực."
+    },
+    "6": {
+      "title": "Ngày cá nhân 6 – Ngày gia đình và chăm sóc",
+      "oneLiner": "Phù hợp để dành thời gian cho người thân, nhà cửa, hoặc tự chăm mình.",
+      "fullText": "Năng lượng ngày 6:\n- Hợp: nấu ăn, dọn nhà, gọi điện cho người thân, hẹn hò, chăm sóc cơ thể.\n- Không hợp lắm: lao mình vào cạnh tranh căng thẳng.\nGợi ý:\nLàm một việc nhỏ thể hiện sự quan tâm với bản thân hoặc người mình thương."
+    },
+    "7": {
+      "title": "Ngày cá nhân 7 – Ngày nội tâm và suy ngẫm",
+      "oneLiner": "Tốt cho học, đọc, viết, thiền, tổng kết và suy nghĩ về các quyết định.",
+      "fullText": "Năng lượng ngày 7:\n- Hợp: làm việc cần tập trung, học sâu, suy ngẫm lại các sự kiện gần đây.\n- Không hợp lắm: ép mình phải ồn ào, giao lưu liên tục.\nGợi ý:\nDành ít nhất 15–30 phút ở một mình, không màn hình, chỉ để thở và quan sát."
+    },
+    "8": {
+      "title": "Ngày cá nhân 8 – Ngày công việc và kết quả",
+      "oneLiner": "Phù hợp cho deal, đàm phán, chốt việc, xử lý chuyện tiền bạc.",
+      "fullText": "Năng lượng ngày 8:\n- Hợp: đòi nợ, chốt hợp đồng, xin tăng lương, làm việc hiệu suất.\n- Không hợp lắm: đưa quyết định tài chính lớn trong trạng thái nóng giận.\nGợi ý:\nƯu tiên 1–2 việc tạo ra kết quả rõ ràng (hoàn thành, ký, thu tiền, báo cáo...)."
+    },
+    "9": {
+      "title": "Ngày cá nhân 9 – Ngày buông bớt và kết thúc nhẹ nhàng",
+      "oneLiner": "Tốt cho việc đóng lại, trả nợ, tha thứ, dọn dẹp và buông những thứ đã cũ.",
+      "fullText": "Năng lượng ngày 9:\n- Hợp: hoàn thành việc dang dở, dọn đồ, xóa file, chốt chuyện cũ, nói lời tạm biệt.\n- Không hợp lắm: cố gắng bắt đầu điều hoàn toàn mới.\nGợi ý:\nChọn một thứ đã lâu muốn kết thúc (một task, một đồ vật, một thói quen) và làm cho xong."
+    }
+  }
+}

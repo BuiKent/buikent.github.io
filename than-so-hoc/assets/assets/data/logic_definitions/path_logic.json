@@ -1,0 +1,93 @@
+{
+  "groups": {
+    "group157": {
+      "label": "Nhóm 1–5–7: tư duy, tự do và chiều sâu",
+      "lifePaths": ["1", "5", "7"],
+      "description": "Nhóm này mang màu tư duy, tự do và chiều sâu. Người 1–5–7 thường có nhu cầu tự quyết, khám phá và tìm hiểu sự thật.",
+      "whenBalanced": "Khi cân bằng, bạn biết cách dùng tư duy để mở đường, dùng tự do để trải nghiệm, và dùng chiều sâu để hiểu rõ bản chất.",
+      "whenStressed": "Khi mất cân bằng, bạn dễ rơi vào cố chấp (1), bốc đồng (5), hoặc quá tách biệt (7).",
+      "love": "Trong tình yêu, nhóm 1–5–7 cần không gian riêng và sự tôn trọng. Bạn không thích bị kiểm soát và cần người hiểu được nhu cầu tự do của mình.",
+      "career": "Về sự nghiệp, bạn hợp với các lĩnh vực cần tư duy độc lập, sáng tạo, hoặc nghiên cứu. Bạn phát triển tốt khi được tự quyết và có không gian để khám phá."
+    },
+    "group248": {
+      "label": "Nhóm 2–4–8: hợp tác, nền tảng và quản lý",
+      "lifePaths": ["2", "4", "8"],
+      "description": "Nhóm này mang màu hợp tác, nền tảng và quản lý. Người 2–4–8 thường có nhu cầu ổn định, xây dựng và điều phối.",
+      "whenBalanced": "Khi cân bằng, bạn biết cách hợp tác hiệu quả, xây nền tảng vững chắc, và quản lý nguồn lực một cách có đạo đức.",
+      "whenStressed": "Khi mất cân bằng, bạn dễ rơi vào lệ thuộc (2), cứng nhắc (4), hoặc kiểm soát quá mức (8).",
+      "love": "Trong tình yêu, nhóm 2–4–8 cần sự ổn định và cam kết. Bạn muốn xây dựng một mối quan hệ bền vững và có thể dựa vào nhau.",
+      "career": "Về sự nghiệp, bạn hợp với các lĩnh vực cần hợp tác, xây dựng hệ thống, hoặc quản lý. Bạn phát triển tốt khi có cấu trúc rõ ràng và môi trường ổn định."
+    },
+    "group369": {
+      "label": "Nhóm 3–6–9: cảm xúc, sáng tạo và nhân văn",
+      "lifePaths": ["3", "6", "9"],
+      "description": "Nhóm này mang màu cảm xúc, sáng tạo và nhân văn. Người 3–6–9 thường nhạy với không khí, tâm trạng, câu chuyện của người khác và có nhu cầu thể hiện, chia sẻ.",
+      "whenBalanced": "Khi cân bằng, bạn biết cách dùng sáng tạo để thể hiện, dùng trách nhiệm để chăm sóc, và dùng lòng trắc ẩn để phục vụ.",
+      "whenStressed": "Khi mất cân bằng, bạn dễ rơi vào phân tán (3), ôm việc quá nhiều (6), hoặc bi kịch hóa (9).",
+      "love": "Trong tình yêu, nhóm 3–6–9 cần cảm xúc, sự thấu hiểu và sự hiện diện tinh thần. Mối quan hệ khô khan, chỉ nói chuyện công việc sẽ làm bạn nhanh cạn.",
+      "career": "Về sự nghiệp, bạn hợp với nghệ thuật, giáo dục, chăm sóc, chữa lành, hoặc các lĩnh vực mang lại giá trị cho cộng đồng. Bạn phát triển tốt khi được làm việc có ý nghĩa."
+    },
+    "master11": {
+      "label": "Master 11: trực giác và thức tỉnh",
+      "lifePaths": ["11"],
+      "description": "Master 11 là năng lượng trực giác, thức tỉnh tinh thần và cảm nhận sâu sắc. Đây là kênh kết nối với trực giác, nguồn cảm hứng và ý nghĩa tâm linh cao hơn.",
+      "whenBalanced": "Khi cân bằng, bạn có thể truyền cảm hứng, làm cầu nối giữa thực tế và tinh thần, dẫn đường cho người khác bằng trực giác.",
+      "whenStressed": "Khi mất cân bằng, bạn dễ rơi vào lo âu, hoang mang, hoặc bị quá tải bởi năng lượng người khác.",
+      "love": "Trong tình yêu, bạn cần người biết lắng nghe và tôn trọng thế giới nội tâm của mình. Bạn rất nhạy với những thay đổi nhỏ trong mối quan hệ.",
+      "career": "Về sự nghiệp, bạn hợp với các lĩnh vực sáng tạo, nghệ thuật, chữa lành, tâm linh ứng dụng, mentoring. Bạn phát triển tốt khi làm những việc có ý nghĩa."
+    },
+    "master22": {
+      "label": "Master 22: kiến tạo hệ thống",
+      "lifePaths": ["22"],
+      "description": "Master 22 là Master Builder: có khả năng biến ý tưởng lớn thành cấu trúc thực tế. Năng lượng này kết hợp trực giác với tính xây dựng, hệ thống ở mức độ cao hơn bình thường.",
+      "whenBalanced": "Khi cân bằng, bạn có thể tạo ra công trình, dự án, doanh nghiệp, tổ chức có ảnh hưởng. Bạn giỏi kết nối nguồn lực, con người, thời điểm.",
+      "whenStressed": "Khi mất cân bằng, bạn dễ cảm thấy áp lực rất lớn, 'chưa đủ' so với kỳ vọng, hoặc rơi vào hỗn loạn khi thiếu kỷ luật.",
+      "love": "Trong tình yêu, bạn cần người hiểu được mình bận nhiều, mang nhiều trách nhiệm. Bạn có xu hướng lo cho việc lớn mà quên chăm chút những điều nhỏ.",
+      "career": "Về sự nghiệp, bạn hợp với vai trò lãnh đạo dự án, xây dựng hệ thống đào tạo, cộng đồng, tổ chức lâu dài. Bạn có tiềm năng xây dựng tài sản, dự án lớn."
+    },
+    "master33": {
+      "label": "Master 33: chữa lành và dẫn dắt",
+      "lifePaths": ["33"],
+      "description": "Master 33 là năng lượng cao của số 6: chăm sóc, yêu thương, chữa lành, cộng thêm trách nhiệm tinh thần và tầm ảnh hưởng rộng hơn. Đây là con số của người có tiềm năng làm thầy, cố vấn, người dẫn đường cảm xúc và tinh thần.",
+      "whenBalanced": "Khi cân bằng, bạn có khả năng chữa lành qua lời nói, sự hiện diện, nghệ thuật hoặc hành động. Bạn tạo không gian an toàn cho nhiều người.",
+      "whenStressed": "Khi mất cân bằng, bạn dễ kiệt sức cảm xúc vì ôm quá nhiều người, quá nhiều trách nhiệm. Bạn có xu hướng quên bản thân, chỉ chăm người khác.",
+      "love": "Trong tình yêu, bạn yêu sâu, giàu sự hy sinh, thích chăm sóc người mình yêu. Bạn cần học phân biệt giữa yêu thương và cứu rỗi.",
+      "career": "Về sự nghiệp, bạn hợp những lĩnh vực kết hợp giữa phục vụ con người và sáng tạo: giáo dục, nghệ thuật, chữa lành, tư vấn, nội dung truyền cảm hứng."
+    }
+  },
+  "axisMap": {
+    "1": "mind",
+    "5": "body",
+    "7": "mind",
+    "2": "heart",
+    "4": "body",
+    "8": "body",
+    "3": "heart",
+    "6": "heart",
+    "9": "heart",
+    "11": "mind",
+    "22": "body",
+    "33": "heart"
+  },
+  "interactionTemplates": {
+    "lifePath_expression": {
+      "same": "Con đường bạn phải đi và cách bạn thể hiện năng lực thuộc cùng một làn sóng, nên khi chọn đúng môi trường, bạn rất dễ bắt nhịp và cảm thấy mình đang dùng đúng tố chất. Điểm cần lưu ý là nếu bối cảnh xung quanh không phù hợp, bạn có xu hướng hoặc chỉ 'cày việc' cho xong, hoặc chỉ mải mơ về điều mình muốn làm mà khó dung hòa được cả hai.",
+      "body_heart": "Một phần trong bạn cần được vận động, tạo kết quả cụ thể và chạm vào đời sống thực tế; phần khác lại rất quan tâm tới cảm xúc, câu chuyện và không khí xung quanh. Khi hai bên này biết phối hợp, bạn sẽ tìm được công việc vừa cho bạn cảm giác hữu ích, vừa không làm khô cạn thế giới bên trong.",
+      "body_mind": "Trong bạn vừa có nhu cầu xắn tay vào làm, tạo ra thành quả nhìn thấy được, vừa có xu hướng đứng lùi lại để quan sát, suy nghĩ và hoạch định đường đi. Nếu chỉ sống theo phía hành động, bạn dễ bị cuốn vào guồng quay không dứt; nếu chỉ theo phía suy nghĩ, bạn dễ bị kẹt ở ý tưởng. Điểm cân bằng là vừa dám triển khai, vừa dành chỗ cho bước lùi nhìn lại.",
+      "heart_mind": "Một bên trong bạn thiên về cảm nhận, câu chuyện, cảm hứng; bên còn lại lại muốn mọi thứ rõ ràng, có logic và trật tự. Khi hai kênh này nói chuyện được với nhau, bạn vừa làm được việc có chiều sâu, vừa giữ được sự mềm mại trong cách giao tiếp với người khác."
+    },
+    "lifePath_soulUrge": {
+      "same": "Con đường bạn được mời gọi bước đi và tiếng nói âm thầm bên trong thuộc cùng một dòng năng lượng, nên khi bạn sống đúng với mình, bạn ít bị cảm giác 'bị kéo hai phía'. Thách thức là bạn dễ bỏ qua việc điều chỉnh nhịp độ, vì cho rằng cứ cố thêm chút nữa là được, trong khi cơ thể và cảm xúc đã cần được nghỉ.",
+      "body_heart": "Bài học của bạn nằm ở chỗ dung hòa giữa nhu cầu được sống có cảm xúc, gắn bó, mềm mại và nhu cầu phải đứng vững, lo cho những việc rất cụ thể trong đời sống. Nếu chỉ chạy theo an toàn, bạn sẽ thấy mình bị khô lại; nếu chỉ nghe tiếng gọi của trái tim, bạn dễ hụt hơi về vật chất. Khi hai bên lắng nghe nhau, bạn có thể thiết kế một lối sống vừa chạm được vào người khác, vừa không bỏ quên phần đời thực của mình.",
+      "body_mind": "Bên trong bạn có xu hướng muốn hiểu cho tới tận cùng, muốn mọi thứ có ý nghĩa, trong khi đời sống bên ngoài lại liên tục đặt bạn vào các tình huống phải xử lý nhanh, quyết định nhanh và thích nghi. Nếu chỉ mải suy nghĩ, bạn dễ bỏ lỡ cơ hội; nếu chỉ mải làm, bạn dễ đánh mất cảm giác mình đang đi về đâu. Khi hai phía tìm được tiếng nói chung, bạn sẽ vừa đi vừa hiểu rõ tại sao mình đi con đường đó.",
+      "heart_mind": "Một lớp trong bạn rất nhạy với bầu khí, tình cảm và sự kết nối; một lớp khác lại muốn giữ khoảng cách để quan sát, phân tích và không bị cuốn theo cảm xúc. Khi chỉ nghe phía cảm xúc, bạn dễ bị cuốn trôi; khi chỉ nghe phía suy nghĩ, bạn dễ trở nên lạnh và khó tin tưởng. Sự trưởng thành của bạn nằm ở chỗ cho phép mình vừa cảm, vừa nghĩ, rồi lựa chọn từ nơi bình an hơn."
+    },
+    "lifePath_personality": {
+      "same": "Bên trong bạn là một kiểu năng lượng, và khi bước ra ngoài, người khác cũng cảm được đúng màu đó ở bạn, nên bạn thường tạo ấn tượng khá nhất quán. Lợi thế là bạn không phải gồng để 'diễn vai'; điều cần chú ý là thỉnh thoảng bạn cũng nên cho mình quyền thử những phiên bản khác của bản thân, thay vì luôn giữ một hình ảnh cố định từ đầu tới cuối.",
+      "body_heart": "Bạn mang trong mình nhu cầu được gần gũi, thân tình và có những mối quan hệ ấm áp, nhưng cách bạn xuất hiện đôi khi lại khiến người khác nghĩ bạn chỉ quan tâm đến việc làm cho xong, hoàn thành trách nhiệm hoặc mục tiêu. Khi thế giới bên trong và phong thái bên ngoài nhích lại gần nhau hơn, bạn sẽ thấy các mối quan hệ của mình nhẹ nhàng và tự nhiên hơn rất nhiều.",
+      "body_mind": "Một phần bên trong bạn quan tâm tới hướng đi, ý nghĩa và những câu hỏi lớn; trong khi bề ngoài, người khác lại dễ nhìn thấy ở bạn sự thực dụng, nhanh gọn hoặc tập trung vào kết quả. Sự chênh lệch này đôi khi khiến bạn cảm thấy 'không ai hiểu mình'. Khi bạn học cách bộc lộ một chút về phần suy tư của mình trong những lúc phù hợp, người khác sẽ kết nối với bạn ở chiều sâu hơn.",
+      "heart_mind": "Bạn có đời sống cảm xúc phong phú, dễ rung động trước câu chuyện và con người, nhưng vẻ ngoài đôi lúc lại trầm, kiệm lời hoặc thiên về lý trí. Điều này giúp bạn không bị cuốn quá sâu vào cảm xúc của tập thể, nhưng cũng có thể khiến những người mới gặp khó đoán được bạn đang nghĩ gì. Khi cho phép mình thể hiện cảm xúc một cách chừng mực, bạn vẫn giữ được sự tỉnh táo mà không đánh mất sự gần gũi."
+    }
+  }
+}
+

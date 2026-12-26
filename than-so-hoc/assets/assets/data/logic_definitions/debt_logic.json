@@ -1,0 +1,70 @@
+{
+  "karmicDebt": {
+    "13": {
+      "global": "Bạn mang nghiệp 13/4 – bài học về kỷ luật và việc đi đường dài. Thường sẽ có cảm giác mình phải làm nhiều hơn, lặp lại nhiều lần mới xong. Đây không phải trừng phạt mà là lời nhắc rằng con đường \"đi tắt\" không dành cho bạn.",
+      "career": "Trong công việc, nghiệp 13/4 nhắc bạn xây thói quen và quy trình rõ ràng. Khi bạn chấp nhận làm từng bước nhỏ nhưng đều, kết quả sẽ bền và sâu hơn rất nhiều so với việc cố \"bùng nổ\" trong thời gian ngắn."
+    },
+    "14": {
+      "global": "Bạn mang nghiệp 14/5 – bài học về tự do đi kèm giới hạn. Cuộc sống dễ đưa tới những trải nghiệm cực đoan liên quan đến sự thay đổi, lệ thuộc hoặc các thói quen quá đà, để bạn học cách nói \"đủ\".",
+      "love": "Trong tình cảm, nghiệp 14/5 có thể đưa bạn vào các mối quan hệ lên xuống mạnh, nhiều cảm xúc. Bài học là biết đặt ranh giới lành mạnh, không để sự cuốn hút tạm thời kéo bạn vào vòng lặp không tốt cho mình.",
+      "career": "Trong công việc, bạn có thể thay đổi khá nhiều trước khi ổn định. Mỗi lần chuyển dịch là một lần bạn được nhắc: tự do không phải là thích gì làm nấy, mà là biết chọn điều thật sự phục vụ mình về lâu dài."
+    },
+    "16": {
+      "global": "Bạn mang nghiệp 16/7 – bài học về cái tôi và sự thức tỉnh. Thường sẽ có những giai đoạn sụp đổ mạnh: một mối quan hệ, một hình ảnh, một niềm tin… để bạn buộc phải xây lại đời mình trên nền tảng trung thực hơn.",
+      "love": "Trong tình cảm, nghiệp 16/7 có thể đi kèm các cú vỡ mộng, phản bội, hoặc kết thúc đột ngột. Ý nghĩa sâu hơn là lời mời bạn quay về với giá trị thật của mình, bớt bám vào hình ảnh lý tưởng hóa.",
+      "career": "Trong sự nghiệp, có thể có những bước ngoặt lớn: đổi hướng, bỏ lại thứ từng rất quan trọng. Khi bạn học được cách không đồng nhất giá trị của mình với hình thức bên ngoài, dòng chảy sẽ dịu lại."
+    },
+    "19": {
+      "global": "Bạn mang nghiệp 19/1 – bài học về quyền lực cá nhân và sự tự lập lành mạnh. Cuộc đời hay tạo tình huống để bạn vừa phải tự đứng lên, vừa học cách không lạm dụng sức mạnh của mình.",
+      "career": "Trong công việc, bạn thường được đẩy vào thế phải tự chịu trách nhiệm cho lựa chọn của mình. Bạn rất hợp với con đường tự lập, nhưng cần nhớ dùng sức mạnh để mở đường, không phải để kiểm soát người khác."
+    }
+  },
+  "karmicLessons": {
+    "1": {
+      "global": "Bài học 1 nhắc bạn học cách chủ động, tin vào quyết định của mình thay vì luôn chờ người khác dẫn đường.",
+      "love": "Trong tình cảm, bạn được mời gọi nói rõ nhu cầu và cảm xúc của mình, thay vì chỉ im lặng chịu đựng.",
+      "career": "Trong công việc, bài học là dám đứng ra nhận việc, nhận trách nhiệm, thay vì mãi chỉ ở vị trí phụ họa."
+    },
+    "2": {
+      "global": "Bài học 2 nói về hợp tác và lắng nghe. Bạn đang học cách tôn trọng nhịp điệu và cảm xúc của người khác.",
+      "love": "Trong tình yêu, điều quan trọng là học giao tiếp mềm và rõ, thay vì chọn giữa im lặng hoặc bùng nổ.",
+      "career": "Trong công việc, bạn được mời gọi học kỹ năng làm việc nhóm, chia sẻ thông tin, không ôm mọi thứ một mình."
+    },
+    "3": {
+      "global": "Bài học 3 liên quan đến việc biểu đạt và cho phép bản thân được vui. Bạn đang học cách nói ra, chia sẻ thay vì đóng kín.",
+      "love": "Trong tình cảm, hãy thử nói ra những điều nhỏ dễ thương, hoặc những điều khiến bạn chạnh lòng, thay vì chỉ giữ trong đầu.",
+      "career": "Trong công việc, bạn được mời gọi dùng lời nói, chữ viết, ý tưởng sáng tạo để tạo giá trị, không chỉ làm cho xong trách nhiệm."
+    },
+    "4": {
+      "global": "Bài học 4 nhắc bạn xây nền tảng, kỷ luật và cấu trúc. Cuộc sống sẽ không còn dễ dàng nếu bạn cố đi đường tắt mãi.",
+      "love": "Trong tình cảm, bài học là duy trì sự ổn định: hiện diện đều đặn, giữ lời hứa, không chỉ xuất hiện khi hứng.",
+      "career": "Trong công việc, bạn đang học cách lập kế hoạch, chia nhỏ mục tiêu và kiên trì từng bước."
+    },
+    "5": {
+      "global": "Bài học 5 nói về việc học linh hoạt, chấp nhận thay đổi mà không đánh mất bản thân.",
+      "love": "Trong tình yêu, bạn được nhắc về việc tôn trọng tự do của mình và của người khác, nhưng vẫn giữ được sự trung thực và nhất quán.",
+      "career": "Trong sự nghiệp, hãy xem các biến động như cơ hội học nghề, học kỹ năng mới, thay vì chỉ thấy là rắc rối."
+    },
+    "6": {
+      "global": "Bài học 6 liên quan tới gia đình, trách nhiệm và cách yêu lành mạnh. Bạn đang học cân bằng giữa chăm người khác và chăm chính mình.",
+      "love": "Trong tình cảm, bạn dễ rơi vào vai gánh quá nhiều. Bài học là biết nói 'không' và không ôm phần không phải của mình.",
+      "career": "Trong công việc, bạn được mời học cách chịu trách nhiệm vừa đủ, không biến mình thành người gánh hết mọi việc."
+    },
+    "7": {
+      "global": "Bài học 7 lưu ý về chiều sâu nội tâm và niềm tin. Bạn đang học nhìn vào bên trong thay vì chỉ chạy theo bên ngoài.",
+      "love": "Trong tình cảm, bạn được mời gọi chia sẻ phần sâu của mình với người xứng đáng, thay vì đóng kín hoàn toàn.",
+      "career": "Trong công việc, bài học là không chỉ làm cho xong mà còn hiểu mình thật sự học được gì từ trải nghiệm đó."
+    },
+    "8": {
+      "global": "Bài học 8 nói về tiền bạc, quyền lực và giá trị cá nhân. Bạn đang học cách nhìn tiền như công cụ, không phải thước đo duy nhất.",
+      "love": "Trong tình cảm, bài học là không dùng tiền, vật chất hoặc vị trí để kiểm soát hoặc bù đắp cảm xúc.",
+      "career": "Trong sự nghiệp, bạn được mời học quản lý tài chính, ranh giới, và cách sử dụng sức mạnh cá nhân một cách có đạo đức."
+    },
+    "9": {
+      "global": "Bài học 9 liên quan đến lòng trắc ẩn và nghệ thuật buông bỏ. Bạn đang học cách cho đi mà không tự làm mình cạn kiệt.",
+      "love": "Trong tình yêu, bạn dễ ở lại quá lâu trong những thứ đã hết hạn. Bài học là nhận ra khi nào đã đến lúc buông một cách tử tế.",
+      "career": "Trong công việc, bạn được mời gọi hoàn thiện những gì đang dở dang và cho phép mình kết thúc những dự án không còn phù hợp."
+    }
+  }
+}
+

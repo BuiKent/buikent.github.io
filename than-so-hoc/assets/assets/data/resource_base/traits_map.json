@@ -1,0 +1,54 @@
+{
+  "numbers": {
+    "1": {
+      "plus": ["independence", "leadership", "ambition"],
+      "minus": ["impatience", "controlTendency", "selfCriticism"]
+    },
+    "2": {
+      "plus": ["cooperation", "sensitivity", "care"],
+      "minus": ["peoplePleasing", "avoidance", "emotionalIntensity"]
+    },
+    "3": {
+      "plus": ["creativity", "communication", "socialEase"],
+      "minus": ["scatteredFocus", "avoidance", "selfCriticism"]
+    },
+    "4": {
+      "plus": ["practicality", "discipline", "stability", "responsibility"],
+      "minus": ["controlTendency", "perfectionism"]
+    },
+    "5": {
+      "plus": ["freedom", "adaptability", "changeLoving", "socialEase"],
+      "minus": ["riskTaking", "scatteredFocus", "impatience"]
+    },
+    "6": {
+      "plus": ["responsibility", "care", "compassion"],
+      "minus": ["controlTendency", "peoplePleasing", "selfCriticism"]
+    },
+    "7": {
+      "plus": ["depth", "analyticalMind", "spiritualFocus", "intuition"],
+      "minus": ["overthinking", "avoidance", "emotionalIntensity"]
+    },
+    "8": {
+      "plus": ["ambition", "discipline", "practicality", "leadership", "materialFocus"],
+      "minus": ["controlTendency", "selfCriticism"]
+    },
+    "9": {
+      "plus": ["compassion", "idealism", "creativity", "emotionalIntensity"],
+      "minus": ["avoidance", "selfCriticism", "peoplePleasing"]
+    },
+    "11": {
+      "plus": ["sensitivity", "intuition", "spiritualFocus", "creativity", "compassion"],
+      "minus": ["emotionalIntensity", "overthinking", "avoidance"]
+    },
+    "22": {
+      "plus": ["ambition", "practicality", "responsibility", "discipline", "idealism"],
+      "minus": ["selfCriticism", "controlTendency", "overthinking"]
+    },
+    "33": {
+      "plus": ["compassion", "care", "responsibility", "creativity"],
+      "minus": ["emotionalIntensity", "peoplePleasing", "selfCriticism"]
+    }
+  }
+}
+
+
