@@ -1,0 +1,960 @@
+{
+ "meta": {
+  "version": "1.0.0",
+  "language": "en"
+ },
+ "lp": {
+  "1": {
+   "title": "Life Path 1: The independent pioneer",
+   "oneLiner": "You like to decide for yourself and go first.",
+   "fullText": "One is the number of beginnings. You feel most alive when you start something of your own, and you find it hard to be told how to do it.\nYour strengths:\n- You act while others are still talking\n- You take responsibility for your choices\n- You bring ideas nobody has tried yet\nWhat to watch for:\n- You can turn stubborn and stop listening\n- Slow people make you impatient\n- You carry everything alone because asking feels like weakness\nHow to grow:\n- Ask for one opinion before a big decision\n- In love, leave room for the other person's way\n- At work, choose roles where you can lead or build"
+  },
+  "2": {
+   "title": "Life Path 2: The one who brings people together",
+   "oneLiner": "You notice how people feel and help them work as a pair.",
+   "fullText": "Two is the number of partnership. You read moods quickly and would rather solve a conflict than win it.\nYour strengths:\n- You listen well and people trust you\n- You see both sides\n- You are patient with details others miss\nWhat to watch for:\n- You say yes to keep the peace\n- Criticism stays with you for days\n- You wait for others to choose\nHow to grow:\n- Say what you want, not only what is fine\n- Keep close to people who give as well as take\n- Work in teams where cooperation counts"
+  },
+  "3": {
+   "title": "Life Path 3: The storyteller",
+   "oneLiner": "You think in words, pictures and jokes, and you lift a room.",
+   "fullText": "Three is the number of expression. Ideas come easily, and sharing them gives you energy.\nYour strengths:\n- You explain things so that people remember\n- You find the light side of a hard day\n- You connect people who did not know each other\nWhat to watch for:\n- You begin more than you finish\n- You hide sadness behind humour\n- You spread your time and money thin\nHow to grow:\n- Pick one project and complete it\n- Tell someone how you really are\n- Make something regularly, even when nobody sees it"
+  },
+  "4": {
+   "title": "Life Path 4: The builder",
+   "oneLiner": "You make things that last, one step after another.",
+   "fullText": "Four is the number of structure. Order calms you, and your word means something.\nYour strengths:\n- You keep promises\n- You work steadily when others lose interest\n- You turn a vague plan into steps\nWhat to watch for:\n- You resist change, even a good one\n- You judge yourself by how much you did\n- You find it hard to rest\nHow to grow:\n- Leave one part of the week unplanned\n- Tell people you love them, do not only show it with work\n- Choose goals that take years, that is your advantage"
+  },
+  "5": {
+   "title": "Life Path 5: The free spirit",
+   "oneLiner": "You need movement, choice and new experiences.",
+   "fullText": "Five is the number of change. You adapt faster than most people and learn by trying.\nYour strengths:\n- You stay calm when plans break\n- You talk to anyone\n- You see chances early\nWhat to watch for:\n- Routine feels like a cage\n- You leave before things get deep\n- You overdo what feels good\nHow to grow:\n- Keep a few fixed habits so that the rest can be free\n- Ask whether you are going towards something or away\n- Look for work with variety and travel"
+  },
+  "6": {
+   "title": "Life Path 6: The caregiver",
+   "oneLiner": "You look after people and places, and you want things to be right.",
+   "fullText": "Six is the number of responsibility. Home, family and beauty matter to you, and others lean on you.\nYour strengths:\n- You notice what someone needs\n- You make a place feel like home\n- You stay when it is difficult\nWhat to watch for:\n- You help without being asked, then feel used\n- You expect others to meet your standard\n- You put yourself last\nHow to grow:\n- Ask \"do you want help or an ear?\"\n- Give yourself the care you give others\n- Work where people or beauty are at the centre"
+  },
+  "7": {
+   "title": "Life Path 7: The seeker",
+   "oneLiner": "You want to understand, not only to know.",
+   "fullText": "Seven is the number of depth. You need time alone to think, and you do not believe things just because everyone does.\nYour strengths:\n- You see patterns others miss\n- You ask the question that matters\n- You can study one subject for years\nWhat to watch for:\n- You withdraw instead of explaining\n- You trust analysis more than people\n- Doubt keeps you from starting\nHow to grow:\n- Tell people when you need quiet, so they do not guess\n- Share an unfinished thought\n- Choose work that rewards thinking, such as research, technology or writing"
+  },
+  "8": {
+   "title": "Life Path 8: The achiever",
+   "oneLiner": "You think in goals, resources and results.",
+   "fullText": "Eight is the number of power and money. You see how things work in the real world and want to have an effect on it.\nYour strengths:\n- You decide under pressure\n- You see what something is worth\n- You get back up\nWhat to watch for:\n- Work crowds out everything else\n- You measure people by results\n- You find it hard to show doubt\nHow to grow:\n- Decide how much is enough\n- Use your influence for someone besides yourself\n- Let people close to you see the tired side as well"
+  },
+  "9": {
+   "title": "Life Path 9: The one with the wide heart",
+   "oneLiner": "You care about more than your own small circle.",
+   "fullText": "Nine is the number of completion. You feel for others, and you want your life to mean something.\nYour strengths:\n- You forgive\n- You understand very different people\n- You give without keeping count\nWhat to watch for:\n- You hold on to what is over\n- You try to rescue people\n- You feel let down when the world is not fair\nHow to grow:\n- Close one old chapter at a time\n- Help in ways that do not empty you\n- Look for work with a purpose, such as teaching, art or health"
+  },
+  "11": {
+   "title": "Life Path 11: The intuitive",
+   "oneLiner": "You sense things before you can explain them.",
+   "fullText": "Eleven is called a master number: the sensitivity of two, turned up. You inspire people, often without noticing.\nYour strengths:\n- You pick up what is unsaid\n- You have ideas that arrive whole\n- You move people with your words\nWhat to watch for:\n- Your nerves tire quickly\n- You doubt yourself just before the good part\n- You expect too much of yourself\nHow to grow:\n- Sleep, quiet and routine are not a luxury for you\n- Write your ideas down and test one\n- Choose a few people who understand you"
+  },
+  "22": {
+   "title": "Life Path 22: The master builder",
+   "oneLiner": "You can turn a big dream into something that stands.",
+   "fullText": "Twenty-two joins the vision of eleven with the practical sense of four. You think large and know which brick comes first.\nYour strengths:\n- You organise people and work\n- You stay practical with an ambitious plan\n- What you build serves many\nWhat to watch for:\n- The size of it scares you into waiting\n- You take on too much\n- You become hard on people around you\nHow to grow:\n- Start with a small working version\n- Hand over tasks fully\n- Check now and then that the dream is still yours"
+  },
+  "33": {
+   "title": "Life Path 33: The teacher of kindness",
+   "oneLiner": "You help people grow by the way you treat them.",
+   "fullText": "Thirty-three is the rarest master number: the care of six, given to many. People open up around you.\nYour strengths:\n- You comfort without judging\n- You teach by example\n- You bring out the best in others\nWhat to watch for:\n- You carry other people's pain\n- You feel guilty when you rest\n- You give advice nobody asked for\nHow to grow:\n- Set limits early, not when you are worn out\n- Accept help\n- Let people learn from their own mistakes"
+  }
+ },
+ "personalYear": {
+  "1": {
+   "title": "Personal Year 1: A new start",
+   "oneLiner": "A nine-year cycle begins. What you plant now grows for years.",
+   "fullText": "This is the year to begin. Energy and courage are higher than last year.\nGood for:\n- Starting a project, a job or a habit\n- Decisions you have put off\n- Learning to rely on yourself\nTake care with:\n- Rushing because you want proof at once\n- Fighting every opinion that is not yours\nTips for the year:\n- Write down three things you want to have begun by December\n- Start small, but start"
+  },
+  "2": {
+   "title": "Personal Year 2: Patience and partnership",
+   "oneLiner": "Growth is slow and below the surface. People matter more than speed.",
+   "fullText": "After the push of last year, things need time. Listening brings more than forcing.\nGood for:\n- Repairing or deepening relationships\n- Working with a partner\n- Details and preparation\nTake care with:\n- Taking delays personally\n- Giving in on everything\nTips for the year:\n- Ask for help and offer it\n- Do not dig up the seed to see whether it grows"
+  },
+  "3": {
+   "title": "Personal Year 3: Expression and joy",
+   "oneLiner": "A lighter, more social year. Say it, write it, show it.",
+   "fullText": "Ideas and invitations come easily. Your voice carries further than usual.\nGood for:\n- Creative work\n- Meeting people and travelling\n- Speaking about what you do\nTake care with:\n- Scattering your energy\n- Spending too much\n- Gossip\nTips for the year:\n- Finish one creative thing you can show\n- Leave a few evenings free"
+  },
+  "4": {
+   "title": "Personal Year 4: Work and foundations",
+   "oneLiner": "The year to build, repair and put things in order.",
+   "fullText": "Less glitter, more craft. What you do steadily now holds you up later.\nGood for:\n- Health, money and routines\n- Training and qualifications\n- House and paperwork\nTake care with:\n- Tiredness\n- Feeling stuck\n- Refusing to change a plan that does not work\nTips for the year:\n- Break big jobs into weekly steps\n- Rest is part of the plan"
+  },
+  "5": {
+   "title": "Personal Year 5: Change and freedom",
+   "oneLiner": "Doors open and plans move. Stay flexible.",
+   "fullText": "The middle of the cycle shakes things loose. Something you did not expect may turn out to be the best part.\nGood for:\n- Moving, travelling, changing jobs\n- Trying a new way\n- Meeting different people\nTake care with:\n- Quitting everything at once\n- Excess\n- Promises you cannot keep\nTips for the year:\n- Change one big thing at a time\n- Keep money aside for surprises"
+  },
+  "6": {
+   "title": "Personal Year 6: Home and responsibility",
+   "oneLiner": "Family, love and commitments take centre stage.",
+   "fullText": "People need you, and you need them. This is a warm year, and a busy one.\nGood for:\n- Marriage, children, caring for parents\n- Making a home\n- Clearing the air\nTake care with:\n- Doing everything yourself\n- Meddling\n- Forgetting your own needs\nTips for the year:\n- Say what you can give and what you cannot\n- Make your home a place where you rest"
+  },
+  "7": {
+   "title": "Personal Year 7: Rest and reflection",
+   "oneLiner": "A quieter year for thinking, studying and looking inward.",
+   "fullText": "The outside slows down so that the inside can catch up. Answers come in quiet moments.\nGood for:\n- Study and research\n- Health and sleep\n- Time in nature\nTake care with:\n- Cutting everyone off\n- Forcing results\n- Worrying in circles\nTips for the year:\n- Plan time alone and tell people why\n- Keep a notebook"
+  },
+  "8": {
+   "title": "Personal Year 8: Results and recognition",
+   "oneLiner": "The harvest of earlier work: money, position, responsibility.",
+   "fullText": "What you put in over seven years shows. It is a strong year for practical goals.\nGood for:\n- Asking for more pay or a bigger role\n- Business and investment in what you know\n- Settling debts\nTake care with:\n- Overwork\n- Power games\n- Judging your worth by numbers\nTips for the year:\n- Know your figures\n- Share credit\n- Decide what success is for"
+  },
+  "9": {
+   "title": "Personal Year 9: Letting go",
+   "oneLiner": "The cycle closes. Finish, forgive and make room.",
+   "fullText": "Some things end by themselves, others wait for you to let go. That is the space for next year.\nGood for:\n- Finishing what is open\n- Giving things away\n- Forgiving, thanking, saying goodbye\nTake care with:\n- Clinging to what is over\n- Starting something large too early\nTips for the year:\n- Tidy one area of your life each month\n- Look back at the nine years and write down what you learned"
+  },
+  "11": {
+   "title": "Personal Year 11: Insight",
+   "oneLiner": "A sensitive year in which inner knowledge speaks loudly.",
+   "fullText": "It has the patience of a 2 year with a stronger current. Ideas and coincidences can point the way.\nGood for:\n- Creative and spiritual work\n- Meaningful meetings\n- Trusting a hunch and checking it\nTake care with:\n- Nervous tiredness\n- High expectations\nTips for the year:\n- Rest more than you think you need\n- Write down what comes to you"
+  }
+ },
+ "expression": {
+  "1": {
+   "title": "Expression 1: Lead and begin",
+   "oneLiner": "Your name points to leading, starting and standing on your own.",
+   "fullText": "You are at your best when a task is new and somebody has to go first.\nWhat you do well:\n- Making decisions\n- Starting projects\n- Giving others courage\nWhat gets in the way:\n- Wanting to control everything\n- Impatience\nHow to use it:\n- Look for work with room to decide\n- Practise asking instead of telling"
+  },
+  "2": {
+   "title": "Expression 2: Connect and support",
+   "oneLiner": "Your name points to cooperation, tact and care.",
+   "fullText": "You make other people's work better, and groups run smoother with you in them.\nWhat you do well:\n- Mediating\n- Listening\n- Fine detail\nWhat gets in the way:\n- Staying in the background\n- Avoiding hard talks\nHow to use it:\n- Put your name on what you did\n- Work with people who value you"
+  },
+  "3": {
+   "title": "Expression 3: Create and speak",
+   "oneLiner": "Your name points to words, art and making people smile.",
+   "fullText": "You have something to say and the gift of saying it well.\nWhat you do well:\n- Writing, speaking, design\n- Bringing people together\n- Seeing the bright side\nWhat gets in the way:\n- Too many beginnings\n- Wanting to be liked\nHow to use it:\n- Practise one craft for a year\n- Publish before it is perfect"
+  },
+  "4": {
+   "title": "Expression 4: Organise and build",
+   "oneLiner": "Your name points to order, skill and reliability.",
+   "fullText": "You give ideas a form that works on a Monday morning.\nWhat you do well:\n- Planning\n- Careful work\n- Finishing\nWhat gets in the way:\n- Rigid rules\n- Worry about mistakes\nHow to use it:\n- Choose work where quality counts\n- Let one plan stay loose"
+  },
+  "5": {
+   "title": "Expression 5: Explore and adapt",
+   "oneLiner": "Your name points to change, travel and quick learning.",
+   "fullText": "You bring fresh air. New places and people sharpen you.\nWhat you do well:\n- Selling and presenting\n- Solving sudden problems\n- Learning fast\nWhat gets in the way:\n- Boredom\n- Leaving too early\nHow to use it:\n- Find work with variety\n- Finish a chapter before the next one"
+  },
+  "6": {
+   "title": "Expression 6: Care and make beautiful",
+   "oneLiner": "Your name points to service, family and good taste.",
+   "fullText": "You take responsibility gladly, and people feel safe with you.\nWhat you do well:\n- Teaching and looking after people\n- Creating a pleasant place\n- Keeping a group together\nWhat gets in the way:\n- Doing too much for others\n- Perfectionism\nHow to use it:\n- Help where you are asked\n- Leave time for what you love making"
+  },
+  "7": {
+   "title": "Expression 7: Research and understand",
+   "oneLiner": "Your name points to analysis, study and inner life.",
+   "fullText": "You go to the bottom of things and come back with something true.\nWhat you do well:\n- Research\n- Seeing through appearances\n- Working alone\nWhat gets in the way:\n- Distance\n- Endless preparation\nHow to use it:\n- Become an expert in one field\n- Teach it to someone"
+  },
+  "8": {
+   "title": "Expression 8: Manage and achieve",
+   "oneLiner": "Your name points to business, authority and results.",
+   "fullText": "You see how people, time and money fit together.\nWhat you do well:\n- Running things\n- Negotiating\n- Staying steady under pressure\nWhat gets in the way:\n- Working without pause\n- Being too hard\nHow to use it:\n- Build something that others profit from too\n- Learn to stop at a good moment"
+  },
+  "9": {
+   "title": "Expression 9: Serve and inspire",
+   "oneLiner": "Your name points to generosity, art and the wider world.",
+   "fullText": "You understand many kinds of people, and you want to do something that matters.\nWhat you do well:\n- Teaching, healing, art\n- Uniting different people\n- Forgiving\nWhat gets in the way:\n- Taking on the world's troubles\n- Losing track of your own needs\nHow to use it:\n- Pick one cause\n- Finish old business before the new"
+  },
+  "11": {
+   "title": "Expression 11: Inspire",
+   "oneLiner": "Your name points to vision and a strong inner voice.",
+   "fullText": "People remember what you say, because it reaches them.\nWhat you do well:\n- Inspiring others\n- Original ideas\n- Sensing what is coming\nWhat gets in the way:\n- Nerves\n- Self-doubt\nHow to use it:\n- Protect your quiet time\n- Turn one vision into a first step"
+  },
+  "22": {
+   "title": "Expression 22: Build on a large scale",
+   "oneLiner": "Your name points to big plans made real.",
+   "fullText": "You can lead work that outlasts you.\nWhat you do well:\n- Long projects\n- Systems and organisations\n- Practical vision\nWhat gets in the way:\n- Pressure\n- Fear of failing\nHow to use it:\n- Choose partners you trust\n- Grow step by step"
+  },
+  "33": {
+   "title": "Expression 33: Raise others up",
+   "oneLiner": "Your name points to teaching, healing and love in action.",
+   "fullText": "Your presence helps people become more themselves.\nWhat you do well:\n- Teaching\n- Comforting\n- Making peace\nWhat gets in the way:\n- Self-sacrifice\n- Too much responsibility\nHow to use it:\n- Care for yourself first\n- Let small acts be enough"
+  }
+ },
+ "soulUrge": {
+  "1": {
+   "title": "Soul Urge 1: To be your own person",
+   "oneLiner": "Deep down you want to choose your own way.",
+   "fullText": "You long for independence, even if you do not say so aloud.\nYou feel fulfilled when:\n- You decide for yourself\n- Your work carries your mark\nYou feel empty when:\n- Someone else sets every step\n- Your effort goes unseen\nRemember:\n- Freedom and closeness can live together"
+  },
+  "2": {
+   "title": "Soul Urge 2: To be close",
+   "oneLiner": "Deep down you want harmony and someone at your side.",
+   "fullText": "A calm word from someone you love means more to you than applause.\nYou feel fulfilled when:\n- You are understood without explaining\n- There is peace around you\nYou feel empty when:\n- There is fighting\n- You feel left out\nRemember:\n- Your own needs belong in the relationship too"
+  },
+  "3": {
+   "title": "Soul Urge 3: To express yourself",
+   "oneLiner": "Deep down you want to create and be heard.",
+   "fullText": "Beauty, laughter and good company feed you.\nYou feel fulfilled when:\n- You make something\n- You share it\nYou feel empty when:\n- You must be serious all the time\n- Nobody asks what you think\nRemember:\n- What you make does not have to please everybody"
+  },
+  "4": {
+   "title": "Soul Urge 4: To feel secure",
+   "oneLiner": "Deep down you want order and solid ground.",
+   "fullText": "You relax when you know where things stand.\nYou feel fulfilled when:\n- Your days have a rhythm\n- You see progress\nYou feel empty when:\n- Everything is uncertain\n- People do not keep their word\nRemember:\n- Some good things arrive unplanned"
+  },
+  "5": {
+   "title": "Soul Urge 5: To be free",
+   "oneLiner": "Deep down you want adventure and choice.",
+   "fullText": "You would rather regret something you did than something you did not.\nYou feel fulfilled when:\n- You discover something new\n- You can change your mind\nYou feel empty when:\n- You are watched or tied down\n- Every day is the same\nRemember:\n- Commitment can be a choice you make freely"
+  },
+  "6": {
+   "title": "Soul Urge 6: To love and be needed",
+   "oneLiner": "Deep down you want a warm home and people to care for.",
+   "fullText": "Love is something you do.\nYou feel fulfilled when:\n- Your people are well\n- Your home is beautiful\nYou feel empty when:\n- You are not needed\n- Nobody thanks you\nRemember:\n- You are worth loving when you do nothing at all"
+  },
+  "7": {
+   "title": "Soul Urge 7: To understand",
+   "oneLiner": "Deep down you want truth, quiet and depth.",
+   "fullText": "You need a room of your own, in your house or in your head.\nYou feel fulfilled when:\n- You find a real answer\n- You have time alone\nYou feel empty when:\n- Talk stays shallow\n- There is noise all day\nRemember:\n- Trust grows when you let someone in"
+  },
+  "8": {
+   "title": "Soul Urge 8: To make an impact",
+   "oneLiner": "Deep down you want to achieve something large.",
+   "fullText": "You want strength, security and respect that you earned.\nYou feel fulfilled when:\n- You reach a difficult goal\n- Others rely on your judgement\nYou feel empty when:\n- You have no influence\n- Your talent lies idle\nRemember:\n- You are more than your results"
+  },
+  "9": {
+   "title": "Soul Urge 9: To make a difference",
+   "oneLiner": "Deep down you want the world to be kinder.",
+   "fullText": "Someone else's joy can make your day.\nYou feel fulfilled when:\n- You help in a way that lasts\n- You feel part of something bigger\nYou feel empty when:\n- People are cruel or indifferent\n- You cannot let go\nRemember:\n- Charity includes yourself"
+  },
+  "11": {
+   "title": "Soul Urge 11: To find meaning",
+   "oneLiner": "Deep down you look for a sign that it all fits together.",
+   "fullText": "You feel more than you can say.\nYou feel fulfilled when:\n- A quiet moment brings clarity\n- You inspire someone\nYou feel empty when:\n- Life is only practical\n- You are overwhelmed\nRemember:\n- Ground yourself in simple things"
+  },
+  "22": {
+   "title": "Soul Urge 22: To build something lasting",
+   "oneLiner": "Deep down you want to leave something useful behind.",
+   "fullText": "Ordinary goals feel too small.\nYou feel fulfilled when:\n- A plan becomes real\n- It helps many people\nYou feel empty when:\n- You settle for less\n- You are alone with the load\nRemember:\n- Great work is made of plain days"
+  },
+  "33": {
+   "title": "Soul Urge 33: To heal",
+   "oneLiner": "Deep down you want to ease what hurts others.",
+   "fullText": "Compassion comes to you before thought.\nYou feel fulfilled when:\n- Someone leaves you lighter than they came\n- There is kindness around\nYou feel empty when:\n- You cannot help\n- You give until nothing is left\nRemember:\n- You cannot pour from an empty cup"
+  }
+ },
+ "personality": {
+  "1": {
+   "title": "Personality 1: Confident",
+   "oneLiner": "You come across as strong, direct and sure of yourself.",
+   "fullText": "People expect you to take the lead.\nWhat people see first:\n- Energy\n- Determination\nWhat they may misread:\n- Distance\n- Bossiness\nA small adjustment:\n- Smile first, and ask a question before you give an answer"
+  },
+  "2": {
+   "title": "Personality 2: Gentle",
+   "oneLiner": "You come across as friendly, calm and easy to talk to.",
+   "fullText": "People relax with you.\nWhat people see first:\n- Warmth\n- Tact\nWhat they may misread:\n- Shyness\n- Having no opinion\nA small adjustment:\n- Say one clear thing early on"
+  },
+  "3": {
+   "title": "Personality 3: Bright",
+   "oneLiner": "You come across as lively, funny and charming.",
+   "fullText": "A conversation wakes up when you join.\nWhat people see first:\n- Humour\n- Style\nWhat they may misread:\n- Not being serious\n- Talking over others\nA small adjustment:\n- Leave a pause and let someone else finish"
+  },
+  "4": {
+   "title": "Personality 4: Dependable",
+   "oneLiner": "You come across as serious, tidy and trustworthy.",
+   "fullText": "People give you the keys.\nWhat people see first:\n- Reliability\n- Common sense\nWhat they may misread:\n- Stiffness\n- Coldness\nA small adjustment:\n- Let them see what makes you laugh"
+  },
+  "5": {
+   "title": "Personality 5: Magnetic",
+   "oneLiner": "You come across as curious, quick and full of life.",
+   "fullText": "People want to know where you have just been.\nWhat people see first:\n- Openness\n- Charm\nWhat they may misread:\n- Restlessness\n- Being hard to hold\nA small adjustment:\n- Show up on time, it surprises people"
+  },
+  "6": {
+   "title": "Personality 6: Caring",
+   "oneLiner": "You come across as warm, responsible and well kept.",
+   "fullText": "People tell you their troubles.\nWhat people see first:\n- Kindness\n- Good taste\nWhat they may misread:\n- Being motherly\n- Judging\nA small adjustment:\n- Listen without solving"
+  },
+  "7": {
+   "title": "Personality 7: Mysterious",
+   "oneLiner": "You come across as thoughtful, reserved and clever.",
+   "fullText": "People wonder what you think.\nWhat people see first:\n- Calm\n- Depth\nWhat they may misread:\n- Arrogance\n- Lack of interest\nA small adjustment:\n- Say aloud that you are thinking"
+  },
+  "8": {
+   "title": "Personality 8: Powerful",
+   "oneLiner": "You come across as capable, successful and in charge.",
+   "fullText": "People ask you what to do.\nWhat people see first:\n- Authority\n- Quality\nWhat they may misread:\n- Being unapproachable\n- Caring only about money\nA small adjustment:\n- Ask how someone is before you talk business"
+  },
+  "9": {
+   "title": "Personality 9: Noble",
+   "oneLiner": "You come across as open-minded, kind and worldly.",
+   "fullText": "People feel accepted by you.\nWhat people see first:\n- Generosity\n- Presence\nWhat they may misread:\n- Being far away\n- Being a dreamer\nA small adjustment:\n- Remember names, it brings you closer"
+  },
+  "11": {
+   "title": "Personality 11: Radiant",
+   "oneLiner": "You come across as sensitive and unusual.",
+   "fullText": "There is something about you people cannot name.\nWhat people see first:\n- Inspiration\n- Fine feeling\nWhat they may misread:\n- Nervousness\n- Being up in the clouds\nA small adjustment:\n- Slow down when you speak"
+  },
+  "22": {
+   "title": "Personality 22: Impressive",
+   "oneLiner": "You come across as competent on a large scale.",
+   "fullText": "People believe you can do it.\nWhat people see first:\n- Calm strength\n- Vision with a plan\nWhat they may misread:\n- Being intimidating\n- Never needing help\nA small adjustment:\n- Ask for something small"
+  },
+  "33": {
+   "title": "Personality 33: Kind-hearted",
+   "oneLiner": "You come across as loving and wise.",
+   "fullText": "Children and animals come to you.\nWhat people see first:\n- Comfort\n- Patience\nWhat they may misread:\n- Being a saint\n- Always having time\nA small adjustment:\n- Say when you are tired"
+  }
+ },
+ "birthDay": {
+  "1": {
+   "title": "Born on day 1: The starter",
+   "oneLiner": "You have drive and like to do things your own way.",
+   "fullText": "A day of beginnings gives you willpower and original ideas.\nYour gift:\n- Courage\n- Leading by example\nYour challenge:\n- Impatience\n- Wanting to be right\nTry this:\n- Let someone else lead once in a while"
+  },
+  "2": {
+   "title": "Born on day 2: The partner",
+   "oneLiner": "You sense moods and work well in pairs.",
+   "fullText": "You bring people together, often without anyone noticing.\nYour gift:\n- Tact\n- A good ear\nYour challenge:\n- Taking things to heart\n- Depending on approval\nTry this:\n- Decide small things quickly on your own"
+  },
+  "3": {
+   "title": "Born on day 3: The entertainer",
+   "oneLiner": "You are quick with words and good company.",
+   "fullText": "Imagination and humour open doors for you.\nYour gift:\n- Expression\n- Optimism\nYour challenge:\n- Scattered energy\n- Mood swings\nTry this:\n- Finish one idea a month"
+  },
+  "4": {
+   "title": "Born on day 4: The worker",
+   "oneLiner": "You are careful, honest and thorough.",
+   "fullText": "What you make holds.\nYour gift:\n- Discipline\n- A practical mind\nYour challenge:\n- Stubbornness\n- Working too much\nTry this:\n- Stop at a fixed time one day a week"
+  },
+  "5": {
+   "title": "Born on day 5: The adventurer",
+   "oneLiner": "You are versatile and curious, and you like people.",
+   "fullText": "New situations suit you.\nYour gift:\n- Quick thinking\n- Charm\nYour challenge:\n- Impatience\n- Excess\nTry this:\n- Stay with one thing a little longer than feels natural"
+  },
+  "6": {
+   "title": "Born on day 6: The protector",
+   "oneLiner": "You are loyal, and home matters to you.",
+   "fullText": "You carry responsibility gladly.\nYour gift:\n- Care\n- An eye for beauty\nYour challenge:\n- Worry\n- Interfering\nTry this:\n- Ask before you help"
+  },
+  "7": {
+   "title": "Born on day 7: The thinker",
+   "oneLiner": "You look beneath the surface.",
+   "fullText": "A sharp mind and a need for quiet go together in you.\nYour gift:\n- Analysis\n- Intuition\nYour challenge:\n- Keeping things to yourself\n- Mistrust\nTry this:\n- Share one thought a day with someone close"
+  },
+  "8": {
+   "title": "Born on day 8: The manager",
+   "oneLiner": "You have a head for business and big plans.",
+   "fullText": "You see what is possible and what it costs.\nYour gift:\n- Judgement\n- Stamina\nYour challenge:\n- Pride\n- Pressure on yourself\nTry this:\n- Celebrate a result before the next goal"
+  },
+  "9": {
+   "title": "Born on day 9: The humanitarian",
+   "oneLiner": "You are broad-minded and generous.",
+   "fullText": "You feel at home with many kinds of people.\nYour gift:\n- Compassion\n- Imagination\nYour challenge:\n- Holding on\n- Disappointment\nTry this:\n- Finish and give away"
+  },
+  "10": {
+   "title": "Born on day 10: The restarter",
+   "oneLiner": "You get up again and begin anew.",
+   "fullText": "The strength of one, with a second wind.\nYour gift:\n- Independence\n- Confidence\nYour challenge:\n- Going it alone\n- Dominance\nTry this:\n- Thank the people who helped you up"
+  },
+  "11": {
+   "title": "Born on day 11: The visionary",
+   "oneLiner": "You are intuitive and idealistic.",
+   "fullText": "You inspire others when you trust yourself.\nYour gift:\n- Insight\n- Sensitivity\nYour challenge:\n- Nerves\n- Extremes\nTry this:\n- Keep a calm evening routine"
+  },
+  "12": {
+   "title": "Born on day 12: The artist of life",
+   "oneLiner": "You make ordinary things lively.",
+   "fullText": "Creativity meets a practical side.\nYour gift:\n- Charm\n- A gift for form\nYour challenge:\n- Moodiness\n- Too many interests\nTry this:\n- Choose the project that still excites you after a week"
+  },
+  "13": {
+   "title": "Born on day 13: The patient worker",
+   "oneLiner": "You turn effort into something solid.",
+   "fullText": "Results come through steady work, and they stay.\nYour gift:\n- Endurance\n- Method\nYour challenge:\n- Putting things off\n- Feeling held back\nTry this:\n- Do the dull part first, for ten minutes"
+  },
+  "14": {
+   "title": "Born on day 14: The balancer",
+   "oneLiner": "You love change and need moderation.",
+   "fullText": "You learn from experience, all kinds of it.\nYour gift:\n- Adaptability\n- Courage\nYour challenge:\n- Excess\n- Broken plans\nTry this:\n- Keep one habit through every change"
+  },
+  "15": {
+   "title": "Born on day 15: The harmoniser",
+   "oneLiner": "You draw people with warmth and talent.",
+   "fullText": "Family, art and freedom all call you.\nYour gift:\n- Generosity\n- Learning by watching\nYour challenge:\n- Giving in\n- Stubborn love\nTry this:\n- Say no kindly and early"
+  },
+  "16": {
+   "title": "Born on day 16: The searcher",
+   "oneLiner": "You look for what is real.",
+   "fullText": "Setbacks make you deeper and wiser.\nYour gift:\n- Inner strength\n- Intuition\nYour challenge:\n- Isolation\n- Pride\nTry this:\n- Ask for help sooner than you want to"
+  },
+  "17": {
+   "title": "Born on day 17: The ambitious one",
+   "oneLiner": "You think big and trust your own judgement.",
+   "fullText": "You handle large tasks and like to see results.\nYour gift:\n- Vision\n- Business sense\nYour challenge:\n- Extremes\n- Overconfidence\nTry this:\n- Check the figures with someone cautious"
+  },
+  "18": {
+   "title": "Born on day 18: The leader with a heart",
+   "oneLiner": "You organise well and care about people.",
+   "fullText": "You do best when your work serves others.\nYour gift:\n- Efficiency\n- Wisdom\nYour challenge:\n- Bitterness when unappreciated\n- Control\nTry this:\n- Forgive an old story"
+  },
+  "19": {
+   "title": "Born on day 19: The self-made one",
+   "oneLiner": "You stand on your own feet.",
+   "fullText": "You learn independence, and later how to share it.\nYour gift:\n- Willpower\n- Originality\nYour challenge:\n- Refusing help\n- Loneliness\nTry this:\n- Accept a favour without paying it back at once"
+  },
+  "20": {
+   "title": "Born on day 20: The sensitive one",
+   "oneLiner": "You feel what is in the air.",
+   "fullText": "Beauty and harmony are not decoration for you, you need them.\nYour gift:\n- Awareness\n- Kindness\nYour challenge:\n- Hurt feelings\n- Hesitation\nTry this:\n- Write down your view before you ask for others'"
+  },
+  "21": {
+   "title": "Born on day 21: The lucky talker",
+   "oneLiner": "You are creative, social and full of ideas.",
+   "fullText": "Success comes through people.\nYour gift:\n- Expression\n- Enthusiasm\nYour challenge:\n- Nervous energy\n- Half-finished work\nTry this:\n- Put a date on your best idea"
+  },
+  "22": {
+   "title": "Born on day 22: The organiser",
+   "oneLiner": "You can build something large.",
+   "fullText": "Practical sense and vision meet in you.\nYour gift:\n- Reliability\n- Scale\nYour challenge:\n- Tension\n- Fear of your own ambition\nTry this:\n- Make the first piece this week"
+  },
+  "23": {
+   "title": "Born on day 23: The free thinker",
+   "oneLiner": "You learn fast and get along with everyone.",
+   "fullText": "Variety keeps you healthy.\nYour gift:\n- Versatility\n- Wit\nYour challenge:\n- Impatience\n- Shortcuts\nTry this:\n- Rest before you are tired"
+  },
+  "24": {
+   "title": "Born on day 24: The faithful one",
+   "oneLiner": "You hold family and friends together.",
+   "fullText": "You show love with deeds.\nYour gift:\n- Balance\n- Devotion\nYour challenge:\n- Drama\n- Self-pity\nTry this:\n- Let others look after you for a day"
+  },
+  "25": {
+   "title": "Born on day 25: The quiet expert",
+   "oneLiner": "You think clearly and see details.",
+   "fullText": "Knowledge gathers in you until it becomes wisdom.\nYour gift:\n- Research\n- Intuition\nYour challenge:\n- Criticism\n- Closing off\nTry this:\n- Tell people what you feel, not only what you found"
+  },
+  "26": {
+   "title": "Born on day 26: The capable carer",
+   "oneLiner": "You combine money sense with kindness.",
+   "fullText": "You build security for the people you love.\nYour gift:\n- Management\n- Diplomacy\nYour challenge:\n- Living in the past\n- Doing too much\nTry this:\n- Hand over one duty"
+  },
+  "27": {
+   "title": "Born on day 27: The wise leader",
+   "oneLiner": "You understand people and want to do good.",
+   "fullText": "Others follow you because you are fair.\nYour gift:\n- Breadth\n- Leadership\nYour challenge:\n- Hiding feelings\n- Being let down\nTry this:\n- Tell someone you trust what worries you"
+  },
+  "28": {
+   "title": "Born on day 28: The independent partner",
+   "oneLiner": "You lead best with others beside you.",
+   "fullText": "Willpower joined with cooperation.\nYour gift:\n- Initiative\n- Persuasion\nYour challenge:\n- Drama\n- Needing praise\nTry this:\n- Praise others first"
+  },
+  "29": {
+   "title": "Born on day 29: The inspired one",
+   "oneLiner": "You think in pictures and feel strongly.",
+   "fullText": "High ideals and deep intuition guide you.\nYour gift:\n- Inspiration\n- Spiritual depth\nYour challenge:\n- Swings between extremes\n- Self-doubt\nTry this:\n- Keep your feet on the ground with simple tasks"
+  },
+  "30": {
+   "title": "Born on day 30: The expressive one",
+   "oneLiner": "You touch people with words and warmth.",
+   "fullText": "Imagination is your home.\nYour gift:\n- Charm\n- Creativity\nYour challenge:\n- Superficial talk\n- Scattered effort\nTry this:\n- Go deeper with fewer people"
+  },
+  "31": {
+   "title": "Born on day 31: The practical creator",
+   "oneLiner": "You make ideas usable.",
+   "fullText": "Hard work and imagination together take you far.\nYour gift:\n- Method\n- Loyalty\nYour challenge:\n- Rigidity\n- Taking work home\nTry this:\n- Travel somewhere without a plan"
+  }
+ },
+ "karmicLessons": {
+  "1": {
+   "title": "Karmic Lesson 1: Standing up for yourself",
+   "oneLiner": "The number 1 is missing from your name.",
+   "fullText": "You are learning to trust your own will.\nHow it shows:\n- You wait for permission\n- You find it hard to say no\nWhat it asks of you:\n- Initiative\n- Confidence\nA first step:\n- Decide one thing a day without asking"
+  },
+  "2": {
+   "title": "Karmic Lesson 2: Patience with others",
+   "oneLiner": "The number 2 is missing from your name.",
+   "fullText": "You are learning tact and cooperation.\nHow it shows:\n- Impatience\n- Overlooking feelings\nWhat it asks of you:\n- Listening\n- Attention to detail\nA first step:\n- Let the other person finish the sentence"
+  },
+  "3": {
+   "title": "Karmic Lesson 3: Speaking up",
+   "oneLiner": "The number 3 is missing from your name.",
+   "fullText": "You are learning to express yourself.\nHow it shows:\n- Being too hard on yourself\n- Holding back\nWhat it asks of you:\n- Joy\n- Imagination\nA first step:\n- Say or write something personal each week"
+  },
+  "4": {
+   "title": "Karmic Lesson 4: Order and discipline",
+   "oneLiner": "The number 4 is missing from your name.",
+   "fullText": "You are learning to build a foundation.\nHow it shows:\n- Disorder\n- Giving up when it gets slow\nWhat it asks of you:\n- Method\n- Perseverance\nA first step:\n- Keep one small routine for a month"
+  },
+  "5": {
+   "title": "Karmic Lesson 5: Welcoming change",
+   "oneLiner": "The number 5 is missing from your name.",
+   "fullText": "You are learning to trust life's movement.\nHow it shows:\n- Fear of the new\n- Clinging to habits\nWhat it asks of you:\n- Courage\n- Flexibility\nA first step:\n- Do one familiar thing in a new way"
+  },
+  "6": {
+   "title": "Karmic Lesson 6: Commitment",
+   "oneLiner": "The number 6 is missing from your name.",
+   "fullText": "You are learning to take and share responsibility.\nHow it shows:\n- Avoiding close ties\n- Leaving duties to others\nWhat it asks of you:\n- Care\n- Loyalty\nA first step:\n- Keep one promise carefully"
+  },
+  "7": {
+   "title": "Karmic Lesson 7: Going deeper",
+   "oneLiner": "The number 7 is missing from your name.",
+   "fullText": "You are learning to look inward.\nHow it shows:\n- Staying on the surface\n- Relying on others' opinions\nWhat it asks of you:\n- Study\n- Reflection\nA first step:\n- Give one subject your full attention"
+  },
+  "8": {
+   "title": "Karmic Lesson 8: Handling money and power",
+   "oneLiner": "The number 8 is missing from your name.",
+   "fullText": "You are learning to manage resources.\nHow it shows:\n- Careless spending, or fear of money\n- Trouble with authority\nWhat it asks of you:\n- Realism\n- Balance\nA first step:\n- Write down what you spend for a month"
+  },
+  "9": {
+   "title": "Karmic Lesson 9: Compassion",
+   "oneLiner": "The number 9 is missing from your name.",
+   "fullText": "You are learning to see beyond yourself.\nHow it shows:\n- Impatience with other people's troubles\n- Narrow goals\nWhat it asks of you:\n- Generosity\n- Understanding\nA first step:\n- Do something useful for a stranger"
+  }
+ },
+ "karmicDebt": {
+  "13": {
+   "title": "Karmic Debt 13: Steady work (13/4)",
+   "oneLiner": "Effort seems to take longer for you, and it counts.",
+   "fullText": "Tradition links 13 with learning focus and honest work. Take it as a theme to think about, not a punishment.\nHow it may feel:\n- Obstacles on the way\n- Projects that need a second try\nThe hard side:\n- Shortcuts\n- Giving up just before the end\nThe way through:\n- Work in small regular steps\n- Keep your surroundings in order"
+  },
+  "14": {
+   "title": "Karmic Debt 14: Freedom with limits (14/5)",
+   "oneLiner": "Freedom needs a frame to be enjoyed.",
+   "fullText": "Tradition links 14 with learning moderation amid constant change.\nHow it may feel:\n- Sudden turns\n- Plans that must be remade\nThe hard side:\n- Excess\n- Running from feelings\nThe way through:\n- Set limits yourself, before life does\n- Stay true to one goal"
+  },
+  "16": {
+   "title": "Karmic Debt 16: Rebuilding (16/7)",
+   "oneLiner": "What falls away makes room for something truer.",
+   "fullText": "Tradition links 16 with letting go of pride and starting again from the inside.\nHow it may feel:\n- Breaks that change your direction\n- Deep questions\nThe hard side:\n- Isolation\n- Holding on to an image\nThe way through:\n- Accept help\n- Build on what is real"
+  },
+  "19": {
+   "title": "Karmic Debt 19: Independence that shares (19/1)",
+   "oneLiner": "You stand alone well, and learn that you need not.",
+   "fullText": "Tradition links 19 with the right use of strength.\nHow it may feel:\n- Having to solve things yourself\n- Late help\nThe hard side:\n- Refusing support\n- Going too far to win\nThe way through:\n- Ask\n- Use your strength for others as well"
+  }
+ },
+ "attitude": {
+  "1": {
+   "title": "Attitude 1: I'll do it",
+   "oneLiner": "You step forward and act.",
+   "fullText": "You meet life with drive.\nYour first reaction:\n- Taking charge\n- Speaking plainly\nIn a bad moment:\n- Snapping\n- Not asking\nGood to know:\n- People follow more gladly when you explain"
+  },
+  "2": {
+   "title": "Attitude 2: Let's do it together",
+   "oneLiner": "You look at how others feel first.",
+   "fullText": "You meet life with care.\nYour first reaction:\n- Calming\n- Cooperating\nIn a bad moment:\n- Sulking\n- Hiding hurt\nGood to know:\n- Tell people when something is too much"
+  },
+  "3": {
+   "title": "Attitude 3: Let's enjoy it",
+   "oneLiner": "You find a joke and a new idea.",
+   "fullText": "You meet life with humour.\nYour first reaction:\n- Cheering up\n- Improvising\nIn a bad moment:\n- Exaggerating\n- Chattering\nGood to know:\n- Serious moments want your quiet side"
+  },
+  "4": {
+   "title": "Attitude 4: Let's plan it",
+   "oneLiner": "You ask how, when and who.",
+   "fullText": "You meet life with method.\nYour first reaction:\n- Organising\n- Checking facts\nIn a bad moment:\n- Worry\n- Saying no at once\nGood to know:\n- Not everything needs a list"
+  },
+  "5": {
+   "title": "Attitude 5: Let's try it",
+   "oneLiner": "You jump in and see what happens.",
+   "fullText": "You meet life with curiosity.\nYour first reaction:\n- Adapting\n- Daring\nIn a bad moment:\n- Restlessness\n- Drama\nGood to know:\n- Pause for one breath before you answer"
+  },
+  "6": {
+   "title": "Attitude 6: Who needs me?",
+   "oneLiner": "You look after people first.",
+   "fullText": "You meet life with responsibility.\nYour first reaction:\n- Helping\n- Making it nice\nIn a bad moment:\n- Bossiness\n- Martyrdom\nGood to know:\n- Some problems belong to others"
+  },
+  "7": {
+   "title": "Attitude 7: Let me think",
+   "oneLiner": "You observe before you speak.",
+   "fullText": "You meet life with questions.\nYour first reaction:\n- Analysing\n- Keeping calm\nIn a bad moment:\n- Silence\n- Sarcasm\nGood to know:\n- Tell people you are thinking, not angry"
+  },
+  "8": {
+   "title": "Attitude 8: What's the goal?",
+   "oneLiner": "You look for the result.",
+   "fullText": "You meet life with purpose.\nYour first reaction:\n- Deciding\n- Taking responsibility\nIn a bad moment:\n- Bluntness\n- Pressure\nGood to know:\n- Kind words cost you nothing"
+  },
+  "9": {
+   "title": "Attitude 9: How can we make it better?",
+   "oneLiner": "You see the larger picture.",
+   "fullText": "You meet life with an open heart.\nYour first reaction:\n- Understanding\n- Leading naturally\nIn a bad moment:\n- Pity\n- Old wounds\nGood to know:\n- Let others help you too"
+  }
+ },
+ "maturity": {
+  "1": {
+   "title": "Maturity 1: Your own way",
+   "oneLiner": "Later in life you become more independent.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Courage\n- Self-reliance\nWhat may hold you back:\n- Stubborn solitude\nPrepare now:\n- Practise deciding alone"
+  },
+  "2": {
+   "title": "Maturity 2: Peace with people",
+   "oneLiner": "Later in life relationships become your wealth.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Patience\n- Diplomacy\nWhat may hold you back:\n- Too much giving in\nPrepare now:\n- Care for the friendships you have"
+  },
+  "3": {
+   "title": "Maturity 3: Joy in expression",
+   "oneLiner": "Later in life you become freer and more playful.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Creativity\n- Warmth\nWhat may hold you back:\n- Scattered interests\nPrepare now:\n- Start the hobby you postponed"
+  },
+  "4": {
+   "title": "Maturity 4: Something solid",
+   "oneLiner": "Later in life you value order and craft.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Steadiness\n- Skill\nWhat may hold you back:\n- Rigidity\nPrepare now:\n- Look after health and savings"
+  },
+  "5": {
+   "title": "Maturity 5: New horizons",
+   "oneLiner": "Later in life you want movement.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Freedom\n- Curiosity\nWhat may hold you back:\n- Restlessness\nPrepare now:\n- Learn a language or travel"
+  },
+  "6": {
+   "title": "Maturity 6: Home and care",
+   "oneLiner": "Later in life family and community come first.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Wisdom in love\n- Service\nWhat may hold you back:\n- Meddling\nPrepare now:\n- Mend a family tie"
+  },
+  "7": {
+   "title": "Maturity 7: Inner wisdom",
+   "oneLiner": "Later in life you seek quiet and understanding.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Insight\n- Calm\nWhat may hold you back:\n- Withdrawal\nPrepare now:\n- Read, reflect, stay in touch"
+  },
+  "8": {
+   "title": "Maturity 8: Influence",
+   "oneLiner": "Later in life your achievements show.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Authority\n- Security\nWhat may hold you back:\n- Hardness\nPrepare now:\n- Learn how money works"
+  },
+  "9": {
+   "title": "Maturity 9: Giving back",
+   "oneLiner": "Later in life you think of the wider world.",
+   "fullText": "From middle age this number is said to grow stronger.\nWhat grows with the years:\n- Generosity\n- Perspective\nWhat may hold you back:\n- Regret\nPrepare now:\n- Find a cause you like"
+  }
+ },
+ "rationalThought": {
+  "1": {
+   "title": "Rational Thought 1: Original",
+   "oneLiner": "You want your own solution.",
+   "fullText": "You think forward and fast.\nHow you think best:\n- Alone, with a clear aim\nYour blind spot:\n- Ignoring what already works\nHelpful habit:\n- Look for an example before you invent"
+  },
+  "2": {
+   "title": "Rational Thought 2: Careful",
+   "oneLiner": "You weigh and compare.",
+   "fullText": "You think by talking it through.\nHow you think best:\n- With someone you trust\nYour blind spot:\n- Never deciding\nHelpful habit:\n- Set a time to decide"
+  },
+  "3": {
+   "title": "Rational Thought 3: Imaginative",
+   "oneLiner": "You think in pictures and stories.",
+   "fullText": "Ideas jump, and often land well.\nHow you think best:\n- With pen and paper\nYour blind spot:\n- Losing the thread\nHelpful habit:\n- Write the main point on top"
+  },
+  "4": {
+   "title": "Rational Thought 4: Systematic",
+   "oneLiner": "You think in steps.",
+   "fullText": "You want facts in the right order.\nHow you think best:\n- With data and a quiet desk\nYour blind spot:\n- Missing the unusual answer\nHelpful habit:\n- Ask \"what if the opposite were true?\""
+  },
+  "5": {
+   "title": "Rational Thought 5: Quick",
+   "oneLiner": "You see many options at once.",
+   "fullText": "You think while moving.\nHow you think best:\n- On a walk or in a debate\nYour blind spot:\n- Deciding too fast\nHelpful habit:\n- Sleep on big choices"
+  },
+  "6": {
+   "title": "Rational Thought 6: Responsible",
+   "oneLiner": "You think of the people affected.",
+   "fullText": "You look for a fair solution.\nHow you think best:\n- When you know who it helps\nYour blind spot:\n- Feeling guilty about sensible choices\nHelpful habit:\n- Separate the fact from the feeling"
+  },
+  "7": {
+   "title": "Rational Thought 7: Analytical",
+   "oneLiner": "You go to the root.",
+   "fullText": "You need time and silence.\nHow you think best:\n- Alone, with the sources\nYour blind spot:\n- Thinking in circles\nHelpful habit:\n- Stop when you know enough"
+  },
+  "8": {
+   "title": "Rational Thought 8: Strategic",
+   "oneLiner": "You think about cost and effect.",
+   "fullText": "You see the whole board.\nHow you think best:\n- With numbers and a deadline\nYour blind spot:\n- Forgetting feelings\nHelpful habit:\n- Ask who might object, and why"
+  },
+  "9": {
+   "title": "Rational Thought 9: Broad",
+   "oneLiner": "You see the big picture.",
+   "fullText": "You connect distant things.\nHow you think best:\n- When there is a purpose\nYour blind spot:\n- Skipping the details\nHelpful habit:\n- Let someone check the small print"
+  }
+ },
+ "balance": {
+  "1": {
+   "title": "Balance 1: Lean on others",
+   "oneLiner": "You try to solve everything alone.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- A friend's advice\n- A clear next step\nWhat makes it worse:\n- Stubborn silence\nIn a crisis:\n- Tell one person what is going on"
+  },
+  "2": {
+   "title": "Balance 2: Stay calm",
+   "oneLiner": "You feel everything at once.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- A quiet talk\n- Compromise\nWhat makes it worse:\n- Overreacting\n- Pretending\nIn a crisis:\n- Wait an hour, then answer"
+  },
+  "3": {
+   "title": "Balance 3: Lighten up",
+   "oneLiner": "You get dramatic, or go silent.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- Humour\n- Creating something\nWhat makes it worse:\n- Emotional talk that goes in circles\nIn a crisis:\n- Work on a solution with someone cheerful"
+  },
+  "4": {
+   "title": "Balance 4: Loosen your grip",
+   "oneLiner": "You hold on to the plan.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- Seeing the other side\n- Fresh air\nWhat makes it worse:\n- Anger\n- Control\nIn a crisis:\n- Change one small thing"
+  },
+  "5": {
+   "title": "Balance 5: Face it",
+   "oneLiner": "You want to run.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- Exercise\n- Naming the problem\nWhat makes it worse:\n- Distraction\n- Excess\nIn a crisis:\n- Stay with it for ten minutes"
+  },
+  "6": {
+   "title": "Balance 6: Take your part, no more",
+   "oneLiner": "You carry everybody.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- Sharing the load\n- Friends\nWhat makes it worse:\n- Leaning too much, or not at all\nIn a crisis:\n- Ask \"is this mine to fix?\""
+  },
+  "7": {
+   "title": "Balance 7: Come out of hiding",
+   "oneLiner": "You retreat into your head.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- Time alone, with an end\n- A clear view\nWhat makes it worse:\n- Cutting off contact\nIn a crisis:\n- Call someone after you have thought"
+  },
+  "8": {
+   "title": "Balance 8: Use your strength wisely",
+   "oneLiner": "You push harder.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- Creative solutions\n- Fairness\nWhat makes it worse:\n- Forcing people\nIn a crisis:\n- Win without a loser"
+  },
+  "9": {
+   "title": "Balance 9: Feel with others",
+   "oneLiner": "You think nobody understands.",
+   "fullText": "When life tips, this number points to what steadies you.\nWhat helps you:\n- Compassion\n- A wider view\nWhat makes it worse:\n- Bitterness\nIn a crisis:\n- Help someone else today"
+  }
+ },
+ "hiddenPassion": {
+  "1": {
+   "title": "Hidden Passion 1: To stand out",
+   "oneLiner": "You burn to be first and to do it your way.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You lead and achieve\n- You inspire courage\nWhen it takes over:\n- You compete with everyone\nGive it room:\n- Choose a challenge that is worth it"
+  },
+  "2": {
+   "title": "Hidden Passion 2: To belong",
+   "oneLiner": "You burn for warm, close relationships.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You create harmony\n- You notice the small things\nWhen it takes over:\n- You put up with too much\nGive it room:\n- Say what you need, gently and clearly"
+  },
+  "3": {
+   "title": "Hidden Passion 3: To shine",
+   "oneLiner": "You burn to express yourself.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You entertain and move people\nWhen it takes over:\n- You chase attention\nGive it room:\n- Give your talent a daily half-hour"
+  },
+  "4": {
+   "title": "Hidden Passion 4: To perfect",
+   "oneLiner": "You burn to build and put in order.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You create things that last\nWhen it takes over:\n- You cannot stop working\nGive it room:\n- Build something just for yourself"
+  },
+  "5": {
+   "title": "Hidden Passion 5: To experience",
+   "oneLiner": "You burn for freedom and variety.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You explore and bring back stories\nWhen it takes over:\n- You flee from every tie\nGive it room:\n- Plan regular small adventures"
+  },
+  "6": {
+   "title": "Hidden Passion 6: To care",
+   "oneLiner": "You burn to help and make things beautiful.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You hold a family or a team together\nWhen it takes over:\n- You live other people's lives\nGive it room:\n- Care for something that is only yours"
+  },
+  "7": {
+   "title": "Hidden Passion 7: To know",
+   "oneLiner": "You burn to understand.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You master a subject\nWhen it takes over:\n- You lose touch with people\nGive it room:\n- Study, then share"
+  },
+  "8": {
+   "title": "Hidden Passion 8: To succeed",
+   "oneLiner": "You burn for achievement.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You build wealth and influence fairly\nWhen it takes over:\n- You never have enough\nGive it room:\n- Set a goal that is not about money"
+  },
+  "9": {
+   "title": "Hidden Passion 9: To give",
+   "oneLiner": "You burn to do good.",
+   "fullText": "This number appears most often in your name, so its drive runs strongly in you.\nWhen it is well used:\n- You comfort and inspire many\nWhen it takes over:\n- You forget yourself\nGive it room:\n- Start with the people close by"
+  }
+ },
+ "pinnacles": {
+  "1": {
+   "title": "Pinnacle 1: Learning to lead",
+   "oneLiner": "A stretch of life about independence.",
+   "fullText": "You are asked to rely on yourself.\nWhat tends to happen:\n- New beginnings\n- Standing alone at times\nWhat may be hard:\n- Loneliness\n- Friction\nMake the most of it:\n- Trust your ideas and keep good company"
+  },
+  "2": {
+   "title": "Pinnacle 2: Learning to share",
+   "oneLiner": "A stretch of life about relationships.",
+   "fullText": "Progress comes through other people.\nWhat tends to happen:\n- Partnerships\n- Slow growth\nWhat may be hard:\n- Sensitivity\n- Waiting\nMake the most of it:\n- Be patient, and stay yourself"
+  },
+  "3": {
+   "title": "Pinnacle 3: Learning to create",
+   "oneLiner": "A stretch of life about expression.",
+   "fullText": "Talents want to be seen.\nWhat tends to happen:\n- Friends, art, travel\nWhat may be hard:\n- Distraction\nMake the most of it:\n- Take your gift seriously"
+  },
+  "4": {
+   "title": "Pinnacle 4: Laying foundations",
+   "oneLiner": "A stretch of life about work.",
+   "fullText": "You build what will carry you later.\nWhat tends to happen:\n- Duties\n- Health and money come into focus\nWhat may be hard:\n- Fatigue\n- Limits\nMake the most of it:\n- Go step by step and look after your body"
+  },
+  "5": {
+   "title": "Pinnacle 5: Living with change",
+   "oneLiner": "A stretch of life about freedom.",
+   "fullText": "Little stays the way it was.\nWhat tends to happen:\n- Moves, new work, new people\nWhat may be hard:\n- Instability\nMake the most of it:\n- Stay flexible, keep a few anchors"
+  },
+  "6": {
+   "title": "Pinnacle 6: Home and duty",
+   "oneLiner": "A stretch of life about family.",
+   "fullText": "People count on you.\nWhat tends to happen:\n- Marriage, children, care\nWhat may be hard:\n- Too much on your shoulders\nMake the most of it:\n- Share the work and enjoy the love"
+  },
+  "7": {
+   "title": "Pinnacle 7: Going inward",
+   "oneLiner": "A stretch of life about learning.",
+   "fullText": "Quality counts more than quantity.\nWhat tends to happen:\n- Study\n- Time alone\n- Inner growth\nWhat may be hard:\n- Isolation\nMake the most of it:\n- Go deep, and keep a door open"
+  },
+  "8": {
+   "title": "Pinnacle 8: Harvest and power",
+   "oneLiner": "A stretch of life about achievement.",
+   "fullText": "Your work can bear fruit.\nWhat tends to happen:\n- Career, money, responsibility\nWhat may be hard:\n- Pressure\nMake the most of it:\n- Be fair, and keep your balance"
+  },
+  "9": {
+   "title": "Pinnacle 9: Completion",
+   "oneLiner": "A stretch of life about giving and letting go.",
+   "fullText": "You see further than yourself.\nWhat tends to happen:\n- Farewells\n- Generosity\n- Art\nWhat may be hard:\n- Loss\nMake the most of it:\n- Let go with gratitude"
+  }
+ },
+ "challenges": {
+  "0": {
+   "title": "Challenge 0: All or none",
+   "oneLiner": "You meet every kind of challenge, or none in particular.",
+   "fullText": "Tradition says you are free to choose what to work on.\nHow it shows:\n- Many small tests\n- No single weak spot\nWhat it teaches:\n- Knowing yourself\nPractise:\n- Choose one habit to improve"
+  },
+  "1": {
+   "title": "Challenge 1: Standing firm",
+   "oneLiner": "You learn to assert yourself.",
+   "fullText": "Others may try to decide for you.\nHow it shows:\n- Pleasing people\n- Anger that comes late\nWhat it teaches:\n- Self-respect\nPractise:\n- State your view calmly"
+  },
+  "2": {
+   "title": "Challenge 2: Not taking it personally",
+   "oneLiner": "You learn to handle sensitivity.",
+   "fullText": "Other people's opinions weigh a lot.\nHow it shows:\n- Fear of conflict\n- Hurt\nWhat it teaches:\n- Inner calm\nPractise:\n- Check what was really meant"
+  },
+  "3": {
+   "title": "Challenge 3: Daring to express",
+   "oneLiner": "You learn to silence the inner critic.",
+   "fullText": "You hide what you could give.\nHow it shows:\n- Joking instead of telling\n- Self-criticism\nWhat it teaches:\n- Confidence\nPractise:\n- Show something unfinished"
+  },
+  "4": {
+   "title": "Challenge 4: Finding the right order",
+   "oneLiner": "You learn discipline without rigidity.",
+   "fullText": "Either too little order, or too much.\nHow it shows:\n- Disorder\n- Stubbornness\nWhat it teaches:\n- Patience\nPractise:\n- Plan the week, then adjust it"
+  },
+  "5": {
+   "title": "Challenge 5: Freedom without flight",
+   "oneLiner": "You learn to use freedom well.",
+   "fullText": "You want everything at once.\nHow it shows:\n- Impulsiveness\n- Fear of commitment\nWhat it teaches:\n- Moderation\nPractise:\n- Finish before you move on"
+  },
+  "6": {
+   "title": "Challenge 6: Loving without controlling",
+   "oneLiner": "You learn to accept people as they are.",
+   "fullText": "Your ideals are high.\nHow it shows:\n- Perfectionism\n- Giving too much\nWhat it teaches:\n- Acceptance\nPractise:\n- Let someone do it their way"
+  },
+  "7": {
+   "title": "Challenge 7: Trusting",
+   "oneLiner": "You learn to believe in what you cannot prove.",
+   "fullText": "You keep people at a distance.\nHow it shows:\n- Doubt\n- Isolation\nWhat it teaches:\n- Faith\n- Openness\nPractise:\n- Tell one person something real"
+  },
+  "8": {
+   "title": "Challenge 8: Money in its place",
+   "oneLiner": "You learn a healthy attitude to power and money.",
+   "fullText": "They seem to be everything, or nothing.\nHow it shows:\n- Greed or fear\n- Power struggles\nWhat it teaches:\n- Balance\nPractise:\n- Decide what is enough"
+  },
+  "9": {
+   "title": "Challenge 9: Letting go",
+   "oneLiner": "You learn compassion and forgiveness.",
+   "fullText": "It is hard to say goodbye.\nHow it shows:\n- Resentment\n- Pride\nWhat it teaches:\n- A wide heart\nPractise:\n- Forgive in writing, even if you do not send it"
+  }
+ },
+ "personalMonth": {
+  "1": {
+   "title": "Personal Month 1: Begin",
+   "oneLiner": "A month to start something.",
+   "fullText": "Energy rises and ideas want action.\nGood for:\n- New projects\n- First calls\nTake care with:\n- Impatience\nTip:\n- Take the first step in the first week"
+  },
+  "2": {
+   "title": "Personal Month 2: Wait and connect",
+   "oneLiner": "A month for people and patience.",
+   "fullText": "Things ripen quietly.\nGood for:\n- Talks\n- Teamwork\nTake care with:\n- Oversensitivity\nTip:\n- Listen twice, speak once"
+  },
+  "3": {
+   "title": "Personal Month 3: Share",
+   "oneLiner": "A month for creativity and friends.",
+   "fullText": "Words flow.\nGood for:\n- Writing, parties, presentations\nTake care with:\n- Overspending\nTip:\n- Say yes to an invitation"
+  },
+  "4": {
+   "title": "Personal Month 4: Get it done",
+   "oneLiner": "A month for work and order.",
+   "fullText": "Steady effort pays.\nGood for:\n- Paperwork\n- Health checks\n- Repairs\nTake care with:\n- Tiredness\nTip:\n- Clear one pile"
+  },
+  "5": {
+   "title": "Personal Month 5: Move",
+   "oneLiner": "A month for change.",
+   "fullText": "Expect the unexpected.\nGood for:\n- Trips\n- Trying something new\nTake care with:\n- Hasty decisions\nTip:\n- Leave gaps in your calendar"
+  },
+  "6": {
+   "title": "Personal Month 6: Come home",
+   "oneLiner": "A month for family and love.",
+   "fullText": "People need a little of your time.\nGood for:\n- Visits\n- Decorating\n- Making up\nTake care with:\n- Taking on everything\nTip:\n- Cook for someone"
+  },
+  "7": {
+   "title": "Personal Month 7: Slow down",
+   "oneLiner": "A month for thinking.",
+   "fullText": "Quiet brings answers.\nGood for:\n- Study\n- Rest\nTake care with:\n- Forcing things\nTip:\n- Take a day off your phone"
+  },
+  "8": {
+   "title": "Personal Month 8: Harvest",
+   "oneLiner": "A month for money and results.",
+   "fullText": "Your effort shows.\nGood for:\n- Negotiating\n- Business\nTake care with:\n- Pushing too hard\nTip:\n- Ask for what you are worth"
+  },
+  "9": {
+   "title": "Personal Month 9: Finish",
+   "oneLiner": "A month to complete and clear.",
+   "fullText": "Make space for the next start.\nGood for:\n- Closing tasks\n- Giving away\nTake care with:\n- Beginning something big\nTip:\n- Tick off what is still open"
+  }
+ },
+ "personalDay": {
+  "1": {
+   "title": "Personal Day 1: Start",
+   "oneLiner": "Make the first move.",
+   "fullText": "A day with fresh energy.\nGood for:\n- Beginning\n- Deciding\nLess suited to:\n- Waiting for others\nToday:\n- Do the most important thing first"
+  },
+  "2": {
+   "title": "Personal Day 2: Cooperate",
+   "oneLiner": "Go gently.",
+   "fullText": "A day for people.\nGood for:\n- Talks\n- Teamwork\n- Details\nLess suited to:\n- Forcing a decision\nToday:\n- Really listen to one person"
+  },
+  "3": {
+   "title": "Personal Day 3: Express",
+   "oneLiner": "Talk, write, laugh.",
+   "fullText": "A light day full of ideas.\nGood for:\n- Creative work\n- Meeting friends\nLess suited to:\n- Long hours of deep focus\nToday:\n- Share an idea with someone"
+  },
+  "4": {
+   "title": "Personal Day 4: Work",
+   "oneLiner": "Put things in order.",
+   "fullText": "A day for steady effort.\nGood for:\n- Finishing\n- Tidying\n- Planning\nLess suited to:\n- Improvising\nToday:\n- Finish one task you have put off"
+  },
+  "5": {
+   "title": "Personal Day 5: Change",
+   "oneLiner": "Try something else.",
+   "fullText": "A lively day.\nGood for:\n- Short trips\n- New contacts\nLess suited to:\n- Strict schedules\nToday:\n- Take a different way home"
+  },
+  "6": {
+   "title": "Personal Day 6: Care",
+   "oneLiner": "Be there for your people.",
+   "fullText": "A warm day.\nGood for:\n- Family\n- Home\n- Making peace\nLess suited to:\n- Only thinking of work\nToday:\n- Call someone you love"
+  },
+  "7": {
+   "title": "Personal Day 7: Reflect",
+   "oneLiner": "Take it slowly.",
+   "fullText": "A quiet day.\nGood for:\n- Reading\n- Thinking\n- Resting\nLess suited to:\n- Noise and crowds\nToday:\n- Spend half an hour alone"
+  },
+  "8": {
+   "title": "Personal Day 8: Act",
+   "oneLiner": "Go for results.",
+   "fullText": "A strong day for practical matters.\nGood for:\n- Money\n- Meetings\n- Decisions\nLess suited to:\n- Daydreaming\nToday:\n- Settle one thing that has been open"
+  },
+  "9": {
+   "title": "Personal Day 9: Complete",
+   "oneLiner": "Finish and let go.",
+   "fullText": "A day to round things off.\nGood for:\n- Clearing out\n- Helping\n- Forgiving\nLess suited to:\n- Starting something new\nToday:\n- Let go of one thing you no longer need"
+  }
+ }
+}

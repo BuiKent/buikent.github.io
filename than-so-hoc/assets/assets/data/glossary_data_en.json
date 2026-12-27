@@ -1,0 +1,404 @@
+[
+ {
+  "key": "numerology_intro",
+  "term": "About numerology",
+  "aliases": [
+   "Numerology",
+   "Number meanings"
+  ],
+  "shortDef": "A symbolic system that reads your date of birth and your name as numbers, to help you think about yourself.",
+  "longDef": "What is numerology?\nNumerology treats numbers as symbols. Each number from 1 to 9 stands for a theme: beginnings, partnership, expression, work, freedom, care, depth, achievement and compassion. Your date of birth and the letters of your name are turned into numbers, and together they form a picture that is yours.\n\nEvery number has a bright side, when it is in balance, and a shadow side, when it is not. Reading both is more useful than asking whether a number is good or bad.\n\nWhere it comes from\nPeople have given numbers meaning for a very long time: in Babylon and Egypt, in the Hebrew tradition of gematria and in India. The system used here is usually linked to Pythagoras, the Greek philosopher who saw number as the order behind the world. The modern form, with a table of letters and names such as Life Path, took shape in the twentieth century.\n\nHow this app works\nThe app adds the digits of your date of birth and the values of the letters in your name, and reduces the sums to one digit. The master numbers 11, 22 and 33 are kept. Accents are removed first, so José counts as JOSE.\n\nWhat to use it for\nUse a reading as a question, not as an answer. If a line fits, ask yourself where you see it in your life. If it does not fit, leave it.\n\nWhat it is not\nNumerology has not been shown by science to predict anything. It cannot tell you whether to marry, invest or change treatment. For health, money and legal matters, ask someone qualified.",
+  "examples": [
+   "Life Path for 17 August 1992: 1+7+0+8+1+9+9+2 = 37, 3+7 = 10, 1+0 = 1."
+  ],
+  "level": "core"
+ },
+ {
+  "key": "life_path",
+  "term": "Life Path Number",
+  "aliases": [
+   "Life Path",
+   "Destiny path",
+   "Birth path"
+  ],
+  "shortDef": "The most important number in a chart. It comes from the full date of birth and describes the main theme of your life.",
+  "longDef": "The Life Path is the sum of all the digits in your date of birth, reduced to one digit. If 11, 22 or 33 appears on the way, it is kept as a master number.\n\nIt describes the road rather than the traveller: which lessons come back, which situations bring out your strength, and where you tend to get in your own way.\n\nRead it together with the Expression, which shows your tools, and the Soul Urge, which shows what you want.",
+  "examples": [
+   "17 August 1992: 1+7+0+8+1+9+9+2 = 37, 3+7 = 10, 1+0 = 1. The Life Path is 1."
+  ],
+  "level": "core"
+ },
+ {
+  "key": "expression",
+  "term": "Expression Number",
+  "aliases": [
+   "Destiny Number",
+   "Expression",
+   "Destiny"
+  ],
+  "shortDef": "The sum of all the letters in your full name. It shows your talents and the way you act in the world.",
+  "longDef": "Each letter has a value from 1 to 9. The Expression adds up every letter of the full name and reduces the sum.\n\nIf the Life Path is the road, the Expression is what you carry with you: abilities, style, the kind of work that suits you.\n\nUse the name you were given at birth for the basic reading. The name you use every day adds a shade of its own.",
+  "examples": [
+   "ANNA: 1+5+5+1 = 12, 1+2 = 3. The Expression is 3."
+  ],
+  "level": "core"
+ },
+ {
+  "key": "soul_urge",
+  "term": "Soul Urge Number",
+  "aliases": [
+   "Heart's Desire",
+   "Soul Urge",
+   "Soul number"
+  ],
+  "shortDef": "The sum of the vowels in your name. It shows what you long for inside.",
+  "longDef": "The Soul Urge uses only the vowels of the full name. It speaks about motives: what makes a day feel worthwhile, and what leaves you empty even when everything looks fine.\n\nOther people often do not see it. When the Soul Urge and the Expression are very different, you may be good at something that does not make you happy.",
+  "examples": [
+   "ANNA: the vowels A and A give 1+1 = 2. The Soul Urge is 2."
+  ],
+  "level": "core"
+ },
+ {
+  "key": "personality",
+  "term": "Personality Number",
+  "aliases": [
+   "Personality",
+   "Outer self"
+  ],
+  "shortDef": "The sum of the consonants in your name. It shows the first impression you make.",
+  "longDef": "The Personality uses only the consonants of the full name. It is the front door: what people see before they know you.\n\nIt is not a mask, but it is not the whole of you either. Comparing it with the Soul Urge explains many misunderstandings.",
+  "examples": [
+   "Soul Urge 2 with Personality 8: gentle inside, while others see someone tough."
+  ],
+  "level": "core"
+ },
+ {
+  "key": "birthday_number",
+  "term": "Birthday Number",
+  "aliases": [
+   "Birth day",
+   "Day of birth"
+  ],
+  "shortDef": "The day of the month you were born. It points to a talent that shows early.",
+  "longDef": "The day itself has a meaning from 1 to 31, and it can also be reduced to one digit. It colours the Life Path: two people with the same Life Path but different birthdays will live it differently.\n\nThink of it as a gift you were handed at the start. With practice it becomes a real strength.",
+  "examples": [
+   "Born on the 23rd: 2+3 = 5, a quick and curious side."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "attitude_number",
+  "term": "Attitude Number",
+  "aliases": [
+   "Attitude"
+  ],
+  "shortDef": "The sum of the day and month of birth. It shows how you react at first.",
+  "longDef": "The Attitude is the reflex: what you do in the first minute, before you have thought about it. It is also what new acquaintances notice.",
+  "examples": [
+   "17 August: 1+7+8 = 16, 1+6 = 7. First reaction: watch and think."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "maturity_number",
+  "term": "Maturity Number",
+  "aliases": [
+   "Maturity"
+  ],
+  "shortDef": "Life Path plus Expression. It shows what grows stronger from middle age.",
+  "longDef": "The Maturity number adds the Life Path and the Expression. Many readers say it becomes noticeable from about the age of 35 to 40, when what you are and what you can do come together.",
+  "examples": [
+   "Life Path 1 and Expression 7: 1+7 = 8."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "pythagorean_chart",
+  "term": "Pythagorean Chart",
+  "aliases": [
+   "Letter table",
+   "Pythagorean table"
+  ],
+  "shortDef": "The table that turns letters into numbers from 1 to 9.",
+  "longDef": "1: A J S\n2: B K T\n3: C L U\n4: D M V\n5: E N W\n6: F O X\n7: G P Y\n8: H Q Z\n9: I R\n\nAccents are removed before counting, so É counts as E and Đ as D.",
+  "examples": [
+   "ANH: A = 1, N = 5, H = 8, together 14, 1+4 = 5."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "personal_year",
+  "term": "Personal Year Number",
+  "aliases": [
+   "Personal Year",
+   "Year number"
+  ],
+  "shortDef": "The theme of the current year for you, in a cycle of nine.",
+  "longDef": "Add the digits of your day and month of birth to the digits of the current year, and reduce.\n\nThe cycle runs from 1, a beginning, to 9, a completion. Knowing where you are can help you choose between pushing and waiting. It does not say what will happen.",
+  "examples": [
+   "Born on 17 August, year 2025: 1+7+0+8+2+0+2+5 = 25, 2+5 = 7. A year for reflection."
+  ],
+  "level": "core"
+ },
+ {
+  "key": "karmic_debt",
+  "term": "Karmic Debt Numbers",
+  "aliases": [
+   "Karmic Debt",
+   "13/4",
+   "14/5",
+   "16/7",
+   "19/1"
+  ],
+  "shortDef": "The numbers 13, 14, 16 and 19, when they appear before the final digit.",
+  "longDef": "Some traditions say that these four sums point to a lesson that needs extra attention: 13 to steady work, 14 to moderation, 16 to humility, 19 to sharing your strength.\n\nYou do not have to believe in past lives to use them. Take them as themes, not as guilt.",
+  "examples": [
+   "A date of birth that adds up to 13 before becoming 4 is written 13/4."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "karmic_lessons",
+  "term": "Karmic Lessons",
+  "aliases": [
+   "Missing numbers"
+  ],
+  "shortDef": "The numbers from 1 to 9 that do not appear in your name.",
+  "longDef": "When no letter of your name has a certain value, that quality is said to need practice. Many people have two or three missing numbers, so this is nothing unusual.",
+  "examples": [
+   "A name that only contains 1, 3, 4, 5 and 7 lacks 2, 6, 8 and 9."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "master_numbers",
+  "term": "Master Numbers 11, 22 and 33",
+  "aliases": [
+   "Master Number",
+   "Eleven",
+   "Twenty-two",
+   "Thirty-three"
+  ],
+  "shortDef": "Double numbers that are kept as they are, because they carry more tension and more potential.",
+  "longDef": "11 is the intuitive, 22 the master builder, 33 the teacher. Each also contains its reduced number: 2, 4 and 6.\n\nA master number does not make anyone better. It is usually described as a stronger current that takes longer to learn to handle.",
+  "examples": [
+   "A sum of 29 becomes 2+9 = 11 and stays 11."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "rational_thought",
+  "term": "Rational Thought Number",
+  "aliases": [
+   "Rational Thought",
+   "Thinking style"
+  ],
+  "shortDef": "Shows how you think when something has to be solved.",
+  "longDef": "It combines the day of birth with the first name. One person draws a table, another talks it through, a third trusts a hunch. Knowing your own way, and that of the people you work with, saves a lot of arguments.",
+  "examples": [
+   "Number 4 wants facts in order; number 3 begins with a story."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "balance_number",
+  "term": "Balance Number",
+  "aliases": [
+   "Balance"
+  ],
+  "shortDef": "Suggests what helps you back to calm when life is hard.",
+  "longDef": "It comes from the initials of your name. Under pressure we repeat what we know: we go silent, we shout, we work too much. The Balance number names another way.",
+  "examples": [
+   "Balance 2: sitting down for a quiet talk helps more than winning the argument."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "passion_intensity",
+  "term": "Passion and Intensity",
+  "aliases": [
+   "Intensity Number",
+   "Passion Number"
+  ],
+  "shortDef": "Shows where you put the most energy.",
+  "longDef": "Count how often each number appears in your name. The more often, the stronger the theme. A number that appears very often is a strength that can also run too hot.",
+  "examples": [
+   "Many fives: travel, new people, change. Too little of it and you feel locked in."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "pinnacles",
+  "term": "Pinnacles",
+  "aliases": [
+   "Pinnacle Numbers",
+   "Four periods"
+  ],
+  "shortDef": "Four long periods of life, each with a theme for growth.",
+  "longDef": "The four Pinnacles are worked out from the day, month and year of birth. The first covers youth, the second and third the middle years, the fourth later life.\n\nA Pinnacle describes the climate, not the events. It tells you which clothes to pack.",
+  "examples": [
+   "A Pinnacle 2 brings many lessons about working and living with others."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "challenges",
+  "term": "Challenge Numbers",
+  "aliases": [
+   "Challenges",
+   "Four challenges"
+  ],
+  "shortDef": "Four tests that run alongside the Pinnacles.",
+  "longDef": "Challenges come from the differences between the parts of your date of birth. They point to the skill that a period of life asks you to learn. A Challenge can also be 0, which leaves the choice to you.",
+  "examples": [
+   "Challenge 5: learning discipline while loving freedom."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "personal_month",
+  "term": "Personal Month Number",
+  "aliases": [
+   "Personal Month"
+  ],
+  "shortDef": "The theme of a month inside your Personal Year.",
+  "longDef": "Add the number of the month to your Personal Year and reduce. It is a smaller wave on top of the larger one.",
+  "examples": [
+   "Personal Year 7 in October (10 is 1): 7+1 = 8, a good month for practical matters in a quiet year."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "personal_day",
+  "term": "Personal Day Number",
+  "aliases": [
+   "Personal Day"
+  ],
+  "shortDef": "The theme of a single day.",
+  "longDef": "Add the day of the month to your Personal Month and reduce. Use it lightly, as a small suggestion for the morning.",
+  "examples": [
+   "A day 5 inside a month 4: a good moment to try a new way of doing the same work."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "hidden_passion",
+  "term": "Hidden Passion Number",
+  "aliases": [
+   "Hidden Passion",
+   "Most frequent number"
+  ],
+  "shortDef": "The number that appears most often in your name.",
+  "longDef": "It shows an inner drive that other people may not know about. Two numbers can share first place. Used well it gives you energy; left alone it can run your life.",
+  "examples": [
+   "Four letters worth 5: always looking for the next experience."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "subconscious_self",
+  "term": "Subconscious Self Number",
+  "aliases": [
+   "Subconscious Self"
+  ],
+  "shortDef": "How many different numbers your name contains.",
+  "longDef": "Count the different values from 1 to 9 in your name. The more there are, the more ways you are said to have of dealing with a surprise.",
+  "examples": [
+   "A name with 1, 2, 3, 4, 5, 7 and 9 gives 7."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "cornerstone",
+  "term": "Cornerstone",
+  "aliases": [
+   "First letter"
+  ],
+  "shortDef": "The first letter of your first name. It shows how you begin things.",
+  "longDef": "Some start with a plan, others jump in. The first letter is said to show your way of meeting something new.",
+  "examples": [
+   "Maria begins with M, which is 4: step by step."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "capstone",
+  "term": "Capstone",
+  "aliases": [
+   "Last letter"
+  ],
+  "shortDef": "The last letter of your first name. It shows how you finish things.",
+  "longDef": "Together with the Cornerstone it describes a whole arc: how you start and how you bring something to an end.",
+  "examples": [
+   "Thomas ends with S, which is 1: finishing in your own way."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "first_vowel",
+  "term": "First Vowel",
+  "aliases": [
+   "First vowel of the name"
+  ],
+  "shortDef": "The first vowel of your first name. It shows your first inner response.",
+  "longDef": "A acts, E is curious, I feels with others, O takes responsibility, U looks for the pleasant side. This is about the moment before you think.",
+  "examples": [
+   "Anna: the first vowel is A, an independent first response."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "bridge_numbers",
+  "term": "Bridge Numbers",
+  "aliases": [
+   "Bridge"
+  ],
+  "shortDef": "The difference between two main numbers. It shows how to bring them together.",
+  "longDef": "When two of your numbers pull in different directions, their difference suggests what can join them. A Bridge of 0 means they already work together.",
+  "examples": [
+   "Life Path 7 and Expression 3: 7-3 = 4. Order and routine help you share what you know."
+  ],
+  "level": "advanced"
+ },
+ {
+  "key": "period_cycles",
+  "term": "Period Cycles",
+  "aliases": [
+   "Life Cycles",
+   "Three periods"
+  ],
+  "shortDef": "Three large periods, taken from the month, day and year of birth.",
+  "longDef": "The month colours the early years, the day the middle of life, the year the later part. The change from one to the next is gradual.",
+  "examples": [
+   "Born in August: an early period under the number 8, with responsibility from a young age."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "essence_transit",
+  "term": "Essence and Transits",
+  "aliases": [
+   "Essence",
+   "Transit letters"
+  ],
+  "shortDef": "Yearly influences taken from the letters of your name.",
+  "longDef": "Each letter is active for as many years as its value: A for one year, G for seven. The first, middle and last names run side by side, and their sum for a given year is called the Essence. It is one of the more detailed methods, for people who enjoy the subject.",
+  "examples": [
+   "A first name that begins with M (4) is under that letter for the first four years."
+  ],
+  "level": "deep"
+ },
+ {
+  "key": "habit_challenge",
+  "term": "Habit Challenge Number",
+  "aliases": [
+   "Security Number"
+  ],
+  "shortDef": "The number of letters in your full name, reduced.",
+  "longDef": "It is said to show the habit you fall back on when you feel unsure. Noticing the habit is already half of changing it.",
+  "examples": [
+   "A full name with 13 letters: 1+3 = 4. Learning to be orderly without becoming rigid."
+  ],
+  "level": "advanced"
+ }
+]

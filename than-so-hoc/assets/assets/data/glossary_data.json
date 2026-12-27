@@ -277,7 +277,7 @@
     "key": "pinnacles",
     "term": "Các Chỉ số Đỉnh / Chặng (Pinnacles)",
     "aliases": [
-      "Đỉnh số học",
+      "Đỉnh số học", "Đỉnh cao",
       "Chặng số học",
       "Pinnacle Numbers",
       "4 chặng cuộc đời"
@@ -294,7 +294,7 @@
     "key": "challenges",
     "term": "Các Chỉ số Thách thức (Challenge Numbers)",
     "aliases": [
-      "Thách thức số học",
+      "Thách thức số học", "Thử thách",
       "Challenge Numbers",
       "4 thách thức cuộc đời"
     ],
